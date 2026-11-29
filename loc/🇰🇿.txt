@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://ac2079f1-483e-42f1-93ae-4bc05e2937cc@5.42.102.98:2083?flow=xtls-rprx-vision-udp443&security=reality&sni=portal50.pixelhafen.date&pbk=K6vhi7kZktwmWmkV83Gf186kxZgvDrM89uKDs_TgAUQ&sid=5e039071f51956c4&fp=edge#%F0%9F%87%B0%F0%9F%87%BF
+vless://ac2079f1-483e-42f1-93ae-4bc05e2937cc@5.42.102.98:2083?flow=xtls-rprx-vision-udp443&security=reality&sni=portal50.pixelhafen.date&fp=edge&pbk=K6vhi7kZktwmWmkV83Gf186kxZgvDrM89uKDs_TgAUQ&sid=5e039071f51956c4&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
+vless://bbb4172b-6f75-495b-99d4-3292ad72920d@82.147.74.236:9445?security=reality&sni=node43.lmdscdn.ru&fp=firefox&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=4392c187bbfae564&type=grpc&serviceName=livestreamcontent&mode=gun#%F0%9F%87%B0%F0%9F%87%BF
