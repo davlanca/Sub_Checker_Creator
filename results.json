@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T00:40:56.502706+00:00",
-  "count": 351,
+  "generated_at": "2026-11-29T00:41:55.250349+00:00",
+  "count": 352,
   "results": [
     {
       "protocol": "vless",
@@ -485,6 +485,17 @@
       "speed_kbps": 77,
       "ru_ok": null,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@162.159.254.3:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws&fp=qq#%F0%9F%87%AF%F0%9F%87%B5"
+    },
+    {
+      "protocol": "vless",
+      "transport": "ws+tls",
+      "host": "104.18.37.127",
+      "port": 443,
+      "tag": "🇯🇵",
+      "ping_ms": 4454,
+      "speed_kbps": 62,
+      "ru_ok": null,
+      "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.18.37.127:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
       "protocol": "vless",
