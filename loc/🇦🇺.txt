@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443/?type=tcp&encryption=none&flow=&security=tls&sni=kuruish.org#%F0%9F%87%A6%F0%9F%87%BA
 vless://591e7de6-f2dd-4ff9-ae21-8e00d5affa2a@46.250.246.11:8443?encryption=none&security=tls&sni=46-250-246-11.sslip.io&fp=firefox&type=ws&host=46-250-246-11.sslip.io&path=%2Fvpn-live#%F0%9F%87%A6%F0%9F%87%BA
