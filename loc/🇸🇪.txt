@@ -1,9 +1,12 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://e460e7b2-a146-4468-87ed-52510b2caae6@5.42.121.114:8881?security=reality&sni=dl.google.com&fp=qq&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel#%F0%9F%87%B8%F0%9F%87%AA
+vless://7961285d-ede4-4548-841f-65cb7ed37bf9@83.166.237.124:8444?flow=xtls-rprx-vision&security=reality&sni=game2.stich.my&fp=qq&pbk=h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw&sid=eab3935b74dd7756&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 vless://7961285d-ede4-4548-841f-65cb7ed37bf9@game2.stich.my:8444?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=h16vbQ_IBohiTlEVzz1oEZBf63peHSTbhQ3sJuQO-Vw&security=reality&sid=eab3935b74dd7756&sni=game2.stich.my&type=tcp&fp=edge#%F0%9F%87%B8%F0%9F%87%AA
 vless://1dd30078-c035-4a9f-84ea-05eb0daa5afb@88.216.214.255:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=C7c9W3COhLMvGQ8WzGwqvULK1ua_K17nDzTDWbE-xGE&security=reality&sid=54a55c80ed16f17b&sni=se.zainet.tech&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 vmess://eyJhZGQiOiJsZXZpa28tc2UzMzA3LnNob3BpbmdnZ2cuaXIiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoxMjcwLCJwcyI6IvCfh7jwn4eqIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e@87.121.105.99:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=f8uc-yb0_jMk5uhnZSks7PdgyQzDTTef5UsrdOoWLHI&security=reality&sid=58c22cbe0349450a&sni=swe-two.shtormovoy.online&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 vless://d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e@48.102.139.171:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=PamDI45iRlLo7v3uhGl_7Uu2M3ougSZrBWV2KgsCcEo&security=reality&sid=85aa61bb16f3d4c0&sni=swe-one.shtormovoy.online&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?type=ws&security=tls&sni=ws.dhafhdtjdti.site&path=%2F&host=ws.dhafhdtjdti.site#%F0%9F%87%B8%F0%9F%87%AA
+vless://fba03168-5ee6-4880-99ac-18af4d139717@8.6.112.0:443?encryption=mlkem768x25519plus.native.0rtt.9DC0QHo-e1PHM3Gnurp1lAjJs3J01OwjAm3vsu_xySc&flow=xtls-rprx-vision&fp=firefox&host=d.tmesubgift.cyou&path=/t.me-SubGift&security=tls&sni=d.tmesubgift.cyou&type=ws#%F0%9F%87%B8%F0%9F%87%AA
