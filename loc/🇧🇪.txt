@@ -4,3 +4,4 @@
 vless://cc43ee19-430e-4695-b6e5-ffd4a963a79c@109.69.218.198:8443?encryption=none&fp=firefox&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc#%F0%9F%87%A7%F0%9F%87%AA
 vless://cc43ee19-430e-4695-b6e5-ffd4a963a79c@109.69.218.75:443?encryption=none&fp=firefox&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc#%F0%9F%87%A7%F0%9F%87%AA
 vless://cc43ee19-430e-4695-b6e5-ffd4a963a79c@109.69.218.185:443?encryption=none&fp=firefox&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc#%F0%9F%87%A7%F0%9F%87%AA
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@muddy-frost-4e2d.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=chrome&host=muddy-frost-4e2d.vpnetwork3567.workers.dev&alpn=http/1.1#%F0%9F%87%A7%F0%9F%87%AA
