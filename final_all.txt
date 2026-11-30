@@ -106,6 +106,7 @@ vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443/?type=tcp&en
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.163:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#%F0%9F%87%AA%F0%9F%87%AA
 trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@static.24ip.me:443?type=tcp&security=tls&sni=static.24ip.me&fp=firefox&alpn=h2%2Chttp/1.1#%F0%9F%87%B5%F0%9F%87%B1
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp#%F0%9F%87%B8%F0%9F%87%AC
+trojan://G7YD13HhpbAdrL89PMAMXJK50u_314s-@w95.way-net.ru:443?type=ws&headerType=none&security=tls&encryption=none&sni=w95.way-net.ru&fp=edge&path=%2Ftrws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 hysteria2://c1a453e0-aead-471c-83ed-f3dbe719a37f@189.74.114.49:54183?sni=outh.yandex-cloud.org#%F0%9F%87%B3%F0%9F%87%B1
 hysteria2://68eb9113-416b-4ac9-8b10-4de023aec876@217.198.5.195:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://68eb9113-416b-4ac9-8b10-4de023aec876@217.198.5.44:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&sni=ru.mediavitrina.com#%F0%9F%87%B3%F0%9F%87%B1
