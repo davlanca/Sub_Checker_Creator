@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://7961285d-ede4-4548-841f-65cb7ed37bf9@138.16.200.248:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&fp=edge#%F0%9F%87%B0%F0%9F%87%BF
+vless://7961285d-ede4-4548-841f-65cb7ed37bf9@138.16.200.248:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3#%F0%9F%87%B0%F0%9F%87%BF
+vless://055942d5-ddb5-4319-9646-7cc6259754e5@5.180.20.89:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=check-kz1.kz.rpc.instacheck.top&type=grpc#%F0%9F%87%B0%F0%9F%87%BF
