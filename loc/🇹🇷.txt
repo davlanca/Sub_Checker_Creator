@@ -6,3 +6,4 @@ vless://06e4106d-7ba1-4a09-8693-c9468da434ca@179.236.128.193:3386?encryption=non
 vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@179.236.128.193:3388?encryption=none&fp=firefox&security=tls&serviceName=grpc&sni=tr1-bp4.wcloud.su&type=grpc#%F0%9F%87%B9%F0%9F%87%B7
 vless://32161ae2-1a2d-4016-b765-0057247b366c@b2f3fet.tr2.h1clayd.click:443?encryption=none&headerType=none&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&security=reality&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click&spx=%2F&type=tcp&fp=edge#%F0%9F%87%B9%F0%9F%87%B7
 vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&security=reality&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click&type=tcp&fp=safari#%F0%9F%87%B9%F0%9F%87%B7
+vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@tr1-bp4.wcloud.su:3388?encryption=none&type=grpc&security=tls&sni=tr1-bp4.wcloud.su&fp=firefox&alpn=h2&serviceName=grpc#%F0%9F%87%B9%F0%9F%87%B7
