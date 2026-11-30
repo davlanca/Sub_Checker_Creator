@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 
 vless://7961285d-ede4-4548-841f-65cb7ed37bf9@138.16.200.248:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&fp=edge#%F0%9F%87%B0%F0%9F%87%BF
-hysteria2://4d6b5782-4098-4a35-9033-91fee1d187a3@212.116.234.120:443?sni=cdn.stream-cdn.ru#%F0%9F%87%B0%F0%9F%87%BF
 vless://c9b1161c-d30c-0002-821e-9e42942b45db@91.219.23.76:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=cataloguebroker.comparecarprices.org&type=ws#%F0%9F%87%B0%F0%9F%87%BF
+vless://0a858d87-6ae3-4eea-b6cb-b18521dc23c7@5.180.20.89:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=check-kz1.kz.rpc.instacheck.top&type=grpc#%F0%9F%87%B0%F0%9F%87%BF
 vless://b56d4606-cb16-0002-969f-8b770092e2a2@185.99.96.81:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=edgequote.comparecarprices.org&type=ws#%F0%9F%87%B0%F0%9F%87%BF
