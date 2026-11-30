@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?sni=hy-chi.velo-vpn.org&security=tls#%F0%9F%87%BA%F0%9F%87%B8
+hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#%F0%9F%87%BA%F0%9F%87%B8
+hy2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F

@@ -1,5 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@muddy-frost-4e2d.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=chrome&host=muddy-frost-4e2d.vpnetwork3567.workers.dev&alpn=http/1.1#%F0%9F%87%A7%F0%9F%87%AA
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?security=tls&sni=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=bitter-math-4364.vpnetwork3567.workers.dev&path=%2F&fp=android#%F0%9F%87%BA%F0%9F%87%A6
+trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?type=grpc&headerType=none&security=tls&encryption=none&sni=msl-fl-100.marshonet.store&fp=edge&alpn=h2&serviceName=trgrpc&mode=gun#%F0%9F%87%AB%F0%9F%87%AE
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@172.67.199.12:443?security=tls&sni=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&path=%2F&host=bitter-math-4364.vpnetwork3567.workers.dev#%F0%9F%87%BA%F0%9F%87%A6
