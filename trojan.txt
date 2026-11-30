@@ -1,6 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://7t-9L02GPhjvX9aY0bkQ9jwvSx-Hzvgf@170.168.5.157:8228?security=tls&sni=msk-nl-102.marshonet.com&alpn=h2&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%B3%F0%9F%87%B1
-trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@static.24ip.me:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=static.24ip.me&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
+trojan://oek2a4E9bAqSgomASXFryor2TREFgVt3@185.86.147.171:2223?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=safari#%F0%9F%87%B5%F0%9F%87%B1
 trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1
+trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@static.24ip.me:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=static.24ip.me&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
