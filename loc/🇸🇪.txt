@@ -2,9 +2,8 @@
 //profile-update-interval: 1
 
 vless://99c66e5a-e5a9-029a-a2b1-72b575fc5a7d@201.24.122.43:443?security=tls&sni=gr.convexia.net&alpn=h2&fp=firefox&type=grpc&serviceName=grpc&encryption=none#%F0%9F%87%B8%F0%9F%87%AA
-vless://bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc@fi2.stich.my:443?flow=xtls-rprx-vision&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&security=reality&sid=305321c34191f1f3&sni=fi2.stich.my&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
+vless://bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc@45.151.30.201:443?flow=xtls-rprx-vision&security=reality&sni=fi2.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@138.199.55.243:19999#%F0%9F%87%B8%F0%9F%87%AA
-vless://75fd076a-5374-466d-a41e-2c24ca577351@179.253.154.154:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo&security=reality&sid=041a595c72d82db0&sni=reeltiles.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 vless://0bd8c571-79e9-413a-8d82-e59ee8654834@88.216.130.34:443?encryption=none&fp=firefox&pbk=EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI&security=reality&serviceName=stats.v1.MetricsService&sid=349f9f0a3b3c50ea&sni=push.shiftsforge.com&type=grpc#%F0%9F%87%B8%F0%9F%87%AA
 vless://b12eeee6-e281-4c26-9723-b862ec9cf4b0@177.202.72.57:6443?encryption=none&fp=firefox&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&security=reality&sid=f4c2&sni=qyui.trumpvpn.online&type=xhttp#%F0%9F%87%B8%F0%9F%87%AA
 vless://9f749472-c636-4c5a-af51-7f8feefaac81@ws.dhafhdtjdti.site:2053?path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ws.dhafhdtjdti.site#%F0%9F%87%B8%F0%9F%87%AA
