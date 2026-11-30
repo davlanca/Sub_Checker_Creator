@@ -1,7 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://ac2079f1-483e-42f1-93ae-4bc05e2937cc@5.42.102.98:2083?flow=xtls-rprx-vision-udp443&security=reality&sni=portal50.pixelhafen.date&pbk=K6vhi7kZktwmWmkV83Gf186kxZgvDrM89uKDs_TgAUQ&sid=5e039071f51956c4&fp=edge#%F0%9F%87%B0%F0%9F%87%BF
-vless://4a898b68-24d5-45bf-9fc2-6f695dd57985@144.31.90.241:8445?type=tcp&headerType=none&security=reality&encryption=none&sni=portal.gifmems.com&fp=qq&pbk=32eua16pKE179lLHv-VNZGrX287qQFMXA3n0VgEzNTQ&sid=b3a633bc754b648d&flow=xtls-rprx-vision#%F0%9F%87%B0%F0%9F%87%BF
-vless://24d93028-ed3c-0002-9cf7-b10c0270c956@edgequote.comparecarprices.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=edgequote.comparecarprices.org&fp=firefox&path=%2Fmedia%2Fws%2F#%F0%9F%87%B0%F0%9F%87%BF
-vless://24d93028-ed3c-0002-9cf7-b10c0270c956@185.99.96.81:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=edgequote.comparecarprices.org&type=ws#%F0%9F%87%B0%F0%9F%87%BF
+vless://ac2079f1-483e-42f1-93ae-4bc05e2937cc@5.42.102.98:2083?flow=xtls-rprx-vision-udp443&pbk=K6vhi7kZktwmWmkV83Gf186kxZgvDrM89uKDs_TgAUQ&security=reality&sid=5e039071f51956c4&sni=portal50.pixelhafen.date&fp=safari#%F0%9F%87%B0%F0%9F%87%BF

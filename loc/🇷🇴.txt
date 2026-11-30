@@ -2,5 +2,5 @@
 //profile-update-interval: 1
 
 vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=raw#%F0%9F%87%B7%F0%9F%87%B4
-vless://5fae7807-ade8-487e-94b5-7e4030c26b0f@ro4.sky-vault.top:443?type=tcp&headerType=none&security=reality&encryption=none&sni=ro4.sky-vault.top&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a&flow=xtls-rprx-vision#%F0%9F%87%B7%F0%9F%87%B4
 vless://5fae7807-ade8-487e-94b5-7e4030c26b0f@80.96.98.26:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=ro4.sky-vault.top&type=tcp#%F0%9F%87%B7%F0%9F%87%B4
+vless://5fae7807-ade8-487e-94b5-7e4030c26b0f@ro4.sky-vault.top:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=ro4.sky-vault.top&type=tcp&fp=firefox#%F0%9F%87%B7%F0%9F%87%B4
