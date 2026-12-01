@@ -3,7 +3,6 @@
 
 vless://f624ec4d-3a6e-4ef9-9409-089c5fa8b0b7@45.151.30.201:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
 hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@94.198.220.229:443?sni=kz1.my-cdn.org#%F0%9F%87%B0%F0%9F%87%BF
-vless://f2a584cb-540e-4373-b3d6-44e3727d4682@45.8.98.88:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=stats.vk-portal.net&fp=firefox&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&sid=e76f536369f582ce#%F0%9F%87%B0%F0%9F%87%BF
-vless://03ee5057-d467-4120-999a-5f2fd2e65b64@5.180.20.89:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=check-kz1.kz.rpc.instacheck.top&type=grpc#%F0%9F%87%B0%F0%9F%87%BF
 vless://a3428174-cb4b-0002-98de-2ec5360cde6f@185.161.251.136:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=agendatree.nemoi-self.co.uk&type=ws#%F0%9F%87%B0%F0%9F%87%BF
 vless://a293bea2-63cb-4e17-aa39-48651d8d3a13@95.57.50.157:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=kz1.sky-vault.top&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
+vless://03ee5057-d467-4120-999a-5f2fd2e65b64@5.180.20.89:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=check-kz1.kz.rpc.instacheck.top&type=grpc#%F0%9F%87%B0%F0%9F%87%BF
