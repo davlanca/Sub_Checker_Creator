@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T14:41:20.392009+00:00",
-  "count": 221,
+  "generated_at": "2026-12-01T14:44:06.536681+00:00",
+  "count": 229,
   "results": [
     {
       "protocol": "vless",
@@ -166,6 +166,17 @@
       "speed_kbps": 834,
       "ru_ok": null,
       "config": "vless://71748931-046a-4b26-a61f-81f87950fda5@104.24.92.11:2087?alpn=http%2F1.1%2Ch3%2Ch2&encryption=none&fp=chrome&host=vpn.parsvisit.org&path=%2F&security=tls&sni=vpn.parsvisit.org&type=ws#%F0%9F%87%BA%F0%9F%87%B8"
+    },
+    {
+      "protocol": "vless",
+      "transport": "ws+tls",
+      "host": "104.19.48.107",
+      "port": 443,
+      "tag": "🇯🇵",
+      "ping_ms": 5209,
+      "speed_kbps": 56,
+      "ru_ok": null,
+      "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.48.107:443?&security=tls&fp=unsafe&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
       "protocol": "vless",
@@ -353,6 +364,17 @@
       "speed_kbps": 56,
       "ru_ok": null,
       "config": "vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:8443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
+    },
+    {
+      "protocol": "trojan",
+      "transport": "tls",
+      "host": "78.17.171.140",
+      "port": 2053,
+      "tag": "🇵🇱",
+      "ping_ms": 756,
+      "speed_kbps": 806,
+      "ru_ok": null,
+      "config": "trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#%F0%9F%87%B5%F0%9F%87%B1"
     },
     {
       "protocol": "hy2",
@@ -881,6 +903,17 @@
       "speed_kbps": 872,
       "ru_ok": null,
       "config": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#%F0%9F%87%A8%F0%9F%87%A6"
+    },
+    {
+      "protocol": "ss",
+      "transport": "ss",
+      "host": "51.222.155.113",
+      "port": 5601,
+      "tag": "🇨🇦",
+      "ping_ms": 6623,
+      "speed_kbps": 58,
+      "ru_ok": null,
+      "config": "ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.155.113:5601#%F0%9F%87%A8%F0%9F%87%A6"
     },
     {
       "protocol": "vmess",
@@ -2432,6 +2465,61 @@
       "speed_kbps": 225,
       "ru_ok": null,
       "config": "vless://fa2db24a-e5cc-45e4-a035-6558b333a4f8@85.189.89.191:20087?flow=xtls-rprx-vision&security=reality&sni=www.paypal.com&fp=firefox&pbk=3ZUIYcvud5o3yOyR8C0tTHgw4oZeiLIHeQj1RZ_CoEA&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "94.156.122.124",
+      "port": 8443,
+      "tag": "🇩🇪",
+      "ping_ms": 3152,
+      "speed_kbps": 182,
+      "ru_ok": null,
+      "config": "vless://a23ac1b5-6644-4140-901f-bb5b2d509578@94.156.122.124:8443?flow=xtls-rprx-vision&security=reality&sni=www.google.com&fp=qq&pbk=m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I&sid=e9f4f534fd&encryption=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "37.139.42.37",
+      "port": 443,
+      "tag": "🇫🇮",
+      "ping_ms": 8435,
+      "speed_kbps": 72,
+      "ru_ok": null,
+      "config": "vless://bbc8e4ce-0e3f-000d-b9b4-1d0ac34e83dc@37.139.42.37:443?flow=xtls-rprx-vision&security=reality&sni=rf.stich.my&fp=qq&pbk=H9fcn9PYzwPVE1egy37sbK04CCXE0dn4goOfiFFsIEs&sid=acc22b7b5ba9dbf2&encryption=none&type=tcp#%F0%9F%87%AB%F0%9F%87%AE"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "66.253.5.140",
+      "port": 443,
+      "tag": "🏴‍☠️",
+      "ping_ms": 7640,
+      "speed_kbps": 1752,
+      "ru_ok": null,
+      "config": "vless://a3539939-c3f7-4d9e-a373-55bb3591f035@66.253.5.140:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.latimes.com&fp=chrome&pbk=z1WoBfyDtZcI4DNXp4EA32NQl7n0s44QM9xoGY4S6CY&sid=d0dc4dceed180046&type=tcp&headerType=none#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "c12d96t.es7.h1clayd.click",
+      "port": 443,
+      "tag": "🇪🇸",
+      "ping_ms": 7643,
+      "speed_kbps": 95,
+      "ru_ok": null,
+      "config": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c12d96t.es7.h1clayd.click:443?pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&security=reality&sid=81aa48dc17a132ee&sni=c12d96t.es7.h1clayd.click&type=tcp&fp=safari#%F0%9F%87%AA%F0%9F%87%B8"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "116.213.43.43",
+      "port": 11106,
+      "tag": "🇭🇰",
+      "ping_ms": 6953,
+      "speed_kbps": 92,
+      "ru_ok": null,
+      "config": "vless://2e7bd251-52be-4ffa-b79e-108e1fe07185@116.213.43.43:11106?security=reality&alpn=h2%2Chttp%2F1.1&encryption=none&pbk=-13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=da12e31124830d42#%F0%9F%87%AD%F0%9F%87%B0"
     }
   ]
 }
