@@ -2,6 +2,7 @@
 //profile-update-interval: 1
 
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@6d0d3ct.se1.h1clayd.click:443?encryption=none&security=reality&sni=6d0d3ct.se1.h1clayd.click&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#%F0%9F%87%B8%F0%9F%87%AA
+vless://bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc@fi2.stich.my:443?flow=xtls-rprx-vision&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&security=reality&sid=305321c34191f1f3&sni=fi2.stich.my&type=tcp&fp=edge#%F0%9F%87%B8%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@138.199.55.243:19999#%F0%9F%87%B8%F0%9F%87%AA
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@138.199.55.246:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp&fp=edge#%F0%9F%87%B8%F0%9F%87%AA
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA
