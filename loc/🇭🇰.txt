@@ -2,8 +2,3 @@
 //profile-update-interval: 1
 
 vless://c18f2db6-a2d0-4c14-8db8-96d851d48131@186.243.168.87:443?encryption=none&fp=firefox&pbk=Bh7fbtpq1jbZONLhpX9bC_Y-vofhK6hj0_SeRl6Ux18&security=reality&serviceName=api.v2.SyncService&sni=fi01.sonicservice.digital&type=grpc#%F0%9F%87%AD%F0%9F%87%B0
-vless://4748fc40-2026-4d6a-a64d-5dba4f7f6ef8@31.59.74.120:6789?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=tcp#%F0%9F%87%AD%F0%9F%87%B0
-vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=raw&security=reality&flow=xtls-rprx-vision&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&sni=swdist.apple.com&quicSecurity=none#%F0%9F%87%AD%F0%9F%87%B0
-hysteria2://alvin9999.com@quick.634570.xyz:34567?sni=quick.634570.xyz&insecure=0#%F0%9F%87%AD%F0%9F%87%B0
-hysteria2://alvin9999.com@42.200.231.107:34567?sni=quick.634570.xyz#%F0%9F%87%AD%F0%9F%87%B0
-vless://0418c0bb-101b-4974-a62b-1b5dae7749ac@45.152.64.55:20087?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1dUWjcbtjv24fyObEYLGJL8c17YYoC4MseN0xbGvLGU&security=reality&sni=aws.amazon.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0
