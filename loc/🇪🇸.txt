@@ -1,10 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://9f61cdf4-810d-4052-bbc7-2da0c8e20104@83.147.18.3:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA&security=reality&sid=fd8cf7e1173f0edb&sni=www.cloudflare.com&type=raw#%F0%9F%87%AA%F0%9F%87%B8
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=betmenvpn.store&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&sid=fcfff30694e4a94b#%F0%9F%87%AA%F0%9F%87%B8
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.148.90:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=7aa271t.es9.h1clayd.click&fp=firefox&pbk=ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE&sid=42426c882c5fcd41&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%B8
-vless://7937f0f7-a291-4947-82fc-8b2a8e279667@38.17.65.206:443?encryption=none&fp=firefox&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&security=reality&serviceName=7232d6f110bc&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&type=grpc#%F0%9F%87%AA%F0%9F%87%B8
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&security=reality&sid=0dfc23fe80778c00&sni=www.cloudflare.com&type=raw#%F0%9F%87%AA%F0%9F%87%B8
+vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&sid=385366c80310403d&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%B8
 vless://7937f0f7-a291-4947-82fc-8b2a8e279667@4ad17eg.es17.h1clayd.shop:443?mode=multi&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&security=reality&serviceName=7232d6f110bc&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&spx=%2F&type=grpc&fp=edge#%F0%9F%87%AA%F0%9F%87%B8
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&fp=firefox&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&security=reality&sid=81aa48dc17a132ee&sni=c12d96t.es7.h1clayd.click&type=tcp#%F0%9F%87%AA%F0%9F%87%B8
-vless://06b21aa9-65fe-4896-b0b6-a72182e1ed8a@212.227.235.66:2053?encryption=none&pbk=vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU&security=reality&sid=385366c80310403d&sni=www.apple.com&type=tcp&fp=ios#%F0%9F%87%AA%F0%9F%87%B8
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@3eee18g.es7.h1clayd.click:443?pbk=ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM&security=reality&serviceName=014330a0bc49&sid=bcdf2f17d7371e1c&sni=3eee18g.es7.h1clayd.click&spx=%2F&type=grpc&fp=firefox#%F0%9F%87%AA%F0%9F%87%B8
