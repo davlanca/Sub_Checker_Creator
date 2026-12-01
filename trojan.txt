@@ -1,6 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://66-cPfP23AsbzRHKHQSjhXL2sqP8qMg-@177.28.7.230:8228?security=tls&sni=msk-sw100.marshonet.com&alpn=h2&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%B8%F0%9F%87%AA
+trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?type=grpc&headerType=none&security=tls&encryption=none&sni=msl-fl-100.marshonet.store&fp=edge&alpn=h2&serviceName=trgrpc&mode=gun#%F0%9F%87%AB%F0%9F%87%AE
 trojan://DrkmVMu9_fajjtWNzEPBfX-vcSMqtzQQ@w102.way-net.ru:443?type=ws&security=tls&sni=w102.way-net.ru&fp=edge&alpn=h2&path=/trws#%F0%9F%87%B5%F0%9F%87%B1
-trojan://tKWYgKbf02jpeWghapEWeJyaCSG0CeNN@185.134.201.231:2226?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#%F0%9F%87%B1%F0%9F%87%BB
