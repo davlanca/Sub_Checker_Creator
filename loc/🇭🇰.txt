@@ -2,8 +2,8 @@
 //profile-update-interval: 1
 
 vless://c18f2db6-a2d0-4c14-8db8-96d851d48131@186.243.168.87:443?encryption=none&fp=firefox&pbk=Bh7fbtpq1jbZONLhpX9bC_Y-vofhK6hj0_SeRl6Ux18&security=reality&serviceName=api.v2.SyncService&sni=fi01.sonicservice.digital&type=grpc#%F0%9F%87%AD%F0%9F%87%B0
-vless://01816c53-3f30-47d6-923a-1b76aaf8a133@45.152.64.77:20087?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=gH9zGoyk29-Evj9KNcD_YFZJSuVh7AC_gp0I44rmqEM&security=reality&sni=www.amazon.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0
-vless://628cd8f8-ee09-4e79-8f3b-d7e8787a1d88@38.207.177.206:20087?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=lXnyL6nDhuuADH9PltHYIFDjlQrJFP67EsbLYfcJywM&security=reality&sni=www.paypal.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0
+vless://7e5e965f-8268-4ec2-87a6-4387152e11c3@uk.fusetea.ir:1001?encryption=none&headerType=none&pbk=HJyqV1zGKZdejNpPvIy_3C3fB7OcVbynjk76p6tuNwg&security=reality&sid=e7f0663d899bb67f&sni=app.stiga.com&type=tcp&fp=safari#%F0%9F%87%AD%F0%9F%87%B0
+vless://9eb3cf97-89f0-4817-a56a-1ea9e0d20f2c@38.147.173.119:20087?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=S9NY4MTQ4_TcYT3RvdUERbDW6Dfn74ba1qQ7rtyV-3E&security=reality&sni=www.ebay.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0
 vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=raw&security=reality&flow=xtls-rprx-vision&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&sni=swdist.apple.com&quicSecurity=none#%F0%9F%87%AD%F0%9F%87%B0
 hysteria2://alvin9999.com@quick.634570.xyz:34567?sni=quick.634570.xyz&insecure=0#%F0%9F%87%AD%F0%9F%87%B0
-vless://0c38a108-ce01-478a-bb0d-7e8d7956a3a2@85.189.89.168:20087?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HsjWALtbHmbLiZo-u8gXc1ESXfBy-qBt8GYgaXPNWHc&security=reality&sni=www.paypal.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0
+hysteria2://alvin9999.com@42.200.231.107:34567?sni=quick.634570.xyz#%F0%9F%87%AD%F0%9F%87%B0
