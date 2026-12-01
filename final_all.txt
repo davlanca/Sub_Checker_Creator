@@ -63,8 +63,6 @@ vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.182:8443?encryption=non
 trojan://tKWYgKbf02jpeWghapEWeJyaCSG0CeNN@185.134.201.231:2226?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#%F0%9F%87%B1%F0%9F%87%BB
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net#%F0%9F%87%BA%F0%9F%87%B8
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?security=tls&type=tcp&packetEncoding=xudp&sni=usr-6b09ce88-api-v3.alcors.net&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AA
-vless://cfa3db8f-198c-49d4-94ef-ac778c34879c@188.130.233.145:8504?flow=xtls-rprx-vision&security=tls&sni=fasile.karzino-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox&encryption=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B1
-vless://cfa3db8f-198c-49d4-94ef-ac778c34879c@fasile.karzino-connected.com:8504?type=tcp&headerType=none&security=tls&encryption=none&sni=fasile.karzino-connected.com&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision#%F0%9F%87%AE%F0%9F%87%B1
 hysteria2://56722b23-ac9f-4fa9-aed1-5893e435aa8f@189.74.114.17:54183?sni=outh.yandex-cloud.org#%F0%9F%87%BA%F0%9F%87%B8
 hysteria2://56722b23-ac9f-4fa9-aed1-5893e435aa8f@189.74.106.177:54183?sni=outh.yandex-cloud.org#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud#%F0%9F%87%AC%F0%9F%87%A7
@@ -325,5 +323,4 @@ vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@89.124.90.213:443?encryption=none&f
 vless://56722b23-ac9f-4fa9-aed1-5893e435aa8f@189.74.116.43:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.oblachnyservis.cc&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
 vless://8b7a8f61-74c0-491f-bbba-ea153edb1a4b@37.221.76.116:2093?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM&sid=8a9725533854a7e8&type=tcp#%F0%9F%87%A8%F0%9F%87%A6
 vless://a23ac1b5-6644-4140-901f-bb5b2d509578@94.156.122.124:8443?flow=xtls-rprx-vision&security=reality&sni=www.google.com&fp=qq&pbk=m8NlVgma3zCfxdXIzMreVvi_O4c2-lZqPh_9UHOsM1I&sid=e9f4f534fd&encryption=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
-vless://4618cebd-e1e9-45c3-be98-d9d6e3ee8bef@362c1eg.se1.h1clayd.click:443?encryption=none&pbk=BLhS7fE4Yh6kAADw7yRIn2PzKun-JDagJHJNOePYRSY&security=reality&sid=bee802ae4ab66496&sni=362c1eg.se1.h1clayd.click&spx=/&type=grpc&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA
 vmess://eyJhZGQiOiI5MS4xMDcuMTY5LjIyNCIsImhvc3QiOiJnb29nbGUud2hhdHNhcHAuc25hcHAudG9yb2IuYmFzYWxhbS5kbnMtbG9vay5zcGFjZS4iLCJpZCI6IjAxNGY4YmY2LTkyMjEtNGY5OS04MzhmLTRjMTZjYTkwMzM0ZiIsIm5ldCI6Imh0dHB1cGdyYWRlIiwicGF0aCI6Ii8iLCJwb3J0Ijo4MCwicHMiOiLwn4ep8J+HqiIsInNjeSI6ImF1dG8iLCJ0bHMiOiJub25lIiwidiI6IjIifQ
