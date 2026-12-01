@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T23:40:55.679217+00:00",
-  "count": 350,
+  "generated_at": "2026-12-01T23:42:04.287122+00:00",
+  "count": 351,
   "results": [
     {
       "protocol": "vless",
@@ -265,6 +265,17 @@
       "speed_kbps": 229,
       "ru_ok": null,
       "config": "vmess://eyJhZGQiOiIxMDQuMTcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInYiOiIyIiwidHlwZSI6Im5vbmUiLCJzY3kiOiJhdXRvIiwicHMiOiJbT3BlblJheV0g8J+MkFhYLTExNCJ9#%F0%9F%87%A8%F0%9F%87%B4%20%5BVM%5D%20%D0%9A%D0%BE%D0%BB%D1%83%D0%BC%D0%B1%D0%B8%D1%8F%20%23466%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd"
+    },
+    {
+      "protocol": "vmess",
+      "transport": "ws+tls",
+      "host": "172.66.203.67",
+      "port": 443,
+      "tag": "🇺🇸",
+      "ping_ms": 4981,
+      "speed_kbps": 1922,
+      "ru_ok": null,
+      "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxNzIuNjYuMjAzLjY3IiwicG9ydCI6IjQ0MyIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJwYXRoIjoiL3dzP2VkPTIwNDgiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwidGVzdF9uYW1lIjoiVVMyOCJ9"
     },
     {
       "protocol": "vless",
