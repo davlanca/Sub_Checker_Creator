@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://3475174f-a250-4a9c-9652-efc954f3c486@82.27.77.209:25017?flow=xtls-rprx-vision&security=reality&sni=8f06far.nl13.h1clayd.click&fp=firefox&pbk=ygok3IJBwb8hBsa7Fgezucx4gxuv4B-jlLBmShqNF0c&sid=579b6dc52dace1ef&encryption=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B3
-vless://d6f86ea2-e932-1b61-aa54-e5203d42c173@168.113.143.80:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=charts.larchstatic.com&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&fp=firefox&spx=/v/7zpcwottodxve#%F0%9F%87%AE%F0%9F%87%B3
+vless://3475174f-a250-4a9c-9652-efc954f3c486@82.27.77.209:25017?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ygok3IJBwb8hBsa7Fgezucx4gxuv4B-jlLBmShqNF0c&security=reality&sid=579b6dc52dace1ef&sni=8f06far.nl13.h1clayd.click&type=tcp#%F0%9F%87%AE%F0%9F%87%B3
+vless://d6f86ea2-e932-1b61-aa54-e5203d42c173@168.113.143.80:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=charts.larchstatic.com&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&fp=firefox&spx=%2Fv%2F7zpcwottodxve&encryption=none#%F0%9F%87%AE%F0%9F%87%B3
 vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@187.127.191.9:8443?type=grpc&security=reality&fp=qq&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&sni=ftp.debian.org&mode=gun&serviceName=ftp.debian.org#%F0%9F%87%AE%F0%9F%87%B3
 vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@india.fastdbn.com:8443?type=grpc&security=reality&fp=qq&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&sni=ftp.debian.org&serviceName=ftp.debian.org#%F0%9F%87%AE%F0%9F%87%B3
