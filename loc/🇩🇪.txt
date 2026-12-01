@@ -2,15 +2,15 @@
 //profile-update-interval: 1
 
 vless://5cf0f564-03d8-46d1-86bd-827a838362dd@mama.beryi.pro:443?alpn=http%2F1.1&encryption=none&headerType=none&host=mama.beryi.pro&path=%2Fitws&security=tls&sni=mama.beryi.pro&type=ws&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
-vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@files-qzgs.login.opendns.stream:443?alpn=http%25252F1.1&path=%2Forigin%2F246825491%2Ffetch&security=tls&sni=files-qzgs.login.opendns.stream&type=ws&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
+vless://a71d6c6d-c95e-4ec1-a892-22e21733bf09@178.248.236.229:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0&security=reality&sid=d05a120d3506d2cc&sni=144.hexdey.com&type=raw#%F0%9F%87%A9%F0%9F%87%AA
+vless://5cf0f564-03d8-46d1-86bd-827a838362dd@185.86.145.43:443?alpn=http%2F1.1&encryption=none&fp=ios&host=mama.beryi.pro&path=%2Fitws&security=tls&sni=mama.beryi.pro&type=ws#%F0%9F%87%A9%F0%9F%87%AA
+vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?encryption=none&flow=xtls-rprx-vision&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&security=reality&sid=af6bd9c40ec3b19b&sni=ads.x5.ru&type=tcp&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
 vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?encryption=none&flow=xtls-rprx-vision&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&security=reality&sid=10e6b484e4ec&sni=www.github.com&type=tcp&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.h1clayd.click:443?encryption=none&security=reality&sni=b555a3t.de17.h1clayd.click&fp=firefox&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA
-vless://a87b1609-bc79-4e66-b83a-45efebb19088@153.52.138.149:443?flow=xtls-rprx-vision&security=reality&sni=urist.krasnodar.growmart.site&fp=firefox&pbk=a1Ez_kmXnriqaeuOIKxgBdZ_YTXqeJSmRgl9DdTHz0c&sid=b260ba1a931fd30e#%F0%9F%87%A9%F0%9F%87%AA
 vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.17.70.206:8443?security=tls&encryption=none&insecure=0&host=free.sahanwickramasinghe.com&fp=ios&type=ws&allowInsecure=0&sni=free.sahanwickramasinghe.com#%F0%9F%87%A9%F0%9F%87%AA
-vless://128bd8ad-4f6c-4d70-af13-15a2cec331d2@185.71.216.177:2194?encryption=none&flow=xtls-rprx-vision&pbk=jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs&security=reality&sid=55986a94e2228791&sni=www.apple.com&type=tcp&fp=safari#%F0%9F%87%A9%F0%9F%87%AA
+vless://a87b1609-bc79-4e66-b83a-45efebb19088@153.52.138.149:443?flow=xtls-rprx-vision&security=reality&sni=urist.krasnodar.growmart.site&fp=firefox&pbk=a1Ez_kmXnriqaeuOIKxgBdZ_YTXqeJSmRgl9DdTHz0c&sid=b260ba1a931fd30e#%F0%9F%87%A9%F0%9F%87%AA
 vless://3692de53-42e6-4aed-a522-40ec355dcd2f@104.27.97.42:8443?headerType=none&host=free.sahanwickramasinghe.com&path=%2F&security=tls&sni=free.sahanwickramasinghe.com&type=ws&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#%F0%9F%87%A9%F0%9F%87%AA
 vless://89424034-d8de-4173-98b6-ef0a85b8c98f@5da0f2t.de40.h1clayd.shop:443?encryption=none&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&security=reality&sid=940b4190cc186320&sni=5da0f2t.de40.h1clayd.shop&spx=%2F&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://71c06fbb-13e5-432b-bcbb-51510c7a7934@5.230.174.171:4443?sni=pukpukserver.cakecat.cc#%F0%9F%87%A9%F0%9F%87%AA
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.143.239.224:443?security=reality&sni=b555a3t.de17.h1clayd.click&fp=firefox&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748#%F0%9F%87%A9%F0%9F%87%AA
-vless://89424034-d8de-4173-98b6-ef0a85b8c98f@fdd919g.de40.h1clayd.shop:443?encryption=none&pbk=0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE&security=reality&serviceName=ef359a01db50&sid=9e2a54a22596a95d&sni=fdd919g.de40.h1clayd.shop&spx=%2F&type=grpc&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA

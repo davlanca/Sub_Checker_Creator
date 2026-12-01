@@ -1,12 +1,12 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://77998cc6-8a4d-4251-b974-ebff48a84c4d@95.129.236.216:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=crm.hourtley.com&path=%2Fstream%2Fvideo%2Fffmpeg&security=tls&sni=crm.hourtley.com&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc&fp=edge#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?path=%2Fwsru&security=tls&sni=xsru2.freeddns.org&type=ws&fp=edge#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@185.244.163.140:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&security=reality&sid=d04a832fdfb2bc11&sni=assets-ss-95.deep-aispb-analytics.com&type=tcp#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?type=grpc&security=tls&fp=firefox&sni=xssite.webredirect.org&serviceName=grpc-ru#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
+vless://ef02c262-77a0-429f-8b8f-9eb6ad18f8c0@176.57.215.54:37508?pbk=_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8&security=reality&sid=d3&sni=www.oracle.com&type=grpc&fp=edge#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?path=grpc-ru&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc&fp=random#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@31b300t.nl18.h1clayd.click:443?flow=xtls-rprx-vision&headerType=none&pbk=KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY&security=reality&sid=6a9539c48b9dbf87&sni=31b300t.nl18.h1clayd.click&type=tcp&fp=ios#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
+vless://128bd8ad-4f6c-4d70-af13-15a2cec331d2@185.71.216.177:2194?encryption=none&flow=xtls-rprx-vision&pbk=jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs&security=reality&sid=55986a94e2228791&sni=www.apple.com&type=tcp&fp=safari#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://7dff1be7-b930-0001-a8ad-dc7850168215@136.148.83.69:443/?type=tcp&encryption=none&flow=&security=tls&sni=szqbx-ru-77dc.my-fade.cloud&fp=chrome#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://557a1d71-15a4-4d73-a6a3-a99765dda4f0@141.0.187.220:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=141.0.187.4&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&sid=26ca0f0ba115925d&fp=firefox#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
+vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJhaWQiOiIwIiwiaG9zdCI6IiIsImlkIjoiYjk5ZTIxZWEtZGVmNi00NjQ1LWFlNWItYTMwNGY5MDZmMzJiIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiI0NDQzIiwicHMiOiLwn4es8J+HpyBBZXRyaXNWUE4iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9#%20t.me%2Frjsxrd
