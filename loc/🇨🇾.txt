@@ -2,4 +2,7 @@
 //profile-update-interval: 1
 
 vless://fb721937-6284-0003-9cbd-c3ba2cb66b4a@171.22.138.3:8415?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-3.sslip.io&path=/dn/upgrade&host=171-22-138-3.sslip.io#%F0%9F%87%A8%F0%9F%87%BE
+vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@45.12.237.79:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=45-12-237-79.sslip.io&type=tcp#%F0%9F%87%A8%F0%9F%87%BE
+vless://fb721937-6284-0003-9cbd-c3ba2cb66b4a@171.22.138.6:8425?security=tls&sni=171-22-138-6.sslip.io&alpn=http%2F1.1&fp=firefox&type=ws&host=171-22-138-6.sslip.io&path=%2Fdn%2Fws#%F0%9F%87%A8%F0%9F%87%BE
+vless://fb721937-6284-000b-9cbd-c3ba2cb66b4a@79.182.123.12:2096?type=tcp&security=reality&flow=xtls-rprx-vision&sni=edge-es.mntw.lol&pbk=fRppyprdYOZxftmc2eXUjjoHJSxTgBQy2P-G3bjz1FI&sid=5740f6f1655aff2a&fp=chrome&encryption=none#%F0%9F%87%A8%F0%9F%87%BE
 vless://90d05b2f-6ffa-0409-a7dc-e46c00457591@89.169.45.175:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=trades.robloxfans.fun&pbk=4tyq-NrWPK5eH8sD7Wzq5IesDlAy-VW02dxkfjIRD0s&sid=336e3d194664a925&fp=firefox#%F0%9F%87%A8%F0%9F%87%BE
