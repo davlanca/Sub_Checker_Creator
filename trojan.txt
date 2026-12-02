@@ -1,4 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+trojan://K2gv0RYVQ3u7zVDaCurFcdDt_JNgFtdC@gw1.secured-by-tenzo.sbs:2222?type=tcp&security=tls&sni=vkc9.secured-by-tenzo.sbs&fp=edge&alpn=http/1.1#%F0%9F%87%B3%F0%9F%87%B1
 trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?alpn=http/1.1&fp=chrome&host=gtavi.xelviro.ir&path=/wss&security=tls&sni=gtavi.xelviro.ir&type=ws#%F0%9F%87%B7%F0%9F%87%B4
+trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@195.137.226.81:2087?path=/wss&security=tls&alpn=http/1.1&insecure=0&host=gtavi.xelviro.ir&fp=firefox&type=ws&allowInsecure=0&sni=gtavi.xelviro.ir#%F0%9F%87%B7%F0%9F%87%B4

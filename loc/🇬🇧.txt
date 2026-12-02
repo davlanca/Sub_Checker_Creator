@@ -1,13 +1,11 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjE3Ni4yMDYuOToxOTk5OQ==#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?insecure=0&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@158.173.24.73:443?#%F0%9F%87%AC%F0%9F%87%A7
-vless://7a321450-69a3-4fe5-b347-ad2169e5d284@51.89.194.151:2053?encryption=none&pbk=OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA&security=reality&sid=c36042c276917a43&sni=www.apple.com&type=tcp&fp=edge#%F0%9F%87%AC%F0%9F%87%A7
-vless://b9c76528-df6c-48d9-9f10-db13038d12b4@83.141.94.59:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=l8r5MDJO630EYRxFjOLG8DpYS9mKScmMFowjj-WcLjY&security=reality&sni=ne001d.yandexdisc.xyz&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
-vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.182.46:443?encryption=none&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h20.smart-life.agency&spx=%2Fv%2F7zpmbwgqop3kg&type=grpc&fp=edge#%F0%9F%87%AC%F0%9F%87%A7
-vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=firefox&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
+vless://65eb05a2-4e7f-46ef-a0a0-1bbc3b472ff1@178.107.49.44:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&fp=edge&alpn=http/1.1#%F0%9F%87%AC%F0%9F%87%A7
+vless://7a321450-69a3-4fe5-b347-ad2169e5d284@51.89.194.151:2053?encryption=none&pbk=OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA&security=reality&sid=c36042c276917a43&sni=www.apple.com&type=tcp&fp=ios#%F0%9F%87%AC%F0%9F%87%A7
+vmess://eyJhZGQiOiIxNDIuMjAyLjUxLjQyIiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6zwn4enIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://a0c3a699-b8ae-433d-b31e-e4d7cef4e066@87.106.150.183:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=photo.grani-gaming.shop&pbk=3gx_0j_d4QYjJ8frtLk7fS0nJ6Bf87dKDIBtFvB6vXA&sid=91b7c3a4e6d2f058&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
 vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=chrome&path=%2F&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
+vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=firefox&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7

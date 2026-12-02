@@ -2,3 +2,4 @@
 //profile-update-interval: 1
 
 vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&security=reality&sid=5c256336e3b673fa&sni=www.cloudflare.com&type=raw#%F0%9F%87%B1%F0%9F%87%BB
+vless://3c74411a-5901-4556-936a-071dc49ea7e2@lv-s1.balalayka-proxy.com:12837?encryption=none&type=grpc&security=reality&sni=lv-s1.balalayka-proxy.com&pbk=HX2nLMlGiAcdfiEGr-6AkZxlduz-iwLHn2IJxNmvMl0&sid=1ff4b8698ffdf662&fp=firefox&serviceName=grpc#%F0%9F%87%B1%F0%9F%87%BB
