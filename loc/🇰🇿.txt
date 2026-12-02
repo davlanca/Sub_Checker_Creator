@@ -1,0 +1,6 @@
+//profile-title: base64:Q2hlY2tlZCBjb25maWdz
+//profile-update-interval: 1
+
+vless://63d90679-8c8d-4e13-9687-c544127b7db3@95.57.50.157:443?security=reality&encryption=none&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz1.sky-vault.top&sid=ae64c9b46bff174a#%F0%9F%87%B0%F0%9F%87%BF
+vless://34050a53-ebdd-499a-84f1-dffe47a3f3ce@5.180.20.89:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=check-kz1.kz.rpc.instacheck.top&type=grpc#%F0%9F%87%B0%F0%9F%87%BF
+vless://63d90679-8c8d-4e13-9687-c544127b7db3@95.57.50.159:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=kz3.sky-vault.top&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
