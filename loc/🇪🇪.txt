@@ -2,6 +2,3 @@
 //profile-update-interval: 1
 
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.142:443?encryption=none&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&security=reality&sid=8c5d1aac44870976&sni=frames.larchstatic.com&type=tcp&fp=ios#%F0%9F%87%AA%F0%9F%87%AA
-vless://fb721937-6284-001b-9cbd-c3ba2cb66b4a@171.22.138.3:8412?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-3.sslip.io&path=/dn/upgrade&host=171-22-138-3.sslip.io#%F0%9F%87%AA%F0%9F%87%AA
-vless://fb721937-6284-001b-9cbd-c3ba2cb66b4a@171.22.138.6:8422?security=tls&sni=171-22-138-6.sslip.io&alpn=http%2F1.1&fp=firefox&type=ws&host=171-22-138-6.sslip.io&path=%2Fdn%2Fws#%F0%9F%87%AA%F0%9F%87%AA
-vless://08968e99-a6d6-4508-a291-6726c50b9b39@sub-edge-16-1g.whitenw.net:10456?encryption=none&type=grpc&security=reality&sni=onf.ru&pbk=ivgTfLR13A6xBsicIA28OPoav2tXlsstTTmGuETfnSk&sid=5c766813929a1fdd&fp=chrome&serviceName=grpc#%F0%9F%87%AA%F0%9F%87%AA

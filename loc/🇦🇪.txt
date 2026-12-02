@@ -1,6 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8459?security=tls&sni=blob.plumstatic.com&type=ws&path=%2Fws&encryption=none#%F0%9F%87%A6%F0%9F%87%AA
-vless://fb721937-6284-00cc-9cbd-c3ba2cb66b4a@171.22.138.6:8418?security=tls&sni=171-22-138-6.sslip.io&alpn=http%2F1.1&fp=firefox&type=httpupgrade&host=171-22-138-6.sslip.io&path=%2Fdn%2Fupgrade#%F0%9F%87%A6%F0%9F%87%AA
+vless://1030232c-2726-4b80-a17c-83aa005683c3@45.81.33.91:31445?encryption=none&type=grpc&security=tls&sni=balancer.fast1984.io&fp=ios&alpn=h2&serviceName=reserve-grpc#%F0%9F%87%A6%F0%9F%87%AA
 vless://84a28628-23f2-41b4-a13e-e24dbe39da23@31.59.74.145:443?flow=xtls-rprx-vision&security=reality&sni=drive.papar.online&fp=firefox&pbk=yI6maXxTQ8zRHg39X8YMQtKW-IVfNIn0_OCUIQKmcXw&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%AA
