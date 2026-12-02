@@ -1,4 +1,3 @@
-vless://02bec13d-8897-4d17-a383-cb5e34fd9a4f@foliose.merlano.monster:443?alpn=http%2F1.1&encryption=none&path=%2Fapi%2Fde2%2Fstream&security=tls&sni=bookcloth.merlano.monster&type=ws&fp=random#%F0%9F%87%A9%F0%9F%87%AA
 vless://62713f49-9138-410b-b249-7a53c843c5d2@leviko-ru0379.shopingggg.ir:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=safari#%F0%9F%87%B3%F0%9F%87%B1
 vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#%F0%9F%87%B3%F0%9F%87%B1
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?fp=ios&host=xsru2.freeddns.org&path=%2Fwsru&security=tls&sni=xsru2.freeddns.org&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
@@ -14,10 +13,8 @@ vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?encryption=none&
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@140.245.78.119:8443?encryption=none&fp=firefox&host=senflarelink-node-4ov84o.pages.dev&path=/flow=&security=tls&sni=senflarelink-node-4ov84o.pages.dev&type=ws#%F0%9F%87%B0%F0%9F%87%B7
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxMDQuMjEuNTcuODQiLCJwb3J0IjoiODQ0MyIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJwYXRoIjoiL2xNbnNaVU40LyIsInRscyI6InRscyIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGVzdF9uYW1lIjoiVVMzNCJ9
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxNzIuNjYuMjAzLjY3IiwicG9ydCI6IjQ0MyIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJwYXRoIjoiL3dzP2VkPTIwNDgiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwidGVzdF9uYW1lIjoiVVMyOCJ9
-vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?encryption=none&mode=gun&security=tls&serviceName=vless-grpc-reality&sni=lesnoy-cherdak.duckdns.org&type=grpc&fp=ios#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?encryption=none&mode=gun&security=tls&serviceName=grpc-ru&sni=xsru1.ddnsfree.com&type=grpc&fp=firefox#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc&fp=firefox#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443/?encryption=none&flow=&security=tls&serviceName=grpc-ru&sni=xssite.webredirect.org&type=grpc&fp=ios#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://11b27c73-dca4-4275-ab10-bd4e38fcb677@129.101.104.218:8443?encryption=none&type=grpc&security=tls&sni=static.dotameridian.com&fp=chrome&alpn=h2&serviceName=32d105ea89c0#%F0%9F%87%AC%F0%9F%87%A7
 vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=ios#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?encryption=none&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=ios#%F0%9F%87%AF%F0%9F%87%B5
@@ -25,7 +22,6 @@ vless://78cb6a50-b257-4c15-a7c8-0ca280d1c013@129.101.104.218:9471?security=tls&s
 vless://774c9b17-929d-464a-bff6-08fa22cc5742@188.225.38.82:443?type=grpc&security=tls&fp=firefox&sni=origin.dgmasterai.org&serviceName=rpc.v2.ObjectService#%F0%9F%87%B2%F0%9F%87%A9
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?encryption=none&host=sync.2ml.bid&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5
-vless://ecf65acd-ea72-0002-be5f-cd23afb2722f@168.113.187.116:443?alpn=http%2F1.1&flow=xtls-rprx-vision&security=tls&sni=files.vpvi.store&fp=random#%F0%9F%87%A9%F0%9F%87%AA
 vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=api-v1-6b0eb825.vmagnum.win#%F0%9F%87%B3%F0%9F%87%B1
 vless://fb721937-6284-0001-9cbd-c3ba2cb66b4a@5.35.89.180:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=5-35-89-180.sslip.io&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@45.12.237.79:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=45-12-237-79.sslip.io&type=tcp#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
@@ -33,7 +29,6 @@ vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?encryption=none&s
 vless://00000000-0000-0001-0000-000000000000@136.148.83.71:443?encryption=none&security=tls&sni=wccfu-ru-79dc.my-fade.cloud&fp=qq&type=tcp&headerType=none#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://00000000-0000-0001-0000-000000000000@136.148.83.70:443?encryption=none&headerType=none&security=tls&sni=aszbk-ru-78dc.my-fade.cloud&type=tcp&fp=ios#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://764a1ad1-982d-4979-961f-e95617e9e96b@ndff1vk.cryposikel.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=ndff1vk.cryposikel.ru&fp=qq#%F0%9F%87%B3%F0%9F%87%B1
-vless://7dff1be7-b930-0001-a8ad-dc7850168215@136.148.83.69:443/?type=tcp&encryption=none&flow=&security=tls&sni=szqbx-ru-77dc.my-fade.cloud&fp=chrome#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp#%F0%9F%87%B8%F0%9F%87%AC
 vmess://eyJhZGQiOiIxMDMuODguMjMyLjU1IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IltPcGVuUmF5XSDwn4en8J+Ht0JSLTk3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9#Бесплатный VPN tg:VLESSFORU 🇧🇷%20t.me%2Frjsxrd
 vmess://eyJhZGQiOiI2Ni4xNjMuMTI1LjE0OSIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJbT3BlblJheV0g8J+HuvCfh7hVUy04NjQiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#Бесплатный VPN tg:VLESSFORU 🇺🇸%20t.me%2Frjsxrd
@@ -87,7 +82,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M=@51.222.155.113:5601#%F0%9F%87%A8%F0%9F%87%A6
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#%F0%9F%87%A8%F0%9F%87%A6
-vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.4:443?encryption=none&flow=xtls-rprx-vision&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ&security=reality&sni=smart-api01.burevestnik.io&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.143.31:443?encryption=none&flow=xtls-rprx-vision&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&security=reality&sid=c41e35299956dfb4&sni=glyphs.larchstatic.com&type=tcp&fp=edge#%F0%9F%87%AE%F0%9F%87%B9
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@6d0d3ct.se1.h1clayd.click:443?encryption=none&security=reality&sni=6d0d3ct.se1.h1clayd.click&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#%F0%9F%87%B8%F0%9F%87%AA
 vless://Fluffy_VPN-31IiMnqX@138.16.185.27:443?&security=reality&flow=xtls-rprx-vision&pbk=879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI&fp=firefox&sni=ya.ru&type=tcp&headerType=none&host=ya.ru&path=%2F#%F0%9F%87%B3%F0%9F%87%B1
