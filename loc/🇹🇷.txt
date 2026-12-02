@@ -2,5 +2,5 @@
 //profile-update-interval: 1
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDWWpfVHVKU0FmZFpZNldKaGxoTV9xMm9RUXE5d2pJUg==@64.49.13.137:1080#%F0%9F%87%B9%F0%9F%87%B7
-hysteria2://OhLpo1Dp9t@185.103.100.43:8444?sni=185.103.100.43&alpn=h3#%F0%9F%87%B9%F0%9F%87%B7
 vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@198.105.123.53:2083?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&security=reality&sid=8f1672adae6b9a11&sni=tajomk.co.uk&type=tcp#%F0%9F%87%B9%F0%9F%87%B7
+vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#%F0%9F%87%B9%F0%9F%87%B7
