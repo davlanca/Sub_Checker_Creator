@@ -2,9 +2,8 @@
 //profile-update-interval: 1
 
 vless://f02406d4-d795-4366-9799-c8186d6c026e@212.233.73.87:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&security=reality&sid=305321c34191f1f3&sni=kz1.stich.my&type=raw#%F0%9F%87%B0%F0%9F%87%BF
-vless://403eb770-0355-4406-be4a-4f73ffc83b71@45.8.98.88:443?flow=xtls-rprx-vision&pbk=XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc&security=reality&sid=e76f536369f582ce&sni=stats.vk-portal.net&type=tcp&fp=ios#%F0%9F%87%B0%F0%9F%87%BF
-hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@94.198.220.229:443?sni=kz1.my-cdn.org#%F0%9F%87%B0%F0%9F%87%BF
 vless://63d90679-8c8d-4e13-9687-c544127b7db3@95.57.50.157:443?security=reality&encryption=none&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz1.sky-vault.top&sid=ae64c9b46bff174a#%F0%9F%87%B0%F0%9F%87%BF
 vless://f02406d4-d795-4366-9799-c8186d6c026e@kz1.stich.my:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kz1.stich.my&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF
+vless://aa69fe44-b938-0002-9542-4fee4f8813fd@widgetnotify.cleanfoodshop.org:443?encryption=none&type=ws&security=tls&sni=widgetnotify.cleanfoodshop.org&fp=firefox&path=/media/ws/#%F0%9F%87%B0%F0%9F%87%BF
 vless://b1490307-d693-0002-8f32-a3f7cc139202@notifydeal.newbuzideas.org:443?path=%2Fmedia%2Fws%2F&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=notifydeal.newbuzideas.org#%F0%9F%87%B0%F0%9F%87%BF
 vless://6defdc56-a312-0002-aec8-d642338348e1@194.87.71.110:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=menugateway.obsch-self.co.uk&type=ws#%F0%9F%87%B0%F0%9F%87%BF
