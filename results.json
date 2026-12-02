@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-02T18:15:48.434193+00:00",
+  "generated_at": "2026-12-02T18:31:26.759864+00:00",
   "count": 1,
   "results": [
     {
       "protocol": "vless",
       "transport": "reality",
-      "host": "168.113.143.31",
+      "host": "82.202.183.4",
       "port": 443,
-      "tag": "🇮🇹",
-      "ping_ms": 4341,
-      "speed_kbps": 604,
+      "tag": "🇫🇷",
+      "ping_ms": 3842,
+      "speed_kbps": 241,
       "ru_ok": true,
-      "config": "vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.143.31:443?encryption=none&flow=xtls-rprx-vision&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&security=reality&sid=c41e35299956dfb4&sni=glyphs.larchstatic.com&type=tcp&fp=edge#%F0%9F%87%AE%F0%9F%87%B9"
+      "config": "vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.4:443?encryption=none&flow=xtls-rprx-vision&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ&security=reality&sni=smart-api01.burevestnik.io&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=ios#%F0%9F%87%AB%F0%9F%87%B7"
     }
   ]
 }
