@@ -1,5 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://740b9c33-3f1a-4269-bd09-a9fa7e4a80c1@201.24.125.191:25570?encryption=none&flow=xtls-rprx-vision&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp&fp=ios#%F0%9F%87%AB%F0%9F%87%AE
-vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@144.31.119.115:4443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&security=reality&sid=b6e0c5d0f2d5f45d&sni=bobaibiba.site&type=tcp&fp=edge#%F0%9F%87%AB%F0%9F%87%AE
+vless://9c16f982-f006-45ad-bdc3-79d5de9207ad@5.42.114.179:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=usagi.edgemint.net&pbk=adRPgUHEl3gRWZZpN4kBik0ECmYvtOtjnVmkgbBCKUg&sid=93ebd274cd953d08&fp=edge#%F0%9F%87%AB%F0%9F%87%AE
+vless://3a598392-15d7-4785-9e38-388669f7eb20@node-01.gaford.ru:2083?encryption=none&type=grpc&security=reality&sni=www.wildberries.ru&pbk=j4NbeSxveCAjwTI5Ba0HR_7bU4CpQnwOkp1lTwQs9Wk&sid=6299a93594b4b469&fp=random&serviceName=grpc#%F0%9F%87%AB%F0%9F%87%AE
