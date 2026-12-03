@@ -1,5 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://7f45b4fb-4726-4f96-bca1-e695bdbc064e@46.243.205.219:443?security=tls&sni=teplomontag.xyz&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fcatalog%2Ffeed%2FBNw3tweKSH1B#%F0%9F%87%A8%F0%9F%87%AD
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#%F0%9F%87%A8%F0%9F%87%AD
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc&fp=edge#%F0%9F%87%A8%F0%9F%87%AD
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@134.195.199.16:52014?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp&fp=edge#%F0%9F%87%A8%F0%9F%87%AD
+vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?type=tcp&security=reality&fp=chrome&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&sid=e5bf7369f94cab43&sni=www.apple.com&encryption=none#%F0%9F%87%A8%F0%9F%87%AD
