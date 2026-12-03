@@ -2,7 +2,11 @@
 //profile-update-interval: 1
 
 vless://330d23e4-cdc4-426d-be7a-1e7e307337ad@82.202.177.182:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#%F0%9F%87%AC%F0%9F%87%A7
+vless://ca416814-a49f-4994-8558-b0475df6b217@5.42.101.25:443?encryption=none&type=grpc&security=reality&sni=www.aviasales.com&pbk=9HarwPT1MLd-zfwJxICUQ_kY90kH-cnEWzzgjRP3w3k&sid=f7e740a5&fp=firefox&serviceName=grpc#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi&auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#%F0%9F%87%AC%F0%9F%87%A7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@142.202.51.22:19999#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#%F0%9F%87%AC%F0%9F%87%A7
+vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&sni=ads.x5.ru#%F0%9F%87%AC%F0%9F%87%A7
+vless://e7109e79-7211-445a-a8e5-8a2c914bee9c@46.250.250.149:2053?fp=ios&path=%2F&pbk=zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE&security=reality&sid=1ae3e2a180b2e0f8&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
+vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=edge&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
+vless://ba52cc43-700d-4040-9444-29214c98e6e0@213.176.92.168:10444?type=tcp&security=reality&flow=xtls-rprx-vision&fp=safari&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&sni=video.yandex.ru#%F0%9F%87%AC%F0%9F%87%A7
