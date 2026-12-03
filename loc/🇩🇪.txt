@@ -1,15 +1,13 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@217.149.29.186:41443?encryption=none&flow=xtls-rprx-vision&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&security=reality&sid=4e07408562be&sni=reality-local-1.concept7.ru&type=tcp&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0NAMjEzLjIwMi4yMDguMTk5OjUwMDA=#%F0%9F%87%A9%F0%9F%87%AA
-vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?flow=xtls-rprx-vision&headerType=none&path=%2F&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&security=reality&sid=10e6b484e4ec&sni=www.github.com&type=tcp&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
+vless://6130b47e-4ba3-4b3b-8d92-86989e48ec09@188.225.78.144:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=xIKQBj2hC56m7ybt0JVWWeuxYtkVf9vxHNOLDOuLqVE&security=reality&sid=a11c5d3e82b04719&sni=community-13c.paruscamp.com&type=raw#%F0%9F%87%A9%F0%9F%87%AA
+vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?flow=xtls-rprx-vision&fp=edge&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&security=reality&sid=10e6b484e4ec&sni=www.github.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 vless://3158170b-9181-4184-91d4-e0ffd5f10fd9@46.149.68.20:2100?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=id.x5.ru&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
-vless://7af1ce04-a5ec-4710-8e94-82658530cd9e@46.149.68.20:2098?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=sberbank.ru&type=tcp&fp=safari#%F0%9F%87%A9%F0%9F%87%AA
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?&security=tls&fp=chrome&sni=hy.cksurge.ir&type=tcp&headerType=none&path=%2F#%F0%9F%87%A9%F0%9F%87%AA
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&type=tcp&packetEncoding=xudp&sni=hy.cksurge.ir&fp=edge&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?type=ws&security=tls&path=/cdn/v3/live&sni=st3b6e5.rumedia-cdn.com&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
-vless://8f2e6b41-7c9d-4a3f-b5e8-2d1a9c6f4b73@xray-ccbjmk.cranl.net:443?fp=chrome&sni=xray-ccbjmk.cranl.net&path=%2Fvless&host=xray-ccbjmk.cranl.net&security=tls&type=ws#%F0%9F%87%A9%F0%9F%87%AA
-vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ads.x5.ru&fp=firefox&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&sid=802d309a6102f126&spx=%2F#%F0%9F%87%A9%F0%9F%87%AA
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@leviko-fi9113.shopingggg.ir:8009?security=tls&sni=hy.cksurge.ir&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 vless://d6e78fde-772f-4124-90c6-7d83ff55ee4c@90.156.210.113:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top#%F0%9F%87%A9%F0%9F%87%AA
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?&security=tls&sni=st3b6e5.rumedia-cdn.com&type=ws&headerType=none&host=st3b6e5.rumedia-cdn.com&path=%2Fcdn%2Fv3%2Flive#%F0%9F%87%A9%F0%9F%87%AA
+vless://7af1ce04-a5ec-4710-8e94-82658530cd9e@46.149.68.20:2098?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=sberbank.ru&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&sid=802d309a6102f126&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
+vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ads.x5.ru&fp=firefox&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&sid=802d309a6102f126&spx=%2F#%F0%9F%87%A9%F0%9F%87%AA
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#%F0%9F%87%A9%F0%9F%87%AA
+vless://4035253a-9374-4eea-9da1-acd304dc7c9d@176.57.218.230:443?encryption=none&flow=xtls-rprx-vision&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&security=reality&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top&spx=%2F&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
+vless://a92573b2-9d32-4e0a-9c60-98a7232b7694@37.139.42.179:443?path=%2Fe8ws&security=tls&sni=vivozim.vyvoz-musora.cc&type=ws&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
