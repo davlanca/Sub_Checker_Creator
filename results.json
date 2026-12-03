@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:41:28.905225+00:00",
+  "generated_at": "2026-12-03T14:42:49.630098+00:00",
   "count": 213,
   "results": [
     {
@@ -219,7 +219,7 @@
       "tag": "🇺🇸",
       "ping_ms": 5773,
       "speed_kbps": 101,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://f876a6ee-ae60-46c2-8d69-22e50ab287e5@104.207.135.85:8443?security=tls&type=ws&path=%2F&host=z0oz5crz.easyiran.org&sni=z0oz5crz.easyiran.org&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -230,7 +230,7 @@
       "tag": "",
       "ping_ms": 4651,
       "speed_kbps": 54,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJhZGQiOiIxMDQuMTcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInYiOiIyIiwidHlwZSI6Im5vbmUiLCJzY3kiOiJhdXRvIiwicHMiOiJbT3BlblJheV0g8J+MkFhYLTExNSJ9#%F0%9F%87%A8%F0%9F%87%B4%20%5BVM%5D%20%D0%9A%D0%BE%D0%BB%D1%83%D0%BC%D0%B1%D0%B8%D1%8F%20%23438%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd"
     },
     {
@@ -241,7 +241,7 @@
       "tag": "🇺🇸",
       "ping_ms": 7297,
       "speed_kbps": 99,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxNzIuNjcuMTYxLjE0NCIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsInBhdGgiOiIvbE1uc1pVTjQvIiwidGxzIjoidGxzIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0ZXN0X25hbWUiOiJVUzkifQ"
     },
     {
@@ -252,7 +252,7 @@
       "tag": "",
       "ping_ms": 2597,
       "speed_kbps": 138,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJhZGQiOiIxODguMTE0Ljk3LjYiLCJhaWQiOiIwIiwiYWxwbiI6Imh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0IjoiODQ0MyIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidiI6IjIiLCJ0eXBlIjoibm9uZSIsInNjeSI6ImF1dG8iLCJwcyI6IvCfh7rwn4e4IFVuaXRlZCBTdGF0ZXMgfCBURzogQEhhcmRWcG5fcm9ib3QifQ#%20t.me%2Frjsxrd"
     },
     {
@@ -362,7 +362,7 @@
       "tag": "🇺🇸",
       "ping_ms": 5035,
       "speed_kbps": 108,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@a.55-p1.kdns.fr:443?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&allowInsecure=0&sni=a.55-p1.kdns.fr#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -373,7 +373,7 @@
       "tag": "🇯🇵",
       "ping_ms": 855,
       "speed_kbps": 788,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?alpn=h2%2Chttp%2F1.1&encryption=none&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=ios#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -494,7 +494,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 5475,
       "speed_kbps": 537,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://00000000-0000-0001-0000-000000000000@212.41.28.104:443?&security=tls&fp=chrome&sni=akzvjfpucditncujua.fcloudservices.site&type=tcp&headerType=none&path=%2F#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     },
     {
@@ -1121,7 +1121,7 @@
       "tag": "🇩🇪",
       "ping_ms": 966,
       "speed_kbps": 102,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@178.162.254.38:8388#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -1132,7 +1132,7 @@
       "tag": "🇨🇦",
       "ping_ms": 11318,
       "speed_kbps": 80,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.141.125:445#%F0%9F%87%A8%F0%9F%87%A6"
     },
     {
@@ -1143,7 +1143,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 11968,
       "speed_kbps": 63,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     },
     {
@@ -1154,7 +1154,7 @@
       "tag": "🇨🇦",
       "ping_ms": 2659,
       "speed_kbps": 209,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#%F0%9F%87%A8%F0%9F%87%A6"
     },
     {
@@ -1165,7 +1165,7 @@
       "tag": "🇭🇰",
       "ping_ms": 906,
       "speed_kbps": 124,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206ajREZGRmVmgzek9OMXMzV2ZibWRuMldXaExDV0FhT0p5S3FkZUt2eGg0QT0@27.124.5.86:8388#%F0%9F%87%AD%F0%9F%87%B0"
     },
     {
@@ -1176,7 +1176,7 @@
       "tag": "🇨🇦",
       "ping_ms": 418,
       "speed_kbps": 1210,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#%F0%9F%87%A8%F0%9F%87%A6"
     },
     {
@@ -1187,7 +1187,7 @@
       "tag": "🇨🇦",
       "ping_ms": 1408,
       "speed_kbps": 170,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6"
     },
     {
@@ -1209,7 +1209,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 6061,
       "speed_kbps": 70,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+PtOKAjeKYoO+4jyIsImFkZCI6IjE4OC4xMTQuOTkuMTM3IiwicG9ydCI6IjgwIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwicGF0aCI6Ii93cyIsInRscyI6IiIsInNuaSI6IiIsInRlc3RfbmFtZSI6IlVTNDYifQ"
     },
     {
@@ -2232,7 +2232,7 @@
       "tag": "🇺🇸",
       "ping_ms": 1046,
       "speed_kbps": 2544,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://327b1113-049e-4256-8d72-8815643dbb65@148.135.86.162:10000?flow=xtls-rprx-vision&fp=random&pbk=DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU&security=reality&sid=a1b2c3d4&sni=addons.mozilla.org&type=tcp#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -2243,7 +2243,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 5496,
       "speed_kbps": 154,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@130.49.189.146:443?encryption=none&flow=xtls-rprx-vision&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=sklad-zapchastey.autorazbor.org&type=tcp&fp=safari#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     },
     {
@@ -2254,7 +2254,7 @@
       "tag": "🇳🇱",
       "ping_ms": 2767,
       "speed_kbps": 531,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@daa46eg.nl1.h1clayd.click:443?type=grpc&security=reality&sni=daa46eg.nl1.h1clayd.click&pbk=LMiO1b7zVtDlfq-UTMF5kH-t7ZSpSXFZtfHyzpuaakw&sid=95ce98cc858148a4&fp=chrome&serviceName=380e705f175f#%F0%9F%87%B3%F0%9F%87%B1"
     },
     {
@@ -2265,7 +2265,7 @@
       "tag": "🇳🇱",
       "ping_ms": 2888,
       "speed_kbps": 534,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@4f1fa3g.nl1.h1clayd.click:443?pbk=TKUb_Acd9xO6EvPVHMj2iRZdFT8dppwsZmEXVMi_pG4&security=reality&serviceName=cf3cb38f2f3e&sid=f8c990815ef9aa9d&sni=4f1fa3g.nl1.h1clayd.click&type=grpc&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1"
     },
     {
@@ -2276,7 +2276,7 @@
       "tag": "🇩🇪",
       "ping_ms": 1012,
       "speed_kbps": 550,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdvymxi.cvewfjg.shop:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&security=reality&sid=7a76f3c4b9dd&sni=www.cloudflare.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -2287,7 +2287,7 @@
       "tag": "🇺🇸",
       "ping_ms": 898,
       "speed_kbps": 254,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?&security=reality&flow=xtls-rprx-vision&pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&sid=96c3071ad2ae0e73&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -2298,7 +2298,7 @@
       "tag": "🇳🇱",
       "ping_ms": 1432,
       "speed_kbps": 629,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://2e7c6265-6933-4a91-bd43-b4fd2e9566c8@51.15.16.68:2053?fp=safari&pbk=nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o&security=reality&sid=e9272cf492b43a48&sni=www.apple.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1"
     },
     {
@@ -2309,7 +2309,7 @@
       "tag": "🇰🇷",
       "ping_ms": 1061,
       "speed_kbps": 550,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://97b915bb-f536-4565-8044-8c11b6cf8fd7@151.245.106.49:2053?fp=firefox&pbk=x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY&security=reality&sid=c78cf8492031bfb0&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7"
     },
     {
@@ -2320,7 +2320,7 @@
       "tag": "🇭🇰",
       "ping_ms": 1714,
       "speed_kbps": 61,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://11a2709f-a1aa-4b97-9212-4d5cb0c83e53@38.207.178.28:20086?flow=xtls-rprx-vision&security=reality&sni=www.paypal.com&fp=firefox&pbk=fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0"
     },
     {
@@ -2331,7 +2331,7 @@
       "tag": "🇳🇱",
       "ping_ms": 10904,
       "speed_kbps": 116,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://5ed9f5c9-1d49-4205-a8c5-edb59edbf005@nl27.umarketvpn.pro:443?encryption=none&flow=xtls-rprx-vision&pbk=hAjl54rSug_pllaOPwgZ-vcOxzuVrUbNhrES8YfPb1s&security=reality&sid=4a15243f5a9c8029&sni=nl27.umarketvpn.pro&type=tcp&fp=ios#%F0%9F%87%B3%F0%9F%87%B1"
     },
     {
@@ -2342,7 +2342,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 11384,
       "speed_kbps": 81,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4035253a-9374-4eea-9da1-acd304dc7c9d@176.57.218.230:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=edge.copperkiln.top&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&fp=firefox&spx=/#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     }
   ]
