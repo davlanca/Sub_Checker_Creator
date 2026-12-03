@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 
 vless://774c9b17-929d-464a-bff6-08fa22cc5742@188.225.38.82:443?encryption=none&security=tls&serviceName=rpc.v2.ObjectService&sni=origin.dgmasterai.org&type=grpc&fp=ios#%F0%9F%87%B2%F0%9F%87%A9
+vless://774c9b17-929d-464a-bff6-08fa22cc5742@188.225.44.208:443?encryption=none&security=tls&serviceName=rpc.v2.ObjectService&sni=origin.dgmasterai.org&type=grpc&fp=edge#%F0%9F%87%B2%F0%9F%87%A9
 vless://e45aa4c8-cda6-41a3-b153-634051691463@md1.h1cloud.net:25102?encryption=none&flow=xtls-rprx-vision&pbk=LPBhH2U82T3ZzXLF5Xo83EQhczGaQyUW8xECRrfhghc&security=reality&sid=3ccb17&sni=s-25102.md1.h1clayd.click&spx=%2F8a2d84b0f3acda6&type=tcp&fp=ios#%F0%9F%87%B2%F0%9F%87%A9
 vless://ca416814-a49f-4994-8558-b0475df6b217@194.110.247.29:443?encryption=none&type=grpc&security=reality&sni=www.aviasales.com&pbk=vpiV7ukvAQVCWcc5GDc9nhn0H1xedFeKmMXFEDChJiY&sid=0d7fa202&fp=firefox&serviceName=grpc#%F0%9F%87%B2%F0%9F%87%A9
