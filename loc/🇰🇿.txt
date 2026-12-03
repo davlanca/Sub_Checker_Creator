@@ -1,8 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://a293bea2-63cb-4e17-aa39-48651d8d3a13@kz3.sky-vault.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kz3.sky-vault.top&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@kzsll2.fastdbn.com:8443?encryption=none&type=grpc&security=reality&sni=ftp.debian.org&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&fp=qq&serviceName=ftp.debian.org#%F0%9F%87%B0%F0%9F%87%BF
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@176.123.181.108:8443?security=reality&sni=ftp.debian.org&fp=qq&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&type=grpc&serviceName=ftp.debian.org&packetEncoding=xudp&encryption=none#%F0%9F%87%B0%F0%9F%87%BF
-vless://a293bea2-63cb-4e17-aa39-48651d8d3a13@95.57.50.158:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=kz2.sky-vault.top&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
 vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?encryption=none&type=tcp&security=reality&sni=google.com&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF
