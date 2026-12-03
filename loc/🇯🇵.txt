@@ -1,15 +1,8 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://711b6476-63fc-4f01-b4e0-d44e17d79383@80.240.18.227:10051?encryption=none&host=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&type=ws&fp=ios#%F0%9F%87%AF%F0%9F%87%B5
 vless://58284204-aea7-44cd-930a-21091b12f1a6@178.105.133.160:4443?encryption=none&host=ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev&type=ws&fp=edge#%F0%9F%87%AF%F0%9F%87%B5
-vless://8a33714d-74c3-4499-99df-825dfe9f3198@57.129.130.34:52014?encryption=none&host=ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev&type=ws&fp=edge#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.0.207:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.0.168:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.185:5555#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?alpn=h2%2Chttp%2F1.1&encryption=none&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=ios#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&security=tls&sni=sync.2ml.bid&type=grpc&authority=&serviceName=v3-direct&mode=gun#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid&host=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
@@ -19,6 +12,4 @@ vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJlMDg1NjUw
 vmess://eyJ2IjoiMiIsInBzIjoi8J+Hr/Cfh7UiLCJhZGQiOiIxNjguMTM4LjQzLjc1IiwicG9ydCI6IjgwIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiMTY4LjEzOC40My43NSIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJ0bHMiOiIiLCJzbmkiOiIxNjguMTM4LjQzLjc1IiwiYWxwbiI6IiIsImZwIjoiIiwiaW5zZWN1cmUiOiIwIiwidmNuIjoiIiwicGNzIjoiIn0
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.21.76.96:443?encryption=none&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=safari#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#%F0%9F%87%AF%F0%9F%87%B5
 vless://7e622534-4a90-40ba-bb30-5cb5403be121@45.77.241.190:8441?encryption=none&fp=chrome&host=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&path=/%40Marisa_kristi&security=tls&sni=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&type=ws#%F0%9F%87%AF%F0%9F%87%B5
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@38.207.178.173:2087?security=tls&sni=jp3.yohototo.top&type=ws&host=jp3.yohototo.top&path=%2Ftyxyws&fp=unsafe&allowInsecure=0#%F0%9F%87%AF%F0%9F%87%B5
