@@ -1,6 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://008b075f-7e6a-4671-ba93-37a6659d4be3@smart-api01.burevestnik.io:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=smart-api01.burevestnik.io&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ&fp=firefox&spx=/#%F0%9F%87%AB%F0%9F%87%B7
 vless://008b075f-7e6a-4671-ba93-37a6659d4be3@82.202.177.107:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ&security=reality&sni=smart-api01.burevestnik.io&type=raw#%F0%9F%87%AB%F0%9F%87%B7
-hysteria2://ab92c3c2-8ffa-4818-a54b-d901b00e348b@voronezh.autorazbor.org:443?security=tls&alpn=h3&insecure=0&sni=voronezh.autorazbor.org#%F0%9F%87%AB%F0%9F%87%B7
+vless://008b075f-7e6a-4671-ba93-37a6659d4be3@smart-api01.burevestnik.io:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=smart-api01.burevestnik.io&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ&fp=chrome&spx=/#%F0%9F%87%AB%F0%9F%87%B7
