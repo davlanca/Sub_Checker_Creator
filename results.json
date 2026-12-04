@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:11:27.044622+00:00",
+  "generated_at": "2026-12-04T02:11:40.104746+00:00",
   "count": 176,
   "results": [
     {
@@ -1913,7 +1913,7 @@
       "tag": "🇹🇷",
       "ping_ms": 1721,
       "speed_kbps": 538,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://ee76f6a6-6d4f-4373-b1eb-46b6a68f4ed7@185.231.112.165:4545?encryption=none&fp=firefox&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&security=reality&sid=1d1307693a8f18f9&sni=www.aparat.com&type=xhttp#%F0%9F%87%B9%F0%9F%87%B7"
     },
     {
@@ -1924,7 +1924,7 @@
       "tag": "🇺🇸",
       "ping_ms": 2653,
       "speed_kbps": 579,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://dfcaf0b8-9391-4707-bc39-27f9f0ddc93b@48.102.176.179:443?flow=xtls-rprx-vision&security=reality&sni=cavestory.one&fp=firefox&pbk=0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic&sid=813ff385cdf4#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -1935,7 +1935,7 @@
       "tag": "🇩🇪",
       "ping_ms": 5808,
       "speed_kbps": 110,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA"
     }
   ]
