@@ -1,5 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.142:443?encryption=none&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&security=reality&sid=8c5d1aac44870976&sni=frames.larchstatic.com&fp=safari#%F0%9F%87%AA%F0%9F%87%AA
-vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@82.47.22.201:8443?encryption=none&mode=gun&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&security=reality&sid=4a5f04a5ea205fc3&sni=ee.aksay.pro&type=grpc&fp=edge#%F0%9F%87%AA%F0%9F%87%AA
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.142:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&security=reality&sid=8c5d1aac44870976&sni=frames.larchstatic.com&type=tcp#%F0%9F%87%AA%F0%9F%87%AA
+vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@ee.aksay.pro:8443?encryption=none&type=grpc&mode=gun&security=reality&sni=ee.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%AA%F0%9F%87%AA

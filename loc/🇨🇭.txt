@@ -1,5 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#%F0%9F%87%A8%F0%9F%87%AD
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt3.h1clayd.click:443?type=raw&security=reality&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt3.h1clayd.click#%F0%9F%87%A8%F0%9F%87%AD
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?encryption=none&insecure=0&mode=gun&security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc&fp=safari#%F0%9F%87%A8%F0%9F%87%AD
+vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@179.43.188.13:443?security=reality&encryption=none&pbk=VD978V7z6zBtPF4aKj1BayRaKusCUiTo7klSylUUtl4&fp=firefox&type=grpc&sni=cdn.shopify.com&sid=aea6d979dcc6ae30&mode=gun#%F0%9F%87%A8%F0%9F%87%AD
