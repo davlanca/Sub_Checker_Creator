@@ -1,4 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc&fp=edge#%F0%9F%87%A8%F0%9F%87%AD
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=138-124-86-230-sslip-io&allowInsecure=0&sni=138-124-86-230.sslip.io#%F0%9F%87%A8%F0%9F%87%AD
+vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@179.43.188.10:8443?security=reality&sni=no.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3&type=grpc&mode=gun&encryption=none#%F0%9F%87%A8%F0%9F%87%AD
+vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@138.124.252.53:443?flow=xtls-rprx-vision&security=reality&sni=kinoklub-20261201.poiskfilma.org&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%AD
