@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:41:12.968332+00:00",
+  "generated_at": "2026-12-04T07:43:29.577911+00:00",
   "count": 177,
   "results": [
     {
@@ -142,7 +142,7 @@
       "tag": "",
       "ping_ms": 13260,
       "speed_kbps": 88,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJhZGQiOiIxODguMTE0Ljk3LjYiLCJhaWQiOiIwIiwiYWxwbiI6Imh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0IjoiODQ0MyIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidiI6IjIiLCJ0eXBlIjoibm9uZSIsInNjeSI6ImF1dG8iLCJwcyI6IvCfh7rwn4e4IFVuaXRlZCBTdGF0ZXMgfCBURzogQEhhcmRWcG5fcm9ib3QifQ#%20t.me%2Frjsxrd"
     },
     {
@@ -241,7 +241,7 @@
       "tag": "🇩🇪",
       "ping_ms": 7968,
       "speed_kbps": 58,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://a5ab68e6-705d-4df6-af68-a6968d11f0bb@179.254.166.7:443?security=tls&sni=slotsecondary.cleanfoodshop.org&fp=firefox&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -813,7 +813,7 @@
       "tag": "🇨🇦",
       "ping_ms": 4574,
       "speed_kbps": 2321,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vmess://eyJwcyI6IvCfh6jwn4emIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJwYXRoIjoiLyIsInNjeSI6ImF1dG8iLCJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJ0bHMiOiJub25lIiwicG9ydCI6IjE4MDAwIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJob3N0IjoiIn0"
     },
     {
