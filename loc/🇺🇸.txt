@@ -1,18 +1,16 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://cb91917a-3fc3-4876-a8de-927625dd4283@94.183.195.211:20015?security=reality&sni=eu73.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%F0%9F%87%BA%F0%9F%87%B8
-vless://cb91917a-3fc3-4876-a8de-927625dd4283@eu124.cdn77.icu:8443?encryption=none&type=tcp&security=reality&sni=eu81.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjMuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1ANDUuODYuNTEuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 vless://e3ffef16-bbaf-410a-b7d7-7ad1d7e16c2a@nl-media.raspitova.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl-media.raspitova.com&pbk=MXFKELJGNOlnlbOt0CYrUenpguwwBWGDOLNDWyswFG4&sid=1c7dcdf5f41628b4&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@1.55-p1.kdns.fr:443?sni=1.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@aaaaaaaa.55-p1.kdns.fr:443?sni=aaaaaaaa.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@s.55-p1.kdns.fr:443?sni=s.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@1.55-p1.kdns.fr:443?sni=1.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuOToxOTk5OQ==#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@a.55-p1.kdns.fr:443?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&allowInsecure=0&sni=a.55-p1.kdns.fr#%F0%9F%87%BA%F0%9F%87%B8
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@zzz.55-p1.kdns.fr:443?sni=zzz.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?sni=sssss.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@s.55-p1.kdns.fr:443?sni=s.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@zzz.55-p1.kdns.fr:443?sni=zzz.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 vmess://eyJhZGQiOiIxMDQuMTguMzcuMTE2IiwiYWlkIjoiMCIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJuZXQiOiJ3cyIsInBhdGgiOiIvd3MiLCJwb3J0IjoiODAiLCJzY3kiOiJhdXRvIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIiwicHMiOiLwn4e68J+HuCJ9
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxODguMTE0Ljk5LjEzNyIsInBvcnQiOiI4MCIsImlkIjoiMGNmNmQ5NzAtM2YxZC00YWFlLWE5ODktOTJhOGY3NmFlM2RiIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJob3N0Ijoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInBhdGgiOiIvd3MiLCJ0bHMiOiIiLCJzbmkiOiIiLCJ0ZXN0X25hbWUiOiJVUzgifQ
 vless://dfcaf0b8-9391-4707-bc39-27f9f0ddc93b@48.102.176.179:443?flow=xtls-rprx-vision&security=reality&sni=cavestory.one&fp=firefox&pbk=0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic&sid=813ff385cdf4#%F0%9F%87%BA%F0%9F%87%B8

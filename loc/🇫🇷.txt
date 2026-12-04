@@ -1,7 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://cb91917a-3fc3-4876-a8de-927625dd4283@94.183.195.211:20028?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8#%F0%9F%87%AB%F0%9F%87%B7
-vless://cb91917a-3fc3-4876-a8de-927625dd4283@eu124.cdn77.icu:20028?encryption=none&type=tcp&security=reality&sni=eu124.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7
+vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8456?path=%2Fws&security=tls&sni=upload.plumstatic.com&type=ws&fp=safari#%F0%9F%87%AB%F0%9F%87%B7
 vless://081fa8c0-724c-4b0a-aa76-6380ec91b387@82.202.179.108:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=h5.smart-life.agency&type=grpc#%F0%9F%87%AB%F0%9F%87%B7
 vless://e3ffef16-bbaf-410a-b7d7-7ad1d7e16c2a@eu16.raspitova.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=eu16.raspitova.com&pbk=Bris0SzCZip3JKeJv4OWhVOw8zaYvlIaH28vJ_PlOyU&sid=1c3615ea08414021&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7
