@@ -2,8 +2,6 @@
 //profile-update-interval: 1
 
 hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%87%B3%F0%9F%87%B1
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi&auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%B3%F0%9F%87%B1
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi&auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&path=%2f&allow_insecure=1#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi&path=%2f&allow_insecure=1#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
