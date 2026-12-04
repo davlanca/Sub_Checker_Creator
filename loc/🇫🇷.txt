@@ -2,5 +2,12 @@
 //profile-update-interval: 1
 
 vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8456?path=%2Fws&security=tls&sni=upload.plumstatic.com&type=ws&fp=safari#%F0%9F%87%AB%F0%9F%87%B7
+trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7
+trojan://loFIxnzejQ@ru-1.krugvpn.me:443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
+vless://c26c9191-fa67-4822-9b60-bc2eddd06e01@109.73.199.199:8443?encryption=none&type=grpc&security=reality&sni=es.nyakawai.shop&pbk=zcLF6-DiUMks2BYOy5rf2zn00Nr0YlklrPJ1pvacynU&sid=65499bdd9dbd75c5&fp=firefox&serviceName=grpc#%F0%9F%87%AB%F0%9F%87%B7
+vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#%F0%9F%87%AB%F0%9F%87%B7
+vless://923395a8-1c24-4ac7-9d61-60fc64f855cc@185.86.145.55:10468?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TzcWHQDkBtuvqke58IcVWVRgd_0yg0xOmNtkVraaoCc&security=reality&sid=50d804352b530bed&sni=wn-fr47.static-s3.org&type=raw#%F0%9F%87%AB%F0%9F%87%B7
 vless://081fa8c0-724c-4b0a-aa76-6380ec91b387@82.202.179.108:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=h5.smart-life.agency&type=grpc#%F0%9F%87%AB%F0%9F%87%B7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.42:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
 vless://e3ffef16-bbaf-410a-b7d7-7ad1d7e16c2a@eu16.raspitova.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=eu16.raspitova.com&pbk=Bris0SzCZip3JKeJv4OWhVOw8zaYvlIaH28vJ_PlOyU&sid=1c3615ea08414021&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7
