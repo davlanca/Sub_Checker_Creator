@@ -1,8 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://a39d759f-e24f-4be1-b6d4-2829c40a7621@157.22.192.226:8445?security=reality&pbk=KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U&fp=chrome&flow=xtls-rprx-vision&sni=cdn.pl9.h1clayd.click&sid=022706ea9525069e#%F0%9F%87%B5%F0%9F%87%B1
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
+vless://a39d759f-e24f-4be1-b6d4-2829c40a7621@157.22.192.226:8445?flow=xtls-rprx-vision&pbk=KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U&security=reality&sid=022706ea9525069e&sni=cdn.pl9.h1clayd.click#%F0%9F%87%B5%F0%9F%87%B1
 vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?encryption=none&flow=xtls-rprx-vision&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
 vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@waw.projectcube.tech:8443?encryption=none&type=grpc&mode=gun&security=reality&sni=waw.projectcube.tech&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%B5%F0%9F%87%B1
 trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@static.24ip.me:443?type=tcp&security=tls&fp=firefox&sni=static.24ip.me&alpn=h2,http/1.1#%F0%9F%87%B5%F0%9F%87%B1
