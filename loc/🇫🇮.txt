@@ -1,4 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://7789434d-eaf7-46f6-9105-0875980204b6@6a51dft.fi15.nodegate.club:443?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&sni=6a51dft.fi15.nodegate.club&fp=firefox&pbk=MyAn98YQU4hrxxDWZfdmgqlpidVHSdkPPqNME6sIeFE&sid=6a4db4376b11b723#%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
+vless://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
