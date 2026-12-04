@@ -1,6 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://e3ffef16-bbaf-410a-b7d7-7ad1d7e16c2a@hel11.kolnabo.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=hel11.kolnabo.com&pbk=Zui_yVNvYZOm9HsBWBpwXuDMd4A3ewOXJOqusxuHUB4&sid=e7655d9a5ed5ac43&fp=firefox#%F0%9F%87%A6%F0%9F%87%AA
-vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@168.113.143.63:443?encryption=none&flow=xtls-rprx-vision&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=ios#%F0%9F%87%A6%F0%9F%87%AA
-vless://d165a2bd-4e77-4d88-a8d8-912c5232827b@94.183.167.221:443?flow=xtls-rprx-vision&security=reality&sni=pl.srv.hiddenmedia.pw&fp=firefox&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402#%F0%9F%87%A6%F0%9F%87%AA
+vless://d165a2bd-4e77-4d88-a8d8-912c5232827b@94.183.167.221:443?flow=xtls-rprx-vision&security=reality&sni=pl.srv.hiddenmedia.pw&fp=firefox&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%AA
+vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@168.113.143.63:443?encryption=none&flow=xtls-rprx-vision&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=edge#%F0%9F%87%A6%F0%9F%87%AA
