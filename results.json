@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:41:07.746679+00:00",
+  "generated_at": "2026-12-04T01:41:28.407160+00:00",
   "count": 218,
   "results": [
     {
@@ -131,7 +131,7 @@
       "tag": "",
       "ping_ms": 5569,
       "speed_kbps": 220,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJhZGQiOiIxMDQuMTcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInYiOiIyIiwidHlwZSI6Im5vbmUiLCJzY3kiOiJhdXRvIiwicHMiOiJbT3BlblJheV0g8J+MkFhYLTExNSJ9#%F0%9F%87%A8%F0%9F%87%B4%20%5BVM%5D%20%D0%9A%D0%BE%D0%BB%D1%83%D0%BC%D0%B1%D0%B8%D1%8F%20%23438%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd"
     },
     {
@@ -142,7 +142,7 @@
       "tag": "",
       "ping_ms": 1584,
       "speed_kbps": 299,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJhZGQiOiIxODguMTE0Ljk3LjYiLCJhaWQiOiIwIiwiYWxwbiI6Imh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0IjoiODQ0MyIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidiI6IjIiLCJ0eXBlIjoibm9uZSIsInNjeSI6ImF1dG8iLCJwcyI6IvCfh7rwn4e4IFVuaXRlZCBTdGF0ZXMgfCBURzogQEhhcmRWcG5fcm9ib3QifQ#%20t.me%2Frjsxrd"
     },
     {
@@ -648,7 +648,7 @@
       "tag": "🇭🇰",
       "ping_ms": 2310,
       "speed_kbps": 791,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com:443?sni=00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0"
     },
     {
@@ -659,7 +659,7 @@
       "tag": "🇭🇰",
       "ping_ms": 2241,
       "speed_kbps": 1023,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "hysteria2://20f87b02-0eaa-11eb-8684-f23c913c8d2b@7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com:443?sni=7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0"
     },
     {
@@ -670,7 +670,7 @@
       "tag": "🇭🇰",
       "ping_ms": 1712,
       "speed_kbps": 458,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@e2d73212-tpneo0-u5ip77-duku.hk3.hyhuawei.com:443?sni=e2d73212-tpneo0-u5ip77-duku.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0"
     },
     {
@@ -681,7 +681,7 @@
       "tag": "🇭🇰",
       "ping_ms": 1607,
       "speed_kbps": 437,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "hysteria2://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@206d5e78-tpneo0-ttyjoe-ieln.hk3.hyhuawei.com:443?sni=206d5e78-tpneo0-ttyjoe-ieln.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0"
     },
     {
@@ -2375,7 +2375,7 @@
       "tag": "🇦🇪",
       "ping_ms": 763,
       "speed_kbps": 782,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://d165a2bd-4e77-4d88-a8d8-912c5232827b@94.183.167.221:443?flow=xtls-rprx-vision&security=reality&sni=pl.srv.hiddenmedia.pw&fp=firefox&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402#%F0%9F%87%A6%F0%9F%87%AA"
     },
     {
@@ -2386,7 +2386,7 @@
       "tag": "🇩🇪",
       "ping_ms": 8278,
       "speed_kbps": 243,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -2397,7 +2397,7 @@
       "tag": "🇺🇸",
       "ping_ms": 2807,
       "speed_kbps": 597,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://dfcaf0b8-9391-4707-bc39-27f9f0ddc93b@48.102.176.179:443?flow=xtls-rprx-vision&security=reality&sni=cavestory.one&fp=firefox&pbk=0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic&sid=813ff385cdf4#%F0%9F%87%BA%F0%9F%87%B8"
     }
   ]
