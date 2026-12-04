@@ -1,8 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://152e34a7-25d7-4294-9c00-83e049cf0778@45.81.33.91:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi-1.cdn.fast1984.io&pbk=dFgE13r1tqFYqISzNiBcAlb72SBdyVX4dD1arhuIeAg&sid=acbcd627784ae33c&fp=ios#%F0%9F%87%AB%F0%9F%87%AE
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
-vless://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=ACtNYtT9w2oh_-shJyT9eG-X_DzCy0MN2JIG4EUAwCw&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#%F0%9F%87%AB%F0%9F%87%AE
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
-vless://8f61d1d6-8e48-45f9-a0aa-700adf99a2f9@love.getsrvbot.xyz:443?encryption=none&flow=xtls-rprx-vision&pbk=x1lAN9wifZEuBBLwPkgsQ6W1XxhHLVlkgYN1K5vrGUQ&security=reality&sid=386de82f0ed53b98&sni=love.getsrvbot.xyz&type=tcp&fp=ios#%F0%9F%87%AB%F0%9F%87%AE
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?security=reality&encryption=none&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&headerType=none&fp=chrome&spx=/&type=tcp&sni=648bddt.fi6.hopnode.icu&sid=2ded94f2e874a146#%F0%9F%87%AB%F0%9F%87%AE
