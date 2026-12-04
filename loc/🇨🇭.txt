@@ -2,3 +2,4 @@
 //profile-update-interval: 1
 
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc&fp=edge#%F0%9F%87%A8%F0%9F%87%AD
+vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@179.43.188.10:8443?encryption=none&type=grpc&mode=gun&security=reality&sni=no.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%A8%F0%9F%87%AD

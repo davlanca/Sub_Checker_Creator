@@ -1,12 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://4035253a-9374-4eea-9da1-acd304dc7c9d@176.57.218.230:443/?encryption=none&flow=xtls-rprx-vision&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&security=reality&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top&type=tcp&fp=random#%F0%9F%87%A9%F0%9F%87%AA
 vless://4035253a-9374-4eea-9da1-acd304dc7c9d@176.57.218.230:443?encryption=none&flow=xtls-rprx-vision&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&security=reality&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top&spx=%2F&type=tcp&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
-vless://4035253a-9374-4eea-9da1-acd304dc7c9d@78.40.219.243:443?encryption=none&flow=xtls-rprx-vision&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&security=reality&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top&type=tcp&fp=random#%F0%9F%87%A9%F0%9F%87%AA
 vless://d6e78fde-772f-4124-90c6-7d83ff55ee4c@90.156.210.113:443?&security=reality&flow=xtls-rprx-vision&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&fp=firefox&sni=edge.copperkiln.top&type=tcp&headerType=none&host=edge.copperkiln.top&path=%2F#%F0%9F%87%A9%F0%9F%87%AA
+vless://4035253a-9374-4eea-9da1-acd304dc7c9d@78.40.219.243:443?encryption=none&flow=xtls-rprx-vision&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&security=reality&sid=3f8f63d4b2a5226f&sni=edge.copperkiln.top&type=tcp&fp=random#%F0%9F%87%A9%F0%9F%87%AA
 vless://4035253a-9374-4eea-9da1-acd304dc7c9d@176.57.218.230:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=edge.copperkiln.top&fp=chrome&security=reality&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%87%A9%F0%9F%87%AA
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%A9%F0%9F%87%AA
 vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?security=reality&encryption=none&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.github.com&sid=10e6b484e4ec#%F0%9F%87%A9%F0%9F%87%AA
 vless://554c6aaa-2265-4fe4-be51-f2d3b32b4250@direct.newsportal.click:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=max.ru&pbk=eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI&sid=10e8df4315515493&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-vless://ca416814-a49f-4994-8558-b0475df6b217@95.215.108.39:443/?type=grpc&encryption=none&flow=&serviceName=grpc&sni=www.redhat.com&fp=firefox&security=reality&pbk=IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0&sid=aff2c9d6&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AA
