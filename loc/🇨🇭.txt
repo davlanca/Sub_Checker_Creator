@@ -1,15 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&security=reality&sid=19253fae84102271&sni=www.cloudflare.com&type=raw#%F0%9F%87%A8%F0%9F%87%AD
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.190.215.251:19999#%F0%9F%87%A8%F0%9F%87%AD
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#%F0%9F%87%A8%F0%9F%87%AD
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?encryption=none&insecure=0&mode=gun&security=tls&serviceName=138-124-86-230-sslip-io&sni=138-124-86-230.sslip.io&type=grpc&fp=safari#%F0%9F%87%A8%F0%9F%87%AD
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#%F0%9F%87%A8%F0%9F%87%AD
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:443?sni=ch.alderfield.apruxdomain.xyz#%F0%9F%87%A8%F0%9F%87%AD
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@134.195.199.16:52014?flow=xtls-rprx-vision&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A8%F0%9F%87%AD
-vless://71fc1517-a797-459d-9b01-ab495dbe17e6@138.124.249.126:2413?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&sni=m6ct.mediastok.shop#%F0%9F%87%A8%F0%9F%87%AD
-vless://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=IjBXHXzQqi_g7x3OPTVkoCRnne4SHm4WMWtWpDOk0ks&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#%F0%9F%87%A8%F0%9F%87%AD
-vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?type=tcp&security=reality&fp=chrome&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&sid=e5bf7369f94cab43&sni=www.apple.com&encryption=none#%F0%9F%87%A8%F0%9F%87%AD
-vless://71fc1517-a797-459d-9b01-ab495dbe17e6@m6ct.mediastok.shop:2413?type=tcp&headerType=none&security=reality&encryption=none&sni=m6ct.mediastok.shop&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&flow=xtls-rprx-vision#%F0%9F%87%A8%F0%9F%87%AD
 vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@179.43.188.13:443?security=reality&encryption=none&pbk=VD978V7z6zBtPF4aKj1BayRaKusCUiTo7klSylUUtl4&fp=firefox&type=grpc&sni=cdn.shopify.com&sid=aea6d979dcc6ae30&mode=gun#%F0%9F%87%A8%F0%9F%87%AD
