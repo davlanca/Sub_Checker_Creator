@@ -1,8 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8456?path=%2Fws&security=tls&sni=upload.plumstatic.com&type=ws&fp=edge#%F0%9F%87%AB%F0%9F%87%B7
-trojan://loFIxnzejQ@ru-1.krugvpn.me:443?alpn=h2&headerType=&insecure=0&security=tls&sni=n1.krugvpn.me&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
+trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?alpn=h2&headerType=&insecure=0&security=tls&sni=n1.krugvpn.me&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
 vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.175:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
