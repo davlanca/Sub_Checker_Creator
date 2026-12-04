@@ -1,9 +1,8 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8564?pbk=Gpdne8YtXBkJPh6lUnFJrJWTr6TKV5M4jPu6PmtMcD0&security=reality&sid=a5e3f092&sni=www.kernel.org&type=tcp#%F0%9F%87%AF%F0%9F%87%B5
 vless://8199228b-e84b-42a2-9268-e400391e483a@142.91.101.39:627?encryption=none&security=tls&sni=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev&path=%2F%40Marisa_kristi#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=edge#%F0%9F%87%AF%F0%9F%87%B5
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5
-vless://8344360f-0349-4784-a19f-33fd92e89389@104.21.76.96:443?encryption=none&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=safari#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&security=tls&sni=sync.2ml.bid&type=grpc&authority=&serviceName=v3-direct&mode=gun#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.18.53.172:8443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5
