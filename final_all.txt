@@ -1,6 +1,5 @@
 vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?alpn=http%2F1.1&encryption=none&fp=ios&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#%F0%9F%87%B3%F0%9F%87%B1
 vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws&fp=edge#%F0%9F%87%B3%F0%9F%87%B1
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443/?type=ws&encryption=none&flow=&path=/&security=tls&sni=baza221.wba-pn.ru&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1
 vless://7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370@xray-c02-3pkt1e.cranl.net:443?&security=tls&fp=chrome&sni=xray-c02-3pkt1e.cranl.net&type=ws&headerType=none&host=xray-c02-3pkt1e.cranl.net&path=%2Fvless#%F0%9F%87%A9%F0%9F%87%AA
 vless://3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07@xray-bzvhnc.cranl.net:443?encryption=none&security=tls&sni=xray-bzvhnc.cranl.net&fp=chrome&type=ws&host=xray-bzvhnc.cranl.net&path=%2Fvless#%F0%9F%87%A9%F0%9F%87%AA
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome&encryption=none#%F0%9F%87%A7%F0%9F%87%AC
@@ -20,16 +19,13 @@ vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?alpn=h2%2Chttp
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&fp=chrome&sni=t07.emfast.top#%F0%9F%87%BA%F0%9F%87%B8
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&fp=chrome&sni=t06.emfast.top#%F0%9F%87%BA%F0%9F%87%B8
 trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@fio.federal-usa.com:7443?type=tcp&security=tls&sni=fio.federal-usa.com&fp=randomized#%F0%9F%87%B5%F0%9F%87%B1
-vless://00000000-0000-0001-0000-000000000000@37.48.253.188:443/?type=tcp&encryption=none&flow=&security=tls&sni=knrkqomrwmgogjuzpp.fcloudservices.site&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://00000000-0000-0001-0000-000000000000@81.163.22.114:443?encryption=none&headerType=none&security=tls&sni=oecxdhvdfbmwptoldi.fcloudservices.lat&type=tcp&fp=ios#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://00000000-0000-0001-0000-000000000000@37.48.253.188:443/?alpn=h2%2Chttp%2F1.1&encryption=none&flow=&security=tls&sni=knrkqomrwmgogjuzpp.fcloudservices.site&type=tcp&fp=safari#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?insecure=0&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://b8e72dea-29f0-41a5-94b0-b2be79085a67@135.126.21.63:443?sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?sni=de.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA
-hy2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443/?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7
 hysteria2://e1f70bc4-0af5-44e8-ab5f-df8f4c408821@nd.stopurban.ru:443?alpn=h3&security=tls&sni=nd.stopurban.ru#%F0%9F%87%B3%F0%9F%87%B1
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&fp=firefox&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://2408982813-20251210%3Abc473a68-a21a-407b-a0d3-35bb204bf26a@genshin-v4-italy.damaoooo.com:40000?sni=genshin-v4-italy.damaoooo.com#%F0%9F%87%AE%F0%9F%87%B9
@@ -58,7 +54,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#%F0%9F%87%A8%F0%9F%87%AD
 vmess://eyJ2IjpudWxsLCJwcyI6IltPcGVuUmF5XSDwn4e48J+HrFNHLTQyIiwiYWRkIjoiMTQ5Ljg4LjIzLjIwMiIsInBvcnQiOjE4MDAwLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImFpZCI6IjAiLCJzY3kiOm51bGwsIm5ldCI6InRjcCIsInR5cGUiOm51bGwsImhvc3QiOiIiLCJhbHBuIjpudWxsLCJwYXRoIjoiLyIsInRscyI6IiIsInNuaSI6bnVsbCwiZnAiOm51bGx9#%F0%9F%87%B8%F0%9F%87%AC%20%5BVM%5D%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%232506%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31010?security=reality&type=raw&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&flow=xtls-rprx-vision&sid=2fb1f0c5f355bb10&pbk=KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E#%F0%9F%87%A6%F0%9F%87%B9
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31001?type=tcp&security=reality&flow=xtls-rprx-vision&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&sid=5bc6cbb663c9561d#%F0%9F%87%AA%F0%9F%87%B8
 vless://2128be85-74bc-4e65-8811-45972ed4a5ec@vpn2.line.sdcsduhsdhfgsdf.ru:443?type=raw&flow=xtls-rprx-vision&sni=vpn.line.sdcsduhsdhfgsdf.ru&fp=chrome&security=reality&pbk=tJ43ggifa3AgFwcwwuBJQCU7A7bfb95v6eyxUAKyOBc&sid=8131bdec386de92c#%F0%9F%87%A8%F0%9F%87%BF
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31004?flow=xtls-rprx-vision&fp=firefox&pbk=_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs&security=reality&sid=c5e4c2396145e553&sni=919c2e654b58.j.cloudfront.hls.ttvnw.net#%F0%9F%87%B8%F0%9F%87%AC
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31011?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik&sid=2ca519018b29c299&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
@@ -93,12 +88,10 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.40.57.135:52014?encryption=none
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@194.147.88.91:20116?encryption=none&flow=xtls-rprx-vision&security=reality&sni=betmenvpn.store&fp=ios&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&sid=c8ac2d3510a3907b&type=tcp&headerType=none#%F0%9F%87%A7%F0%9F%87%AC
 vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.209:8443?flow=xtls-rprx-vision&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&encryption=none&type=tcp#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://8bb77b5e-1570-403f-b83c-829c4e455f77@172.96.192.167:8443?&security=reality&pbk=c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU&sid=c9de415d4fbfe49f&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#%F0%9F%87%BA%F0%9F%87%B8
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443/?type=tcp&encryption=none&flow=&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320#%F0%9F%87%AE%F0%9F%87%B3
 vless://96ebc166-565c-474f-9712-7990b55c368a@67.209.184.133:443?flow=xtls-rprx-vision&fp=random&pbk=Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0&security=reality&sid=ad09494d431b2b92&sni=www.bing.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8
 vless://3904fbb9-6981-4269-9ee3-a05ca187f964@27.102.129.91:443?flow=xtls-rprx-vision&fp=firefox&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&security=reality&sid=0a8811f9c2090394&sni=erp.earsheen.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7
 vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443?flow=xtls-rprx-vision&fp=firefox&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&security=reality&sid=0a8811f9c2090394&sni=erp.earsheen.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7
 vless://4193ba00-4edd-4d44-a36d-def1ef0b5b47@155.181.43.62:60702?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&sid=1f2519bb96e5589c&type=tcp&headerType=none#%F0%9F%87%A8%F0%9F%87%B1
-vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=erp.earsheen.com&fp=chrome&security=reality&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&sid=0a8811f9c2090394#%F0%9F%87%B0%F0%9F%87%B7
 vless://3f726ef3-1385-4715-9ca8-f3513c687240@4f008dg.pl9.nodegate.club:443?encryption=none&type=grpc&security=reality&sni=4f008dg.pl9.nodegate.club&pbk=k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo&sid=5a315c38f545398e&fp=firefox&serviceName=c93d46252fef#%F0%9F%87%B5%F0%9F%87%B1
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@6484e3g.ch3.nodegate.club:443?type=grpc&security=reality&fp=firefox&pbk=KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI&sid=f385d1e19e771e35&sni=6484e3g.ch3.nodegate.club&serviceName=fbc9077ac9ef&encryption=none#%F0%9F%87%A8%F0%9F%87%AD
 vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?type=tcp&security=reality&fp=chrome&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&sid=e5bf7369f94cab43&sni=www.apple.com&encryption=none#%F0%9F%87%A8%F0%9F%87%AD
