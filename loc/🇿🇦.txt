@@ -2,3 +2,4 @@
 //profile-update-interval: 1
 
 vless://d86e6fda-e519-46ab-98eb-9ff9a9da5984@95.129.234.108:8443?security=tls&serviceName=01ef4cdceb3b3439&sni=rowan-quay.cdn.cachefleet.com&type=grpc&fp=firefox#%F0%9F%87%BF%F0%9F%87%A6
+vless://3cc13bc8-add7-451c-bb99-4893734559cd@193.233.250.187:14443?encryption=none&fp=firefox&mode=multi&pbk=vstJulJ2tWgzrGFT_N9WLCSRNGsHBAGDfczgcLEMHn0&security=reality&serviceName=cas-za&sid=a0168f2a&sni=editorial.lindenmark-studio.de&type=grpc#%F0%9F%87%BF%F0%9F%87%A6
