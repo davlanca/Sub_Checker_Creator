@@ -2,9 +2,4 @@
 //profile-update-interval: 1
 
 vless://31d2db60-05d1-4665-9b5c-e1cf85c8ea62@168.113.189.143:8445?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=gateway.icloud.com&fp=firefox&pbk=57YniNNntPu3ZbT7bCDYITmuBdVIUbgTveEculOZv38&sid=f194d433#%F0%9F%87%B8%F0%9F%87%AA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?type=tcp&headerType=none&security=reality&encryption=none&sni=thumbs.larchstatic.com&fp=firefox&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&sid=441f606393768ae4&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA
-vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@88.216.214.209:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zBMeyXgwFrSUKT60bU85vFEKWzcsprb7NtILQAezrgI&sni=se-modx.nodexphere.net#%F0%9F%87%B8%F0%9F%87%AA
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443?security=tls&alpn=h2&insecure=0&sni=se.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz&alpn=h3#%F0%9F%87%B8%F0%9F%87%AA
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.26.101.147:443?sni=se.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA
