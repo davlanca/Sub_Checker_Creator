@@ -1,0 +1,9 @@
+//profile-title: base64:Q2hlY2tlZCBjb25maWdz
+//profile-update-interval: 1
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443?security=tls&alpn=h2&insecure=0&sni=se.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?sni=se-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.26.101.147:443?sni=se.alderfield.apruxdomain.xyz&alpn=h2#%F0%9F%87%B8%F0%9F%87%AA
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@138.199.55.246:52014?flow=xtls-rprx-vision&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
