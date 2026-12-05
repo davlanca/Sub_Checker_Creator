@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&fp=edge&alpn=http%2F1.1&type=grpc#%F0%9F%87%B8%F0%9F%87%A8
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@drive-spain.peregrine-sub.net:25661?flow=xtls-rprx-vision&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&security=reality&sid=515609a16c7e755d&sni=drive-spain.peregrine-sub.net&type=raw#%F0%9F%87%B8%F0%9F%87%A8
