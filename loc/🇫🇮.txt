@@ -5,4 +5,5 @@ vless://213f21e4-437e-4d62-8292-6f07c3c93517@201.24.204.71:443?encryption=none&f
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
 vless://bfd08fe9-2120-4169-aec0-572ea0c0631c@212.23.222.104:444?flow=xtls-rprx-vision&security=reality&sni=mostmev1.loneliumvpn.click&fp=firefox&pbk=VJR4bhX3qgGo2j_-KLn3SMPXqMySMgnq3rof7Bk8TRg#%F0%9F%87%AB%F0%9F%87%AE
+hy2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443/?hop_interval=10&sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
 vless://ac6c9778-7be2-474e-85fb-5725549b7220@fi2-serv.maxleshax.icu:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi2-serv.maxleshax.icu&pbk=zWjUMD-iInBWwLrHKhu2O3eogAKGm6NVY0ueUTkeHGc&sid=1047b5ccf227653c&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
