@@ -1,7 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?encryption=none&flow=xtls-rprx-vision&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
-trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@fio.federal-usa.com:7443?type=tcp&security=tls&sni=fio.federal-usa.com&fp=randomized#%F0%9F%87%B5%F0%9F%87%B1
+vless://7eade002-2405-43cd-8702-7c17e78ecbf7@45.192.12.95:443/?type=grpc&encryption=none&serviceName=grpc&sni=dl.google.com&fp=chrome&security=reality&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#%F0%9F%87%B5%F0%9F%87%B1
 vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@48.103.203.13:20443?flow=xtls-rprx-vision&security=reality&sni=plh.rawivpn.com&fp=firefox&pbk=lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E&sid=b3acdce4e71e4082&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
