@@ -1,8 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?encryption=none&flow=xtls-rprx-vision&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
-vless://3f726ef3-1385-4715-9ca8-f3513c687240@89.40.1.66:443?security=reality&sni=4f008dg.pl9.nodegate.club&fp=firefox&pbk=k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo&sid=5a315c38f545398e&type=grpc&serviceName=c93d46252fef&mode=gun#%F0%9F%87%B5%F0%9F%87%B1
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?&security=tls&flow=xtls-rprx-vision&sni=31tawwo0.virtual-network.lol&type=tcp&headerType=none&host=31tawwo0.virtual-network.lol&path=%2F#%F0%9F%87%B5%F0%9F%87%B1
-vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@48.103.203.13:20443?flow=xtls-rprx-vision&security=reality&sni=plh.rawivpn.com&fp=firefox&pbk=lXrqRfJ5ZvhpST2GUvhLLAGTaAkIQqV-4qLYuO9620E&sid=b3acdce4e71e4082&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
+vless://3f726ef3-1385-4715-9ca8-f3513c687240@4f008dg.pl9.nodegate.club:443?encryption=none&type=grpc&security=reality&sni=4f008dg.pl9.nodegate.club&pbk=k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo&sid=5a315c38f545398e&fp=firefox&serviceName=c93d46252fef#%F0%9F%87%B5%F0%9F%87%B1
+trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@fio.federal-usa.com:7443?type=tcp&security=tls&sni=fio.federal-usa.com&fp=randomized#%F0%9F%87%B5%F0%9F%87%B1
