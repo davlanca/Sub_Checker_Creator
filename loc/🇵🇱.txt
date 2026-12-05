@@ -1,7 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://53bd4322-5b81-4e24-9e8a-1e85ce862ef8@api.mediatropa.cc:443?type=tcp&security=reality&sni=api.mediatropa.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%B5%F0%9F%87%B1
-vless://3cc13bc8-add7-451c-bb99-4893734559cd@193.233.250.187:2053?encryption=none&fp=firefox&mode=multi&pbk=DsPZ3lgHqCmFnp-f9gtbR4pBZcFZNyjbldKYBm6-iWc&security=reality&serviceName=cas-pl&sid=2048c75f&sni=editorial.lindenmark-studio.de&type=grpc#%F0%9F%87%B5%F0%9F%87%B1
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a7dc6bg.pl7.nodegate.club:443?encryption=none&type=tcp&security=reality&sni=a7dc6bg.pl7.nodegate.club&pbk=e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U&sid=2e09998233273745&fp=firefox&spx=/#%F0%9F%87%B5%F0%9F%87%B1
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a7dc6bg.pl2.safetunn.shop:443?encryption=none&type=tcp&security=reality&sni=a7dc6bg.pl2.safetunn.shop&pbk=e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U&sid=2e09998233273745&fp=firefox&spx=/#%F0%9F%87%B5%F0%9F%87%B1
+vless://a39d759f-e24f-4be1-b6d4-2829c40a7621@157.22.192.226:8445?security=reality&pbk=KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U&fp=chrome&flow=xtls-rprx-vision&sni=cdn.pl9.h1clayd.click&sid=022706ea9525069e#%F0%9F%87%B5%F0%9F%87%B1
