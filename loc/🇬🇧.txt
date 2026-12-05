@@ -2,6 +2,7 @@
 //profile-update-interval: 1
 
 vless://330d23e4-cdc4-426d-be7a-1e7e307337ad@82.202.177.182:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#%F0%9F%87%AC%F0%9F%87%A7
+vless://513192f4-75d4-41f3-b3b5-1107cc4afbe2@185.229.9.167:443?alpn=http%2F1.1&encryption=none&fp=edge&path=%2Fapi%2Fv1%2Fevents&security=tls&sni=dh.veliknat.band&type=ws#%F0%9F%87%AC%F0%9F%87%A7
 vless://dc3e3e6b-a4d9-4a79-b697-6a6f0b732ef6@188.225.83.22:443?alpn=http%2F1.1&encryption=none&fp=edge&path=%2Fapi%2Fv1%2Fevents&security=tls&sni=tw1.veliknat.band&type=ws#%F0%9F%87%AC%F0%9F%87%A7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7
 vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?flow=xtls-rprx-vision&fp=firefox&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&security=reality&sid=8debcf36f1cc69ff&sni=ads.x5.ru&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
