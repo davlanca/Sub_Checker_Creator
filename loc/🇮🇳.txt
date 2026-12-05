@@ -1,4 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://f152da75-9cd1-4749-a8c1-f46165dd2526@217.60.148.180:443?flow=xtls-rprx-vision&security=reality&sni=in.static-s3.org&fp=firefox&pbk=drhDo_VnUaM05YqwqE03ISx_8ZG8FlNGpSMCnAeqvFk&sid=159246753f750720#%F0%9F%87%AE%F0%9F%87%B3
+vless://d6f86ea2-e932-1b61-aa54-e5203d42c173@168.113.143.80:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=charts.larchstatic.com&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&spx=%2Fv%2F7zpcwottodxve&type=tcp&headerType=none#%F0%9F%87%AE%F0%9F%87%B3
+vless://f152da75-9cd1-4749-a8c1-f46165dd2526@217.60.148.180:443?flow=xtls-rprx-vision&security=reality&sni=in.static-s3.org&fp=firefox&pbk=drhDo_VnUaM05YqwqE03ISx_8ZG8FlNGpSMCnAeqvFk&sid=159246753f750720&encryption=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B3
+vless://06a5afa1-2bbc-a5d1-1770-becd1089c636@13.140.253.35:443?&security=tls&fp=chrome&sni=xray-dmr3b3hy-calm-maple-7.cloady.io&type=ws&headerType=none&host=xray-dmr3b3hy-calm-maple-7.cloady.io&path=%2F0175469f14317d82#%F0%9F%87%AE%F0%9F%87%B3
