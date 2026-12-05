@@ -1,7 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@2.26.101.147:443?sni=se.alderfield.apruxdomain.xyz&fp=firefox&alpn=h2#%F0%9F%87%B8%F0%9F%87%AA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@138.199.55.246:52014?flow=xtls-rprx-vision&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@0ec80ag.se-p1.hopnode.icu:443?encryption=none&fp=firefox&mode=gun&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&security=reality&serviceName=cc7ad600b3af&sid=95f0026670f74aee&sni=0ec80ag.se-p1.hopnode.icu&type=grpc#%F0%9F%87%B8%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@138.199.55.243:19999#%F0%9F%87%B8%F0%9F%87%AA
+trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?type=ws&headerType=none&security=tls&encryption=none&sni=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&host=divzqy20ehetp.cloudfront.net#%F0%9F%87%B8%F0%9F%87%AA

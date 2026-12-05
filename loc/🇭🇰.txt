@@ -2,3 +2,4 @@
 //profile-update-interval: 1
 
 vless://702d73b6-db80-436b-bd7f-69c820b24089@194.55.239.121:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=it.amplik.net&type=grpc#%F0%9F%87%AD%F0%9F%87%B0
+hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com:443?sni=794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0
