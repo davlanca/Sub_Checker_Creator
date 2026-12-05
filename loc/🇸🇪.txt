@@ -1,5 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://31d2db60-05d1-4665-9b5c-e1cf85c8ea62@168.113.189.143:8445?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=gateway.icloud.com&fp=firefox&pbk=57YniNNntPu3ZbT7bCDYITmuBdVIUbgTveEculOZv38&sid=f194d433#%F0%9F%87%B8%F0%9F%87%AA
+vless://23fb9275-1c0d-4228-930b-7a3f3df5ac2d@31.177.111.143:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fstatic%2Fsegment%2Fe9ae94840441%2F&security=tls&sni=w2thgfyv.newdomain.pro&type=ws#%F0%9F%87%B8%F0%9F%87%AA
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999#%F0%9F%87%B8%F0%9F%87%AA
 vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.57.211.76:8443?type=tcp&headerType=none&security=reality&encryption=none&sni=thumbs.larchstatic.com&fp=firefox&pbk=fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8&sid=441f606393768ae4&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443?security=tls&alpn=h2&insecure=0&sni=se.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA
 trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?type=ws&headerType=none&security=tls&encryption=none&sni=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&host=divzqy20ehetp.cloudfront.net#%F0%9F%87%B8%F0%9F%87%AA
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.26.101.147:443?sni=se.alderfield.apruxdomain.xyz&alpn=h2#%F0%9F%87%B8%F0%9F%87%AA
