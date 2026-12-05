@@ -1,9 +1,9 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://330d23e4-cdc4-426d-be7a-1e7e307337ad@82.202.177.182:443?&security=reality&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&fp=chrome&sni=smart-api02.burevestnik.io&type=tcp&headerType=none&path=%2F#%F0%9F%87%AC%F0%9F%87%A7
+vless://330d23e4-cdc4-426d-be7a-1e7e307337ad@82.202.177.182:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#%F0%9F%87%AC%F0%9F%87%A7
+vless://4293306f-a91e-4495-9ffd-f8bc96475b5f@72.56.241.106:8443?security=tls&sni=static.dotameridian.com&alpn=h2&fp=firefox&type=grpc&serviceName=32d105ea89c0#%F0%9F%87%AC%F0%9F%87%A7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjE3Ni4yMDYuOToxOTk5OQ==#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&path=%2F#%F0%9F%87%AC%F0%9F%87%A7
-vless://9921b176-e013-4b66-adc3-a6bc33c3ab7d@172.67.247.113:443?security=tls&type=ws&path=%2F8a3c663fe6311479%3Fed%3D2560&host=cdn-edge-334a28-gw.build-svc-987d46.workers.dev&packetEncoding=xudp&alpn=http%2F1.1&sni=cdn-edge-334a28-gw.build-svc-987d46.workers.dev&fp=firefox&encryption=none#%F0%9F%87%AC%F0%9F%87%A7
-vless://92720ee3-27b3-4204-ad2f-d5c8570a4404@104.21.209.174:443?encryption=none&security=tls&type=ws&host=auth-api-fbb93f-gw.dev-team-63276e.workers.dev&sni=auth-api-fbb93f-gw.dev-team-63276e.workers.dev&fp=chrome&alpn=http%2F1.1&path=%2F0df6c30383d404f8%3Fed%3D2560#%F0%9F%87%AC%F0%9F%87%A7
+vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?security=reality&type=tcp&sni=ads.x5.ru&flow=xtls-rprx-vision&fp=random&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff#%F0%9F%87%AC%F0%9F%87%A7
