@@ -1,6 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://396c8904-49bf-4d4f-828e-ce86298e19f6@89.208.210.17:2104?flow=xtls-rprx-vision&security=reality&sni=419ec9.relay-edge.net&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c#%F0%9F%87%AA%F0%9F%87%AA
 vless://b883936e-4bf5-4e11-ada5-06e55f5bb8b6@188.225.18.199:38363?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Hr0rzQMnA7BsZQ-cBfKdwgF_MXRw3cLZI2dtgaru1nI&security=reality&sid=141c8a15d905cbe9&sni=api.dobro.ru&type=raw#%F0%9F%87%AA%F0%9F%87%AA
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest&fp=firefox&alpn=h3#%F0%9F%87%AA%F0%9F%87%AA
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?alpn=h3&fp=firefox&sni=ex.physics.rest#%F0%9F%87%AA%F0%9F%87%AA
