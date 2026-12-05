@@ -1,14 +1,13 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://41edb44c8e@103.88.243.142:11592/?insecure=1#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&insecure=0&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&path=%2F#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://b8e72dea-29f0-41a5-94b0-b2be79085a67@135.126.21.63:443?sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@94.198.220.229:443?sni=kz1.my-cdn.org&alpn=h3&insecure=0#%F0%9F%87%B0%F0%9F%87%BF
+hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@kz1.my-cdn.org:443/?sni=kz1.my-cdn.org#%F0%9F%87%B0%F0%9F%87%BF
+hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@94.198.220.229:443?sni=kz1.my-cdn.org&alpn=h3&insecure=0#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%F0%9F%87%B8%F0%9F%87%AC
 hysteria2://2408982813-20251210%3Abc473a68-a21a-407b-a0d3-35bb204bf26a@genshin-v4-italy.damaoooo.com:40000?sni=genshin-v4-italy.damaoooo.com#%F0%9F%87%AE%F0%9F%87%B9
 hy2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443/?sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5
 hy2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443/?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC
 hy2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443/?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7
-hy2://RZFRJEdyQQ3JKgYhzhXjhuX1@143.203.81.124:443/?mport=20000-21000&sni=us1.fastline0927.com#%F0%9F%87%BA%F0%9F%87%B8
