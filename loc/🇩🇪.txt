@@ -1,9 +1,8 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31011?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik&sid=2ca519018b29c299&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net#%F0%9F%87%A9%F0%9F%87%AA
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=ios&flow=xtls-rprx-vision&sid=c39cc7310a&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://b8e72dea-29f0-41a5-94b0-b2be79085a67@135.126.21.63:443?sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA
+vless://554c6aaa-2265-4fe4-be51-f2d3b32b4250@direct.newsportal.click:8443?encryption=none&type=tcp&security=reality&sni=max.ru&fp=chrome&pbk=eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI&sid=10e8df4315515493&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@46.29.251.47:443?&security=reality&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&fp=safari&sni=a8083et.de21.nodegate.club&type=tcp&headerType=none&host=a8083et.de21.nodegate.club&path=%2F#%F0%9F%87%A9%F0%9F%87%AA
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@5da0f2t.de40.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg&sid=940b4190cc186320&sni=5da0f2t.de40.hopnode.icu#%F0%9F%87%A9%F0%9F%87%AA
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443?&security=reality&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31&fp=ios&sni=a8083et.de21.nodegate.club&type=tcp&headerType=none&host=a8083et.de21.nodegate.club&path=%2F#%F0%9F%87%A9%F0%9F%87%AA
-vless://ff893538-4260-4236-8a20-055e9d45c0ce@vde.b.qaz.it.com:9543?encryption=none&type=tcp&security=reality&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sni=storage.yandexcloud.net&sid=123abcdf&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA
