@@ -1,22 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=ads.x5.ru&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@vpn.line.sdcsduhsdhfgsdf.ru:443/?hop_interval=10&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@82.148.20.95:443?headerType=none&encryption=none&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%A9%F0%9F%87%AA
-vless://904fedc4-26bb-58e4-95a0-b0ace39115dc@185.229.9.157:444?alpn=http%2F1.1&encryption=none&fp=firefox&host=willowjournal.gazette.help&path=%2Fwhite25-fresh-ws&security=tls&sni=willowjournal.gazette.help&type=ws#%F0%9F%87%A9%F0%9F%87%AA
 vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&security=reality&sid=10e6b484e4ec&sni=www.github.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&fp=firefox&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA
-vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@185.246.223.36:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
-vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8444?security=reality&encryption=none&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&type=grpc&serviceName=grpc&sni=yastatic.net&sid=bcefc042d39188e0#%F0%9F%87%A9%F0%9F%87%AA
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=ios&flow=xtls-rprx-vision&sid=c39cc7310a&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg#%F0%9F%87%A9%F0%9F%87%AA
 vless://554c6aaa-2265-4fe4-be51-f2d3b32b4250@direct.newsportal.click:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=eQEO3iUl9dBOkYPnojmtLkOndKbv-P8ZbCjkU5oNNGI&security=reality&sid=10e8df4315515493&sni=max.ru&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
-vless://e2ea4e27-3497-4174-a085-734d6473f2f2@89.223.6.106:24445?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo&fp=firefox&type=tcp&sni=storage.yandexcloud.net&sid=026cb5f83f28c41b#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?sni=de.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
-vless://dfcaf0b8-9391-4707-bc39-27f9f0ddc93b@ger1.nihaoschool.space:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cavestory.one&pbk=0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic&sid=813ff385cdf4&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443/?encryption=none&flow=&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&security=reality&sid=39496c3904d5ab31&sni=a8083et.de21.nodegate.club&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a8083et.de21.nodegate.club:443/?type=tcp&encryption=none&flow=&sni=a8083et.de21.nodegate.club&fp=firefox&security=reality&pbk=Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM&sid=39496c3904d5ab31#%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.108.116.98:19999#%F0%9F%87%A9%F0%9F%87%AA
 vless://14185c26-c66d-450b-ac76-8718af263464@37.139.42.179:443?security=tls&sni=vivozim.vyvoz-musora.cc&alpn=http%2F1.1&fp=edge&type=ws&path=%2Fe8ws#%F0%9F%87%A9%F0%9F%87%AA
 vless://bce0bca0-e75a-466c-b660-911a0f656586@e8024et.de34.nodegate.club:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uWAyI2dQWyd0LuFqLKQk-odbuWTrsgKyf641WWd9tBc&security=reality&sid=c161c7fe4fbaa196&sni=e8024et.de34.nodegate.club&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
