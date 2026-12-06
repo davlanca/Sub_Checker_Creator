@@ -1,8 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.86.145.223:8449?security=tls&sni=sw-one.quickgo.cc&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B8%F0%9F%87%AA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 vless://bce0bca0-e75a-466c-b660-911a0f656586@164.5.225.120:443?flow=xtls-rprx-vision&security=reality&sni=172808t.se1.nodegate.club&fp=firefox&pbk=lcRodK8vPxPqi7RU4DhHR8b9L_d9BNAr71RHgYL61TI&sid=2844c738feca59ad#%F0%9F%87%B8%F0%9F%87%AA
 vless://bce0bca0-e75a-466c-b660-911a0f656586@172808t.se1.nodegate.club:443?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&sni=172808t.se1.nodegate.club&fp=firefox&pbk=lcRodK8vPxPqi7RU4DhHR8b9L_d9BNAr71RHgYL61TI&sid=2844c738feca59ad#%F0%9F%87%B8%F0%9F%87%AA
 trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?encryption=none&fp=firefox&headerType=none&host=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&security=tls&sni=divzqy20ehetp.cloudfront.net&type=ws#%F0%9F%87%B8%F0%9F%87%AA
