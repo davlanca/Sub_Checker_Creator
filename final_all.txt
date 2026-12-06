@@ -34,7 +34,6 @@ hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?insecure=
 hysteria2://7bbb0269-25d3-4702-99c2-097506ae53c9@135.126.41.75:61945?sni=pl.stopurban.ru&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1
 hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@187.54.9.18:8443?alpn=h3&fp=edge&sni=ro.static-s3.org#%F0%9F%87%B7%F0%9F%87%B4
 hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@153.52.146.11:443?alpn=h3&fp=firefox&sni=mk-hy2.static-s3.org#%F0%9F%87%B2%F0%9F%87%B0
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@at.alderfield.apruxdomain.xyz:443/?sni=at.alderfield.apruxdomain.xyz#%F0%9F%87%A6%F0%9F%87%B9
 hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?alpn=h3&security=tls&sni=fi.stopurban.ru#%F0%9F%87%AB%F0%9F%87%AE
 hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE
 hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@135.126.63.155:443?security=tls&fm=%7B%7D&sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA
@@ -53,7 +52,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.252.166.204:443#%F0%9F%87%A9%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.135:19999#%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.121.43.231:19999#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.142.68:19999#%F0%9F%87%BA%F0%9F%87%B8
@@ -62,7 +60,6 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.27.11:5555#%F0%9F%87%AF%F0%9F%87%B5
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443?#%F0%9F%87%B8%F0%9F%87%AC
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#%F0%9F%87%A9%F0%9F%87%AA
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.79.222:443#%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjMuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7
 ss://YWVzLTEyOC1nY206QndscWg3R2NGQg==@jpa.123069.xyz:53758#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#%F0%9F%87%AE%F0%9F%87%B9
@@ -72,8 +69,10 @@ vmess://eyJ2IjoiMiIsInBzIjoiW09wZW5SYXldIPCfjJBYWC0yNzYiLCJhZGQiOiJjZi4wc20uY29t
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiI0My4xNzMuNjcuNDIiLCJwb3J0IjoiNDcxMTYiLCJpZCI6ImZjMzM0N2UyLTAwN2QtNGNhZC1mZTI4LTNkODA2NzJjM2NjYyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9
 vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJiYXRjaCI6IiIsImVjaENvbmZpZ0xpc3QiOiIiLCJlY2hTZXJ2ZXJLZXlzIjoiIiwiZmFrZWhvc3RfZG9tYWluIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnRlcnZhbCI6IiIsImxlbmd0aCI6IiIsIm11eCI6IiIsIm11eENvbmN1cnJlbmN5IjoiIiwibmV0IjoidGNwIiwicGFja2V0cyI6IiIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ4aHR0cF9leHRyYSI6IiJ9
 vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImNwIjoiIiwiY3MiOiIiLCJkaWFsTW9kZSI6IiIsImVzciI6IiIsImZwIjoiIiwiaG9zdCI6ImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJbT3BlblJheV0g8J+HqPCfh6ZDQS0xOSIsInNjeSI6ImF1dG8iLCJzbmkiOiJsZWFybi5oZWFsdGhjYXJlam9ic2h1YmVuaGFuY2VtZWRpY2FscHJvZmVzc2lvbmFsc2tpbGxzdG9kYXkuY29tIiwidGxzIjoiIiwidHV0IjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9#%F0%9F%87%A8%F0%9F%87%A6%20%5BVM%5D%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%23439%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
+vless://edbe36cb-e322-4e10-ad34-36e6ea72c543@83.217.200.155:443?flow=xtls-rprx-vision&security=reality&sni=vlif75ut9ik.cdn-node.space&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#%F0%9F%87%B9%F0%9F%87%AF
+vless://edbe36cb-e322-4e10-ad34-36e6ea72c543@200.169.181.26:443?flow=xtls-rprx-vision&security=reality&sni=vh7fqpnbp.static-hub.space&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#%F0%9F%87%B1%F0%9F%87%BB
+vless://edbe36cb-e322-4e10-ad34-36e6ea72c543@103.88.243.28:443?flow=xtls-rprx-vision&security=reality&sni=aalh5wp1225.edge-pop.site&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#%F0%9F%87%A8%F0%9F%87%BF
 vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-01.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31010?security=reality&type=raw&packetEncoding=xudp&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&flow=xtls-rprx-vision&sid=2fb1f0c5f355bb10&pbk=KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E#%F0%9F%87%A6%F0%9F%87%B9
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@85d9e9g.pl17.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w&sid=5cbfeb6eeec6c9d0&sni=85d9e9g.pl17.hopnode.icu&serviceName=df97e0be0d84&spx=/#%F0%9F%87%B5%F0%9F%87%B1
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.hopnode.icu:443?fp=chrome&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&security=reality&sid=1463e3da6fb051f8&sni=95e489t.pl17.hopnode.icu&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31011?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik&sid=2ca519018b29c299&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net#%F0%9F%87%BA%F0%9F%87%B8
