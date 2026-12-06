@@ -1,12 +1,11 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%AB%F0%9F%87%B7
-trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%AC%F0%9F%87%A7
+trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
 trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@136.176.67.243:8443?security=tls&sni=fr.pipewer.com&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7
 trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.141.60.248:8443?alpn=h2%2Chttp%2F1.1&fp=safari&security=tls&sni=bg.cloudload.org&type=tcp#%F0%9F%87%A7%F0%9F%87%AC
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?alpn=http%2F1.1&fp=firefox&security=tls&sni=fr.pipewer.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
+trojan://DEVV-ACON@217.77.8.203:443?security=tls&sni=pme.acon-script.store&type=ws&host=pme.acon-script.store&path=%2Facon-trojan-ws#%F0%9F%87%BA%F0%9F%87%B8
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@89.125.200.144:2053?security=tls&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=%2Fimages#%F0%9F%87%B2%F0%9F%87%BE
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@143.198.90.188:443?security=tls&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=%2Fimages#%F0%9F%87%B2%F0%9F%87%BE
+trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?encryption=none&fp=firefox&headerType=none&host=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&security=tls&sni=divzqy20ehetp.cloudfront.net&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@172.234.89.153:443?security=tls&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=%2Fimages#%F0%9F%87%B2%F0%9F%87%BE
-trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?encryption=none&fp=firefox&headerType=none&host=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&security=tls&sni=divzqy20ehetp.cloudfront.net&type=ws#%F0%9F%87%B8%F0%9F%87%AA
