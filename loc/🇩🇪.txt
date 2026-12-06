@@ -2,16 +2,13 @@
 //profile-update-interval: 1
 
 vless://0ba903d0-850e-471f-9047-de22b71e10ac@94.228.167.181:2444?flow=xtls-rprx-vision&security=reality&sni=start.bootur.online&fp=firefox&pbk=5ooGQqBzbYSSrlMdB1txJ4rR-zQdzOLazgXN9q-rLAY&sid=de1a2b3c#%F0%9F%87%A9%F0%9F%87%AA
-vless://6530df63-27ee-4160-912a-91dd1d2072b4@45.11.26.223:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=yT2_q9WZn8gUlshPfTF5s9JXBkDMPCaR8Uj2-2Du2h0&security=reality&sni=ruvds.sweetmount.online&type=raw#%F0%9F%87%A9%F0%9F%87%AA
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?flow=xtls-rprx-vision&fp=firefox&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
-vless://cc0057ef-b6db-447b-afcc-3a4f97f77dad@45.144.54.77:443?encryption=none&fp=firefox&pbk=PImu6iVSj0xL1soXoA4s2RAI1Px02JLoo8fG99JcADU&security=reality&sid=f5&sni=android.com&spx=%2F9c59f31425eb6f7&support-x25519mlkem768=true&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 vless://14185c26-c66d-450b-ac76-8718af263464@37.139.42.179:443?security=tls&sni=vivozim.vyvoz-musora.cc&alpn=http%2F1.1&fp=edge&type=ws&path=%2Fe8ws#%F0%9F%87%A9%F0%9F%87%AA
-vless://ca416814-a49f-4994-8558-b0475df6b217@95.215.108.39:443/?type=grpc&encryption=none&flow=&serviceName=grpc&sni=www.redhat.com&fp=firefox&security=reality&pbk=IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0&sid=aff2c9d6&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AA
-vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@185.246.223.36:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&security=reality&sid=8f3c6e2a1b5d4f09&sni=tradingview.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
+vless://cc0057ef-b6db-447b-afcc-3a4f97f77dad@45.144.54.77:443?encryption=none&fp=firefox&pbk=PImu6iVSj0xL1soXoA4s2RAI1Px02JLoo8fG99JcADU&security=reality&sid=f5&sni=android.com&spx=%2F9c59f31425eb6f7&support-x25519mlkem768=true&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@de.alderfield.apruxdomain.xyz:443?sni=de.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
-hy2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?sni=de.alderfield.apruxdomain.xyz#%F0%9F%87%A9%F0%9F%87%AA
 vless://4201786b-d99b-4147-a5f0-20d47acddb81@150.251.143.253:443?encryption=none&flow=xtls-rprx-vision&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&security=reality&sid=6976d670818644cc&sni=4935e4t.de25.h1clayd.click&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
+hy2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?sni=de.alderfield.apruxdomain.xyz#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?sni=de.alderfield.apruxdomain.xyz#%F0%9F%87%A9%F0%9F%87%AA
 vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8444?mode=gun&security=reality&encryption=none&authority=&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&type=grpc&serviceName=grpc&sni=yastatic.net&sid=bcefc042d39188e0#%F0%9F%87%A9%F0%9F%87%AA
 vless://bce0bca0-e75a-466c-b660-911a0f656586@85.192.63.155:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uWAyI2dQWyd0LuFqLKQk-odbuWTrsgKyf641WWd9tBc&security=reality&sid=c161c7fe4fbaa196&sni=e8024et.de34.nodegate.club&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
