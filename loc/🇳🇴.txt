@@ -1,5 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://702d73b6-db80-436b-bd7f-69c820b24089@no.amplik.net:8443?alpn=h2%2Chttp%2F1.1&authority=no.amplik.net&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22lengths%22%3A%5B%226-12%22%2C%2240-80%22%2C%2220-50%22%5D%2C%22packets%22%3A%22tlshello%22%2C%22maxSplit%22%3A%2212-20%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%221%22%5D%2C%22lengths%22%3A%5B%2280-140%22%2C%225-15%22%5D%2C%22packets%22%3A%221-1%22%2C%22maxSplit%22%3A%226-10%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=no.amplik.net&type=grpc#%F0%9F%87%B3%F0%9F%87%B4
 vless://702d73b6-db80-436b-bd7f-69c820b24089@185.181.61.65:8443?type=grpc&security=tls&fp=firefox&sni=no.amplik.net&mode=gun&serviceName=grpc#%F0%9F%87%B3%F0%9F%87%B4
