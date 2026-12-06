@@ -1,6 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
-
 vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?alpn=http%2F1.1&encryption=none&insecure=0&path=%2F&security=tls&sni=baza221.wba-pn.ru&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=audio.plumstatic.com&fp=chrome#%F0%9F%87%AE%F0%9F%87%B9
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@thumbs.plumstatic.com:443?path=/ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=thumbs.plumstatic.com#%F0%9F%87%AE%F0%9F%87%B9
@@ -20,7 +19,6 @@ trojan://5GLNLmNZFM@159.194.246.98:443?security=tls&fp=ios&sni=159.194.246.98&al
 trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%B3%F0%9F%87%B1
 vless://00000000-0000-0001-0000-000000000000@176.114.83.147:443?encryption=none&security=tls&sni=okaqyrrjjtgvihuows.fcloudservices.site&type=tcp&headerType=none#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://09cebed6-106d-49a9-8bbf-a27e0fcebd56@95.57.50.234:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=kz-cdn.cdcult.ru#%F0%9F%87%B0%F0%9F%87%BF
-vless://00000000-0000-0001-0000-000000000000@37.48.253.188:443/?alpn=h2%2Chttp%2F1.1&encryption=none&flow=&fp=edge&security=tls&sni=knrkqomrwmgogjuzpp.fcloudservices.site&type=tcp#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://00000000-0000-0001-0000-000000000000@176.114.83.145:443?encryption=none&security=tls&sni=pahocvqbxnqezrxqgy.fcloudservices.site&type=tcp&headerType=none#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://d0ef538a-10fd-4e01-a60b-ae10a2f38ad1@193.27.90.244:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=nl7b.yndx-game.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?type=tcp&security=tls&fp=firefox&sni=fr.pipewer.com&alpn=http/1.1#%F0%9F%87%AB%F0%9F%87%B7
@@ -58,12 +56,10 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#%F0%9F%87%A8%F0%9F%87%AD
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.251:19999#%F0%9F%87%A8%F0%9F%87%AD
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@67.220.73.178:19999#%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjAuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.22.17.214:19999#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.150.152.38:19999#%F0%9F%87%BA%F0%9F%87%B8
 vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsInBvcnQiOiIxODAwMCIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiIsInR5cGUiOiJub25lIiwic2VydmVyUG9ydCI6MCwibmF0aW9uIjoiIn0
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31010?security=reality&type=raw&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&flow=xtls-rprx-vision&sid=2fb1f0c5f355bb10&pbk=KawfTtg-gA1i0gYyhnYOJqJ2a2ccAdWg-UajwqdMv0E#%F0%9F%87%A6%F0%9F%87%B9
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31001?&security=reality&flow=xtls-rprx-vision&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&sid=5bc6cbb663c9561d&fp=firefox&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&type=tcp&headerType=none&host=a7e9803d2255.j.cloudfront.hls.ttvnw.net&path=%2F#%F0%9F%87%AA%F0%9F%87%B8
+vless://5d843631-b0ee-4620-924d-edf15ef07345@136.234.36.211:443?flow=xtls-rprx-vision&security=reality&sni=pawuk.belka.tv&fp=firefox&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&sid=a9dc98a7dc87a7dc&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%B4
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?security=reality&encryption=none&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&fp=firefox&type=tcp&sni=www.samsung.com&sid=0c519095#%F0%9F%87%AE%F0%9F%87%B9
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31011?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=VMqtrdG6WWEfhmlAWTJAc3LEGCEdFq2V_Y-axewGZik&sid=2ca519018b29c299&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net#%F0%9F%87%BA%F0%9F%87%B8
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31004?flow=xtls-rprx-vision&fp=firefox&pbk=_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs&security=reality&sid=c5e4c2396145e553&sni=919c2e654b58.j.cloudfront.hls.ttvnw.net#%F0%9F%87%B8%F0%9F%87%AC
