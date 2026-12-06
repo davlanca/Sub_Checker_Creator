@@ -2,4 +2,6 @@
 //profile-update-interval: 1
 
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8559?security=reality&sni=www.apache.org&fp=firefox&pbk=Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q&sid=56744993#%F0%9F%87%A6%F0%9F%87%AA
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8560?security=reality&sni=www.asus.com&fp=firefox&pbk=NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM&sid=d8fb7d63&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%AA
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyUlh0bmNSbXhPQ1BuTkp2cjlFMktv@89.125.151.127:443?#%F0%9F%87%A6%F0%9F%87%AA
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=static.plumstatic.com#%F0%9F%87%A6%F0%9F%87%AA
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=blob.plumstatic.com#%F0%9F%87%A6%F0%9F%87%AA

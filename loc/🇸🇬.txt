@@ -2,7 +2,10 @@
 //profile-update-interval: 1
 
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31004?flow=xtls-rprx-vision&fp=firefox&pbk=_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs&security=reality&sid=c5e4c2396145e553&sni=919c2e654b58.j.cloudfront.hls.ttvnw.net#%F0%9F%87%B8%F0%9F%87%AC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#%F0%9F%87%B8%F0%9F%87%AC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#%F0%9F%87%B8%F0%9F%87%AC
+vless://9522779f-3a9c-4c19-a9ab-9411b16422ab@92.243.74.23:443?flow=xtls-rprx-vision&security=reality&sni=gm4.omgcloud.ru&fp=edge&pbk=esEeATk4ISYOZHzKEzrUrpw1HKGnrhrC1GTx_OL5zCs#%F0%9F%87%B8%F0%9F%87%AC
+vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@92.243.74.13:443?flow=xtls-rprx-vision&security=reality&sni=gm3.omgcloud.ru&fp=edge&pbk=kPK-5_69umJb2-wJESlWtunsbnL0m-XmE4Jx9Uesqxk&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AC
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443?#%F0%9F%87%B8%F0%9F%87%AC
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HuPCfh6wiLCJhZGQiOiIxNDkuODguMjMuMjA3IiwicG9ydCI6IjE4MDAwIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJwYXRoIjoiIiwidGxzIjoibm9uZSIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiIiwicGNzIjoiIiwidmNuIjoiIiwiZWNoIjoiIiwicHF2IjoiIn0
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AC
-vless://96288035-2526-4bc6-83f2-efbe3814d6c3@45.32.126.249:443?flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk&security=reality&sid=aac3e885ab704d81&sni=www.microsoft.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC
+vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&sid=147ee475565ba91c&type=tcp&headerType=none#%F0%9F%87%B8%F0%9F%87%AC
+vless://96288035-2526-4bc6-83f2-efbe3814d6c3@45.32.126.249:443?&security=reality&flow=xtls-rprx-vision&pbk=4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk&sid=aac3e885ab704d81&fp=chrome&sni=www.microsoft.com&type=tcp&headerType=none&host=www.microsoft.com&path=%2F#%F0%9F%87%B8%F0%9F%87%AC
