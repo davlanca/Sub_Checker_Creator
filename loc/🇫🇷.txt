@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31503?flow=xtls-rprx-vision&security=reality&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs&sid=baae652d789193fc#%F0%9F%87%AB%F0%9F%87%B7
+vless://008b075f-7e6a-4671-ba93-37a6659d4be3@82.202.180.134:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=h6.smart-life.agency&type=grpc#%F0%9F%87%AB%F0%9F%87%B7
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@136.176.67.243:8443?security=tls&sni=fr.pipewer.com&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?alpn=http%2F1.1&fp=firefox&security=tls&sni=fr.pipewer.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
