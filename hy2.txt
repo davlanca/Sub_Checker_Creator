@@ -1,8 +1,13 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://WFcdgINQpD@45.144.176.9:4443?fp=firefox#%F0%9F%87%B8%F0%9F%87%AC
 hysteria2://41edb44c8e@103.88.243.142:11592/?insecure=1#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?security=tls&insecure=0&sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@at.alderfield.apruxdomain.xyz:443?sni=at.alderfield.apruxdomain.xyz#%F0%9F%87%A6%F0%9F%87%B9
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz#%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://1601f6a5-bebb-4287-b65f-d7f118a58c44@132.243.229.119:443?sni=pl.norrbitch.pro&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?insecure=0&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://1601f6a5-bebb-4287-b65f-d7f118a58c44@5.10.217.98:443?sni=at.norrbitch.pro&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9
+hysteria2://1601f6a5-bebb-4287-b65f-d7f118a58c44@pl.norrbitch.pro:443?sni=pl.norrbitch.pro&alpn=h3&fm=%7B%22quicParams%22:%7B%22keepAlivePeriod%22:10%7D%7D#%F0%9F%87%B5%F0%9F%87%B1
+hysteria2://1601f6a5-bebb-4287-b65f-d7f118a58c44@at.norrbitch.pro:443?sni=at.norrbitch.pro&alpn=h3&fm=%7B%22quicParams%22:%7B%22keepAlivePeriod%22:10%7D%7D#%F0%9F%87%A6%F0%9F%87%B9
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?alpn=h3&security=tls&sni=fi.stopurban.ru#%F0%9F%87%AB%F0%9F%87%AE
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE
