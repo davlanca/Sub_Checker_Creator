@@ -2,3 +2,5 @@
 //profile-update-interval: 1
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA
+vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=sebocu.karzino-connected.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
+trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?encryption=none&fp=firefox&headerType=none&host=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&security=tls&sni=divzqy20ehetp.cloudfront.net&type=ws#%F0%9F%87%B8%F0%9F%87%AA
