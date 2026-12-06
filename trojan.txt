@@ -1,4 +1,9 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&alpn=h2&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=159.194.246.98#%F0%9F%87%AB%F0%9F%87%B7
+trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%B3%F0%9F%87%B1
+trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
+trojan://5GLNLmNZFM@159.194.246.98:2097?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8
+trojan://M8Y-wBehs9poN-tL7BZyjntoarpZWHfW@177.202.92.11:443?security=tls&sni=nltroja1.cryposikel.ru&fp=qq&type=ws&path=%2Ftrojan#%F0%9F%87%BA%F0%9F%87%B8
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@136.176.67.243:8443?security=tls&sni=fr.pipewer.com&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7
