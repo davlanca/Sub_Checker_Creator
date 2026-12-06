@@ -1,5 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&security=reality&sid=5c256336e3b673fa&sni=www.cloudflare.com&type=raw#%F0%9F%87%B1%F0%9F%87%BB
-vless://3ec22e1b-6a08-452b-96d5-52c7eb35f83b@185.220.223.62:8443?encryption=none&security=tls&sni=185.220.223.62&fp=qq&type=tcp#%F0%9F%87%B1%F0%9F%87%BB
+vless://edbe36cb-e322-4e10-ad34-36e6ea72c543@200.169.181.26:443?flow=xtls-rprx-vision&security=reality&sni=vh7fqpnbp.static-hub.space&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#%F0%9F%87%B1%F0%9F%87%BB
+vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@201.24.123.36:8443?security=reality&sni=lv2front2.alexdevtool.com&fp=firefox&pbk=J2NvPdjbXrfEGZ7TXhr874KOkBkhCmPOKXNauS9KR3A&sid=a7c29e15f40b8d63&type=grpc&serviceName=grpc&mode=multi#%F0%9F%87%B1%F0%9F%87%BB
