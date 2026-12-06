@@ -2,5 +2,4 @@
 //profile-update-interval: 1
 
 vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&security=reality&sid=5c256336e3b673fa&sni=www.cloudflare.com&type=raw#%F0%9F%87%B1%F0%9F%87%BB
-vless://92d4c312-abe8-4a21-82bd-4d68bc9135d8@kreativ.meadowlaneatelier.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c&security=reality&sid=3306be60de417551&sni=kreativ.meadowlaneatelier.com&spx=%2F&type=tcp#%F0%9F%87%B1%F0%9F%87%BB
-vless://92d4c312-abe8-4a21-82bd-4d68bc9135d8@195.123.209.214:443?flow=xtls-rprx-vision&security=reality&sni=kreativ.meadowlaneatelier.com&fp=firefox&pbk=fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c&sid=3306be60de417551#%F0%9F%87%B1%F0%9F%87%BB
+vless://3ec22e1b-6a08-452b-96d5-52c7eb35f83b@185.220.223.62:8443?encryption=none&security=tls&sni=185.220.223.62&fp=qq&type=tcp#%F0%9F%87%B1%F0%9F%87%BB
