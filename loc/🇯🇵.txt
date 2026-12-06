@@ -1,10 +1,12 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8563?security=reality&sni=www.lg.com&fp=firefox&pbk=BedNqqwPOEksE1OsE-YSEzHILT7F21f2v2xXRO-Txk8&sid=e4eb6096#%F0%9F%87%AF%F0%9F%87%B5
+vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&sid=9de0781494911ff3&type=tcp&headerType=none#%F0%9F%87%AF%F0%9F%87%B5
 vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiJlMDg1NjUwOC1kNjkzLTQ1MGEtYTA5OS00NTUwOTFkYzRmMjUiLCJuZXQiOiJ3cyIsInBhdGgiOiIvZTA4NTY1MDgtZDY5My00NTBhLWEwOTktNDU1MDkxZGM0ZjI1LXZtIiwicG9ydCI6ODg4MCwicHMiOiLwn4ev8J+HtSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
 vless://aff1ffd0-594c-44c9-9f79-4096fde005ea@142.91.101.39:627?encryption=none&security=tls&sni=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev&path=%2F%40Marisa_kristi#%F0%9F%87%AF%F0%9F%87%B5
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?path=%2Fws&security=tls&sni=files2.plumstatic.com&type=ws#%F0%9F%87%AF%F0%9F%87%B5
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
+vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&security=tls&sni=sync.2ml.bid&type=grpc&authority=&serviceName=v3-direct&mode=gun#%F0%9F%87%AF%F0%9F%87%B5
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.175:5555#%F0%9F%87%AF%F0%9F%87%B5
 vless://2c366360-0333-4738-9423-6d5b378e3594@jl78lp.cf.877774.xyz:443?host=jpa01.gg9901.uk&path=%2Fimages&security=tls&sni=jpa01.gg9901.uk&type=ws#%F0%9F%87%AF%F0%9F%87%B5
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.84:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5
