@@ -14,7 +14,6 @@ vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&se
 vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&security=tls&sni=sync.2ml.bid&type=grpc&authority=&serviceName=v3-direct&mode=gun#%F0%9F%87%AF%F0%9F%87%B5
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&security=tls&sni=sssss.55-p1.kdns.fr&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@a.55-p1.kdns.fr:443?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&allowInsecure=0&sni=a.55-p1.kdns.fr#%F0%9F%87%BA%F0%9F%87%B8
-vless://283118c4-c131-403f-95f4-6e077690fdd5@91.218.230.227:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=polyarone.speedload.ru&type=grpc#%F0%9F%87%B5%F0%9F%87%B1
 trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%B3%F0%9F%87%B1
 trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
 trojan://5GLNLmNZFM@159.194.246.98:2097?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8
