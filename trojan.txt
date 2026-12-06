@@ -1,9 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
-trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%AC%F0%9F%87%A7
 trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.141.60.248:8443?alpn=h2%2Chttp%2F1.1&fp=safari&security=tls&sni=bg.cloudload.org&type=tcp#%F0%9F%87%A7%F0%9F%87%AC
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?security=tls&sni=t07.emfast.top#%F0%9F%87%BA%F0%9F%87%B8
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?type=tcp&security=tls&fp=firefox&sni=fr.pipewer.com&alpn=http/1.1#%F0%9F%87%AB%F0%9F%87%B7
 trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@136.176.67.243:8443?security=tls&sni=fr.pipewer.com&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7
+trojan://DEVV-ACON@pme.acon-script.store:443?path=%2Facon-trojan-ws&security=tls&insecure=0&host=pme.acon-script.store&type=ws&allowInsecure=0&sni=pme.acon-script.store#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
