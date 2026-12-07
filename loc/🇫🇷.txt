@@ -1,17 +1,11 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://3fca127d-f515-4afe-8742-32478fc784e4@37.235.217.177:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=crops-video.download&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#%F0%9F%87%AB%F0%9F%87%B7
+vless://3fca127d-f515-4afe-8742-32478fc784e4@37.235.217.201:443?security=reality&type=tcp&sni=crops-video.download&fp=firefox&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#%F0%9F%87%AB%F0%9F%87%B7
+vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-01.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31503?flow=xtls-rprx-vision&security=reality&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs&sid=baae652d789193fc#%F0%9F%87%AB%F0%9F%87%B7
-vless://e3ee2669-c8e6-4c1d-a010-eb64479b2143@ru1.bobrvpn.cc:44547?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=yAQCfn9tSlgbRTSOasV3Rpl4y84pOqVYjTTX10J7XzM&security=reality&sid=15b80494a8d7cc4f&sni=s3.t2.ru&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
-vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#%F0%9F%87%AB%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
-vless://513c64a2-4a42-4e21-aed5-174e0c76ba92@188.225.32.127:52588?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&security=reality&sid=ce680883ad484149&sni=bcw2jtya3m9.hat.yachts&type=raw#%F0%9F%87%AB%F0%9F%87%B7
-vless://513c64a2-4a42-4e21-aed5-174e0c76ba92@188.225.32.127:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&security=reality&sid=ce680883ad484149&sni=bcw2jtya3m9.hat.yachts&type=raw#%F0%9F%87%AB%F0%9F%87%B7
 vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.69:3354?flow=xtls-rprx-vision&security=reality&sni=fr1-v6k.wcloud.su&fp=firefox&pbk=B_MhvnSHAVyOGDSQD18xEkOsJS2gL8Y6LX4sHnrcCUI&sid=8dc97f48a2a50c94#%F0%9F%87%AB%F0%9F%87%B7
-vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-01.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
 vless://304bdd4b-a005-422d-a815-915b7b2552ea@mrs.safe-connect.info:443?security=reality&encryption=none&pbk=esThHTzCY1Bnk1N9vPbcROctLNmKsBkSy1fvDKJ2718&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mrs.safe-connect.info&sid=dc1118338b14fbd8#%F0%9F%87%AB%F0%9F%87%B7
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&fp=&mode=auto&path=%2F&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&security=reality&sid=77&sni=yandex.ru&type=xhttp#%F0%9F%87%AB%F0%9F%87%B7
 vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.69:3356?fp=firefox&security=tls&serviceName=grpc&sni=fr1-v6k.wcloud.su&type=grpc#%F0%9F%87%AB%F0%9F%87%B7
 vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-03.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
 vless://224afcff-381c-4334-b24d-a03418c4a1ab@x2-2.megabitvpn.org:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=x2-2.megabitvpn.org&fp=firefox&pbk=bvAHfybPk0Le9AIocG5_5CwOSosN8vOmm79FDv-igS4&sid=51d1cd14610a2189#%F0%9F%87%AB%F0%9F%87%B7
