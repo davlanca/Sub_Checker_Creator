@@ -29,7 +29,6 @@ trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@136.176.67.243:8443?security=tls&sni=fr.
 vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@217.60.25.67:443?flow=xtls-rprx-vision&security=tls&sni=docs.mediadocs.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1
 vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=api-v1-6b10251e.vmagnum.win&type=tcp&headerType=none&path=%2F#%F0%9F%87%B3%F0%9F%87%B1
 vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=demsn.welnax.ir&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
-vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b10251e.vmagnum.win&alpn=h2&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1
 vmess://eyJhZGQiOiIxMDMuMTQuMjcuMjA3IiwiYWlkIjoiMCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicG9ydCI6IjEyNzAiLCJwcyI6IltPcGVuUmF5XSDwn4en8J+Ht0JSLTg0Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9#%F0%9F%87%A7%F0%9F%87%B7%20%5BVM%5D%20%D0%91%D1%80%D0%B0%D0%B7%D0%B8%D0%BB%D0%B8%D1%8F%20%232864%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd
 vless://f8ac019a-c54a-4a7b-b191-3aea35eff80e@143.246.200.104:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=fi3.yndx-game.com#%F0%9F%87%AB%F0%9F%87%AE
 vless://6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d@129.225.195.40:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=oracle2.hdgame.top&type=tcp#%F0%9F%87%AF%F0%9F%87%B5
@@ -39,7 +38,6 @@ hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?insecure=
 hysteria2://7bbb0269-25d3-4702-99c2-097506ae53c9@135.126.41.75:61945?sni=pl.stopurban.ru&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1
 hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@187.54.9.18:8443?alpn=h3&fp=edge&sni=ro.static-s3.org#%F0%9F%87%B7%F0%9F%87%B4
 hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@153.52.146.11:443?alpn=h3&fp=firefox&sni=mk-hy2.static-s3.org#%F0%9F%87%B2%F0%9F%87%B0
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@at.alderfield.apruxdomain.xyz:443/?sni=at.alderfield.apruxdomain.xyz#%F0%9F%87%A6%F0%9F%87%B9
 hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?alpn=h3&security=tls&sni=fi.stopurban.ru#%F0%9F%87%AB%F0%9F%87%AE
 hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@31.77.158.10:5442?sni=fi.stopurban.ru&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE
 hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@135.126.63.155:443?security=tls&fm=%7B%7D&sni=berlin.stopurban.ru#%F0%9F%87%A9%F0%9F%87%AA
@@ -57,7 +55,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA==@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.252.166.204:443#%F0%9F%87%A9%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.64.138.135:19999#%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.121.43.231:19999#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@169.197.142.68:19999#%F0%9F%87%BA%F0%9F%87%B8
@@ -65,7 +62,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999#%F0%9F%87%A9%F0%9F%87%AA
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443?#%F0%9F%87%B8%F0%9F%87%AC
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.79.222:443#%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjMuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.2.13:5555#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTEyOC1nY206QndscWg3R2NGQg==@jpa.123069.xyz:53758#%F0%9F%87%AF%F0%9F%87%B5
