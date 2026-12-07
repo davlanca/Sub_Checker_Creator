@@ -1,6 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@94.183.152.185:8443?type=grpc&security=reality&fp=edge&pbk=_Z236vkOuFBlnbKGLG8Zs2PTjmaBpbgvPoUV3Tl4HCo&sid=e60e1388372dca23&sni=in1front.alexdevtool.com&mode=multi&serviceName=grpc#%F0%9F%87%AE%F0%9F%87%B3
-vless://781d1198-acd2-4aa9-a823-6452b469a330@wallweb-f078.shipzo.tech:443?&security=tls&fp=chrome&sni=wallweb-f078.shipzo.tech&type=ws&headerType=none&host=wallweb-f078.shipzo.tech&path=%2Fvless#%F0%9F%87%AE%F0%9F%87%B3
-vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@xray-ikmqcro3-rapid-river-6.cloady.io:443?encryption=none&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&type=ws&path=%2Fc54a815e676d9acc#%F0%9F%87%AE%F0%9F%87%B3
+vless://cb37b50d-6568-0003-a138-793bc34e02ca@insightfailover.ratethatrestaurant.org:443?encryption=none&type=ws&security=tls&sni=insightfailover.ratethatrestaurant.org&fp=firefox&path=/media/ws/#%F0%9F%87%AE%F0%9F%87%B3
