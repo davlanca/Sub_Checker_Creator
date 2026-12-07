@@ -26,7 +26,6 @@ vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@aaaaaaa.66-02.kdns.fr:443?sni=aaaaa
 vless://09cebed6-106d-49a9-8bbf-a27e0fcebd56@95.57.50.234:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz-cdn.cdcult.ru&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%AA
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AA
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@nl.alpheratzz.org:8443?flow=xtls-rprx-vision&security=tls&sni=api-v2-6b128932.vmagnum.win&fp=safari#%F0%9F%87%B3%F0%9F%87%B1
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?insecure=0&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://41edb44c8e@103.88.243.142:11592?sni=srv-17e124.21freedom.net#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@89.40.70.197:443?sni=big2.cf-data-sync.ru#%F0%9F%87%B3%F0%9F%87%B1
