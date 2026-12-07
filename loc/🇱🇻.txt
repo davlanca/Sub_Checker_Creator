@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 
 vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&security=reality&sid=5c256336e3b673fa&sni=www.cloudflare.com&type=raw#%F0%9F%87%B1%F0%9F%87%BB
+vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@144.31.18.183:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&sid=a7c29e15f40b8d63&sni=lv1front.alexdevtool.com#%F0%9F%87%B1%F0%9F%87%BB
 vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@lv1front.alexdevtool.com:8443?encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=multi&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&security=reality&serviceName=grpc&sid=a7c29e15f40b8d63&sni=lv1front.alexdevtool.com&spx=%2F&type=grpc#%F0%9F%87%B1%F0%9F%87%BB
-vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@144.31.18.183:8443?security=reality&sni=lv1front.alexdevtool.com&fp=firefox&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&sid=a7c29e15f40b8d63&type=grpc&serviceName=grpc&mode=multi#%F0%9F%87%B1%F0%9F%87%BB
+vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@144.31.18.183:8443?type=grpc&security=reality&fp=firefox&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&sid=a7c29e15f40b8d63&sni=lv1front.alexdevtool.com&mode=multi&serviceName=grpc#%F0%9F%87%B1%F0%9F%87%BB

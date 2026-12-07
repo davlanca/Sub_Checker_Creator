@@ -1,21 +1,20 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://5GLNLmNZFM@159.194.246.98:8443?sni=159.194.246.98&peer=159.194.246.98&security=tls#%F0%9F%87%AB%F0%9F%87%B7
 vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-01.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31503?flow=xtls-rprx-vision&security=reality&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs&sid=baae652d789193fc#%F0%9F%87%AB%F0%9F%87%B7
-vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#%F0%9F%87%AB%F0%9F%87%B7
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@45.91.54.166:33812?encryption=none&fp=firefox&mode=gun&pbk=rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c&security=reality&serviceName=2cc6475aba20&sid=6fb688b3edeccf54&sni=fr.jetstoreapp.ru&type=grpc#%F0%9F%87%AB%F0%9F%87%B7
+trojan://5GLNLmNZFM@159.194.246.98:2083?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%AB%F0%9F%87%B7
 vless://513c64a2-4a42-4e21-aed5-174e0c76ba92@188.225.32.127:52588?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&security=reality&sid=ce680883ad484149&sni=bcw2jtya3m9.hat.yachts&type=raw#%F0%9F%87%AB%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.175:19999#%F0%9F%87%AB%F0%9F%87%B7
+vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#%F0%9F%87%AB%F0%9F%87%B7
+vless://513c64a2-4a42-4e21-aed5-174e0c76ba92@188.225.32.127:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&security=reality&sid=ce680883ad484149&sni=bcw2jtya3m9.hat.yachts&type=raw#%F0%9F%87%AB%F0%9F%87%B7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.162.152.22:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.27:19999#%F0%9F%87%AB%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.142:19999#%F0%9F%87%AB%F0%9F%87%B7
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.42:52014?flow=xtls-rprx-vision&fp=safari&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
-vless://3fca127d-f515-4afe-8742-32478fc784e4@9.247.23.243:443?security=reality&type=tcp&sni=crops-video.download&fp=firefox&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#%F0%9F%87%AB%F0%9F%87%B7
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.176:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AB%F0%9F%87%B7
-vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.69:3356?security=tls&sni=fr1-v6k.wcloud.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc&mode=gun#%F0%9F%87%AB%F0%9F%87%B7
-vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-03.kolhoz.fuck-rkn.xyz:443?&security=reality&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&fp=firefox&sni=crops-video.download&type=tcp&headerType=none&host=crops-video.download&path=%2F#%F0%9F%87%AB%F0%9F%87%B7
-vless://224afcff-381c-4334-b24d-a03418c4a1ab@x2-2.megabitvpn.org:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=x2-2.megabitvpn.org&fp=firefox&pbk=bvAHfybPk0Le9AIocG5_5CwOSosN8vOmm79FDv-igS4&sid=51d1cd14610a2189#%F0%9F%87%AB%F0%9F%87%B7
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?mode=auto&path=%2F&security=reality&encryption=none&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&fp=chrome&type=xhttp&sni=yandex.ru&sid=77#%F0%9F%87%AB%F0%9F%87%B7
-vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@144.31.62.254:8443?security=reality&sni=fr1.alexdevtool.com&fp=firefox&pbk=LZ7zOA5_X1meGsQPxOaFDAfNWI-y6ru4M6dLF3AJpUY&sid=3e38cad7abec9224&type=grpc&serviceName=grpc&mode=gun#%F0%9F%87%AB%F0%9F%87%B7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.110:19999#%F0%9F%87%AB%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.176:52014?flow=xtls-rprx-vision&fp=ios&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
+vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.69:3356?type=grpc&security=tls&fp=firefox&sni=fr1-v6k.wcloud.su&mode=gun&serviceName=grpc#%F0%9F%87%AB%F0%9F%87%B7
+vless://224afcff-381c-4334-b24d-a03418c4a1ab@x2-2.megabitvpn.org:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=bvAHfybPk0Le9AIocG5_5CwOSosN8vOmm79FDv-igS4&sid=51d1cd14610a2189&sni=x2-2.megabitvpn.org#%F0%9F%87%AB%F0%9F%87%B7
 vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.69:3354?flow=xtls-rprx-vision&security=reality&sni=fr1-v6k.wcloud.su&fp=firefox&pbk=B_MhvnSHAVyOGDSQD18xEkOsJS2gL8Y6LX4sHnrcCUI&sid=8dc97f48a2a50c94#%F0%9F%87%AB%F0%9F%87%B7
+trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?alpn=http%2F1.1&fp=firefox&security=tls&sni=fr.pipewer.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
+vless://cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2@net-v.bitfabric.cam:443?encryption=none&host=net-v.bitfabric.cam&path=%2Fc97ad0fae176&security=tls&type=ws&sni=net-v.bitfabric.cam&fp=chrome&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7
