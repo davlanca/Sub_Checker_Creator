@@ -29,8 +29,6 @@ trojan://LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3@151.115.101.137:443?security=tls&fp=fi
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?security=tls&encryption=none&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&fp=chrome#%F0%9F%87%AA%F0%9F%87%AA
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AA
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@136.176.67.176:8443?alpn=http/1.1&fp=firefox&security=tls&sni=fr.pipewer.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
-vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@79.137.174.211:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=app.streamru29.net#%F0%9F%87%B8%F0%9F%87%AC
-trojan://8Rwksc11m7WYkfscX5WMMTvwS0MmNBc7@80.66.84.141:443?security=tls&sni=pl.sker.shop&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc&mode=gun#%F0%9F%87%B5%F0%9F%87%B1
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?insecure=0&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@89.40.70.197:443?sni=big2.cf-data-sync.ru#%F0%9F%87%B3%F0%9F%87%B1
 hysteria2://7bbb0269-25d3-4702-99c2-097506ae53c9@135.126.41.75:61945?sni=pl.stopurban.ru#%F0%9F%87%B5%F0%9F%87%B1
@@ -163,7 +161,4 @@ vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@691fd6t.de15.hopnode.icu:443?type=r
 vless://3f726ef3-1385-4715-9ca8-f3513c687240@cd1416t.fi20.nodegate.club:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cd1416t.fi20.nodegate.club&pbk=C2aHjTW2xg_kF8Pd-f_FT1ovRxvo4E92EQSgcAVDIVI&sid=48a9ae8dcf5b68f5&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&sid=77bb0d07bddbc832&sni=gateway.icloud.com&encryption=none#%F0%9F%87%A7%F0%9F%87%AC
 vless://fe77a8e5-93bc-4465-8352-97c5d0631244@31.76.35.49:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&security=reality&sid=48900d5e744ad448&sni=de9.scalenot.com&type=tcp#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://b432a23a-acff-425c-bf69-70480cd6ed09@a58n97qm.newdomain.pro:443?security=reality&encryption=none&pbk=EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=noda2.worldfly.io&sid=24bdc58c105351b9&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%87%BA%F0%9F%87%B8
-vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=ads.x5.ru&type=tcp&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
-vless://ef02c262-77a0-429f-8b8f-9eb6ad18f8c0@176.57.215.54:37508?encryption=none&security=reality&sni=www.oracle.com&fp=edge&pbk=_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8&sid=d3&type=grpc#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?encryption=none&type=xhttp&security=tls&alpn=h2&fp=firefox&sni=96c7d0b7.ferrin.uk&path=%2Ffr&mode=stream-one&extra=%7B%22xmux%22%3A%7B%22hMaxReusableSecs%22%3A%221140-1260%22%2C%22maxConnections%22%3A3%7D%7D#%F0%9F%87%BA%F0%9F%87%B8

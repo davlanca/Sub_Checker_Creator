@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://f2423b77-323b-4b30-bb26-2605d9cc49d4@212.233.120.92:8880?security=tls&sni=cdn.juk.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc#%F0%9F%87%AB%F0%9F%87%AE
+vless://f2423b77-323b-4b30-bb26-2605d9cc49d4@212.233.120.92:8880?alpn=h2&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=cdn.juk.su&type=grpc#%F0%9F%87%AB%F0%9F%87%AE
 vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@5.222.1.72:443?flow=xtls-rprx-vision&security=reality&sni=app66.killershop.shop&fp=firefox&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&sid=1b2a3f#%F0%9F%87%AB%F0%9F%87%AE
 vless://6692a5a0-22b6-403f-b41a-e12eedfc50d6@5.222.59.141:443?encryption=mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg&security=tls&type=grpc&serviceName=syncae60ad36af601694e92bafad&mode=gun&sni=forall.proasist.cl&fp=chrome&alpn=h2#%F0%9F%87%AB%F0%9F%87%AE
 vless://ecf11c41-7c77-4fb3-9521-80cb959540bd@193.233.218.73:443?flow=xtls-rprx-vision&security=reality&sni=ru-fi.plnpoint.com&fp=firefox&pbk=QssvJcuQWx8Aa-u2vePTeOpHHCorrjFj2odG1NmPHHI&sid=bec7d44d592941f3#%F0%9F%87%AB%F0%9F%87%AE
