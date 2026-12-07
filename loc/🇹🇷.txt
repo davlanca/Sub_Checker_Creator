@@ -1,5 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://73615ac1-d383-4a53-a362-7de354de74ec@185.123.101.21:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dBpUsT8Bl5zvMPonXgIJjSb1KGSSCu27XvIEGJX3rBg&sid=1121&sni=ist.sys-api-gateway.net#%F0%9F%87%B9%F0%9F%87%B7
-vless://73615ac1-d383-4a53-a362-7de354de74ec@ist.sys-api-gateway.net:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ist.sys-api-gateway.net&fp=firefox&pbk=dBpUsT8Bl5zvMPonXgIJjSb1KGSSCu27XvIEGJX3rBg&sid=1121&spx=%2F#%F0%9F%87%B9%F0%9F%87%B7
+vless://a9553c19-fe33-45c1-b0b1-6ac168a9d638@109.69.16.115:2096?type=tcp&security=reality&sni=tde1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%B9%F0%9F%87%B7
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?encryption=none&type=xhttp&security=tls&alpn=h2&fp=firefox&sni=96c7d0b7.ferrin.uk&path=%2Ffr&mode=stream-one&extra=%7B%22xmux%22%3A%7B%22hMaxReusableSecs%22%3A%221140-1260%22%2C%22maxConnections%22%3A3%7D%7D#%F0%9F%87%B9%F0%9F%87%B7
+vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?type=tcp&security=reality&sni=6eceedt.tr2.safetunn.shop&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%B9%F0%9F%87%B7
