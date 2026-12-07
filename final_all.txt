@@ -49,7 +49,6 @@ trojan://LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3@151.115.101.137:443?security=tls&fp=fi
 vless://00000000-0000-0001-0000-000000000000@176.114.83.149:443?type=tcp&security=tls&sni=ybozcecwygfzwnshos.fcloudservices.site#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://00000000-0000-0001-0000-000000000000@37.48.253.188:443/?alpn=h2%2Chttp%2F1.1&encryption=none&flow=&fp=edge&security=tls&sni=knrkqomrwmgogjuzpp.fcloudservices.site&type=tcp#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://00000000-0000-0001-0000-000000000000@37.48.253.188:443/?alpn=h2%2Chttp%2F1.1&encryption=none&flow=&security=tls&sni=knrkqomrwmgogjuzpp.fcloudservices.site&type=tcp&fp=firefox#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-trojan://5GLNLmNZFM@159.194.246.98:443?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%AB%F0%9F%87%B7
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337/?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@145.79.141.163:3006?sni=pl3-g75.wcloud.su#%F0%9F%87%B5%F0%9F%87%B1
@@ -256,7 +255,3 @@ vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@94.228.162.233:443?flow=xtls-rprx-v
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@691fd6t.de15.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=691fd6t.de15.hopnode.icu&fp=firefox&pbk=C7PupVjB7qRNSoIsmmb4W0WC68_bATFNynrPBbWtBks&sid=03aa1508a969c267#%F0%9F%87%A9%F0%9F%87%AA
 vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@145.79.141.163:3005?flow=xtls-rprx-vision&security=reality&sni=pl3-g75.wcloud.su&fp=firefox&pbk=gxvR_FWPZ9xnrl4RocwAMFhDlYqQAXPS4uaJqAJ9FyU&sid=46d0c3bbbc179f81#%F0%9F%87%B5%F0%9F%87%B1
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@0ae841g.ee3.hopnode.icu:443?type=grpc&security=reality&serviceName=c202f45df63d&sni=0ae841g.ee3.hopnode.icu&fp=firefox&pbk=Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk&sid=387cae96238a0ff2&spx=%2F&encryption=none#%F0%9F%87%AA%F0%9F%87%AA
-vless://3fca127d-f515-4afe-8742-32478fc784e4@37.235.217.201:443?security=reality&type=tcp&sni=crops-video.download&fp=firefox&flow=xtls-rprx-vision&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc#%F0%9F%87%AB%F0%9F%87%B7
-vless://3fca127d-f515-4afe-8742-32478fc784e4@nl-ams-ovh-01.kolhoz.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=crops-video.download&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
-vless://3f726ef3-1385-4715-9ca8-f3513c687240@1d26beg.fi20.nodegate.club:443?encryption=none&type=grpc&security=reality&sni=1d26beg.fi20.nodegate.club&pbk=TGOmiUnget78dwEpYneFUHdGj99FAyPK4HRnD_Pern4&sid=18dbafd9c9c8a645&fp=firefox&serviceName=61545b06ab79#%F0%9F%87%AB%F0%9F%87%AE
-vless://3f726ef3-1385-4715-9ca8-f3513c687240@cd1416t.fi20.nodegate.club:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cd1416t.fi20.nodegate.club&pbk=C2aHjTW2xg_kF8Pd-f_FT1ovRxvo4E92EQSgcAVDIVI&sid=48a9ae8dcf5b68f5&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
