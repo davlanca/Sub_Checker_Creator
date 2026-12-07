@@ -2,7 +2,6 @@
 //profile-update-interval: 1
 
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@201.34.159.9:31005?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=OlNE_TbOXwKB65wqG2OdLI6kC7AWEaXldVYfes1Vhi4&security=reality&sid=9b4eca3410e5c997&sni=91a7584650df.j.cloudfront.hls.ttvnw.net&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
-vless://09cebed6-106d-49a9-8bbf-a27e0fcebd56@95.57.50.234:443?flow=xtls-rprx-vision&security=tls&sni=kz-cdn.cdcult.ru&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@194.87.138.206:443?security=reality&encryption=none&sni=kz4.nfnpx.online&fp=firefox&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&flow=xtls-rprx-vision&type=tcp#%F0%9F%87%B0%F0%9F%87%BF
 vless://73615ac1-d383-4a53-a362-7de354de74ec@kar.sys-api-gateway.net:443?type=tcp&headerType=none&security=reality&encryption=none&sni=kar.sys-api-gateway.net&fp=firefox&pbk=dBpUsT8Bl5zvMPonXgIJjSb1KGSSCu27XvIEGJX3rBg&sid=1121&spx=%2F&flow=xtls-rprx-vision#%F0%9F%87%B0%F0%9F%87%BF
 vless://73615ac1-d383-4a53-a362-7de354de74ec@109.248.20.232:443?flow=xtls-rprx-vision&security=reality&sni=kz-v1.sys-api-gateway.net&fp=firefox&pbk=3aQJjvJ7EWz1zQ-PpsGJDFidV0pV_6TlMQK_TBku92o&sid=1121#%F0%9F%87%B0%F0%9F%87%BF
