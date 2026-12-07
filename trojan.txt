@@ -1,4 +1,9 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+trojan://8Rwksc11m7WYkfscX5WMMTvwS0MmNBc7@bridge3.sker.shop:443?type=grpc&security=tls&sni=pl.sker.shop&fp=chrome&alpn=h2&serviceName=trgrpc#%F0%9F%87%B5%F0%9F%87%B1
+trojan://5GLNLmNZFM@159.194.246.98:2083?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%AB%F0%9F%87%B7
+trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%AC%F0%9F%87%A7
+trojan://5GLNLmNZFM@159.194.246.98:8443?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%AB%F0%9F%87%B7
+trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8
 trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?alpn=http%2F1.1&fp=firefox&security=tls&sni=fr.pipewer.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7

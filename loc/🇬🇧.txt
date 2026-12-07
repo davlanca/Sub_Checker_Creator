@@ -1,6 +1,14 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#%F0%9F%87%AC%F0%9F%87%A7
+trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%AC%F0%9F%87%A7
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://2eb3f0d0-c59d-441d-8a62-566ed6367005@94.228.162.233:443?sni=at-151-rnrt.wave-inside.site#%F0%9F%87%AC%F0%9F%87%A7
+vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?encryption=none&flow=xtls-rprx-vision&headerType=none&host=ads.x5.ru&path=%2F&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&security=reality&sid=8debcf36f1cc69ff&sni=ads.x5.ru&type=tcp&fp=edge#%F0%9F%87%AC%F0%9F%87%A7
+vless://8f0b7c4e-5adb-4073-a8fe-fad6c67fd974@144.31.254.241:443?security=tls&fp=firefox&sni=shop.teamit.cloud#%F0%9F%87%AC%F0%9F%87%A7
+vless://c2f1f999-365f-42a7-87e7-726cbd0753ae@188.114.98.0:443?security=tls&type=ws&path=%2F294dd38929bdec5b%3Fed%3D2560&host=auth-api-8be4aa-gw.prod-relay-110934.workers.dev&packetEncoding=xudp&alpn=http%2F1.1&sni=auth-api-8be4aa-gw.prod-relay-110934.workers.dev&fp=unsafe&encryption=none#%F0%9F%87%AC%F0%9F%87%A7
+vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@94.228.161.188:443?flow=xtls-rprx-vision&security=reality&sni=nl-157-kxzf.wave-inside.site&fp=firefox&pbk=mmTbpUe485nx8p-PeBj3twqYIW7cf_zE9LmLni2wNBA&sid=88e209ff58b90b7a#%F0%9F%87%AC%F0%9F%87%A7
+vless://8f0b7c4e-5adb-4073-a8fe-fad6c67fd974@201.10.75.187:443?security=tls&fp=firefox&sni=game.teamit.cloud#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
+vless://2ce0e434-be58-425a-8ef4-dd6bb9463fa6@94.228.161.4:443?flow=xtls-rprx-vision&security=reality&sni=nl-54-9tgu.new-wave-split.site&fp=firefox&pbk=AUx7gq3397oV11Gak4_z3KnFZ2KQJ2CQY0i6a-XEsgo&sid=80fccacc0bd8cbde#%F0%9F%87%AC%F0%9F%87%A7
