@@ -1,0 +1,7 @@
+//profile-title: base64:Q2hlY2tlZCBjb25maWdz
+//profile-update-interval: 1
+
+hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@153.52.156.193:443?sni=slides.medic-ml.ru#%F0%9F%87%AA%F0%9F%87%AA
+vless://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@153.52.156.193:8443?flow=xtls-rprx-vision&security=reality&sni=neuro.medic-ml.ru&fp=firefox&pbk=PyuTgGxPzl6lT_oLpy_PUzBWS1n-9Xo8CYLCNPsJh3k&sid=231ba4d8826bfa81#%F0%9F%87%AA%F0%9F%87%AA
+vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.198:3255?flow=xtls-rprx-vision&security=reality&sni=ee1-g4i.wcloud.su&fp=firefox&pbk=tjlsBWKnK2jXuxVaBAxEYu3ijgMQEmRaLnVOgF7gWH8&sid=d3e9e543bb72753b#%F0%9F%87%AA%F0%9F%87%AA
+vless://f4068b0c-ce37-4de2-9652-9e6dd86a5d49@177.202.118.198:3257?security=tls&sni=ee1-g4i.wcloud.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc&mode=gun#%F0%9F%87%AA%F0%9F%87%AA
