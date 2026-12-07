@@ -1,10 +1,12 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%87%AC%F0%9F%87%A7
+vless://9f61cdf4-810d-4052-bbc7-2da0c8e20104@83.147.18.3:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA&security=reality&sid=fd8cf7e1173f0edb&sni=www.cloudflare.com&type=raw#%F0%9F%87%AC%F0%9F%87%A7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:443?sni=ru-25-lz4j.new-wave-split.site#%F0%9F%87%AC%F0%9F%87%A7
-vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@94.228.162.233:443?flow=xtls-rprx-vision&security=reality&sni=at-151-rnrt.wave-inside.site&fp=firefox&pbk=kkHG4j72l1OM4j-cDyqGRpzTSQy6NGDipBP8mRnkCAY&sid=c7367dcf69019435&type=raw#%F0%9F%87%AC%F0%9F%87%A7
+vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
 vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?encryption=none&flow=xtls-rprx-vision&headerType=none&host=ads.x5.ru&path=%2F&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&security=reality&sid=8debcf36f1cc69ff&sni=ads.x5.ru&type=tcp&fp=ios#%F0%9F%87%AC%F0%9F%87%A7
 vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:443?flow=xtls-rprx-vision&security=reality&sni=ru-25-lz4j.new-wave-split.site&fp=firefox&pbk=0vdASWO6jZGhayrvHXRGCyNr8PXRtGbhwSfJz335NWo&sid=6bc14371c844a5d7&type=raw#%F0%9F%87%AC%F0%9F%87%A7
 vless://4277d04e-fc6a-4bbb-82a6-f0982f266bf8@priliv.tihiyomutick.ru:443?mode=gun&security=reality&pbk=3A24ZzadGu_MpVz6gcbbnZYPuctGUHHBGBpkZRl4UTA&fp=firefox&type=grpc&serviceName=simplegrpc&sni=priliv.tihiyomutick.ru&sid=1f46ef09467dc99d#%F0%9F%87%AC%F0%9F%87%A7
-vless://2eb3f0d0-c59d-441d-8a62-566ed6367005@94.228.161.188:443?flow=xtls-rprx-vision&fp=safari&pbk=mmTbpUe485nx8p-PeBj3twqYIW7cf_zE9LmLni2wNBA&security=reality&sid=88e209ff58b90b7a&sni=nl-157-kxzf.wave-inside.site#%F0%9F%87%AC%F0%9F%87%A7
+vless://8f0b7c4e-5adb-4073-a8fe-fad6c67fd974@201.10.75.187:443?security=tls&sni=game.teamit.cloud&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
