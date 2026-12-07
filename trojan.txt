@@ -1,0 +1,8 @@
+//profile-title: base64:Q2hlY2tlZCBjb25maWdz
+//profile-update-interval: 1
+
+trojan://8Rwksc11m7WYkfscX5WMMTvwS0MmNBc7@80.66.84.141:443?security=tls&sni=pl.sker.shop&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc&mode=gun#%F0%9F%87%B5%F0%9F%87%B1
+trojan://5GLNLmNZFM@159.194.246.98:8443?sni=159.194.246.98&peer=159.194.246.98&security=tls#%F0%9F%87%AB%F0%9F%87%B7
+trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%AC%F0%9F%87%A7
+trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=firefox&sni=t21.emnode.top#%F0%9F%87%B8%F0%9F%87%A8
