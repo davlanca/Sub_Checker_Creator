@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 
 vless://df8f4fdc-995f-4415-a005-b7e988e271c6@13.143.173.167:8443?security=reality&sni=www.yandex.ru&fp=randomized&pbk=bypZzqFh5WM6Kr9D5y0SSVUaF18oImA-w5pETH2X2Xk&sid=0123456789abcdef&type=grpc&serviceName=grpc-reality&mode=gun&encryption=none#%F0%9F%87%AB%F0%9F%87%AE
+vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@153.80.241.241:443?flow=xtls-rprx-vision&security=reality&sni=fl01.oasisv.su&fp=firefox&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&sid=e632bdae512b4ccc#%F0%9F%87%AB%F0%9F%87%AE
 vless://45e66283-51ea-4184-8104-bef27b73b989@714058t.ee4.hopnode.icu:443?flow=xtls-rprx-vision&pbk=HiXXJWUYioMARBcpnIDqPAUwpKJOYYno3u6Wc9lUsVc&security=reality&sid=bfcc65e82d079dd3&sni=714058t.ee4.hopnode.icu&type=raw&encryption=none#%F0%9F%87%AB%F0%9F%87%AE
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?security=reality&encryption=none&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage-finland.peregrine-sub.net&sid=664b92f5168dd1b4#%F0%9F%87%AB%F0%9F%87%AE
