@@ -2,9 +2,6 @@
 //profile-update-interval: 1
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.175:19999#%F0%9F%87%AB%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.142:19999#%F0%9F%87%AB%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.27:19999#%F0%9F%87%AB%F0%9F%87%B7
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.177.9:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h18.smart-life.agency&type=grpc#%F0%9F%87%AB%F0%9F%87%B7
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.176:52014?flow=xtls-rprx-vision&fp=ios&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AB%F0%9F%87%B7
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h18.smart-life.agency:443?encryption=none&type=grpc&security=reality&sni=h18.smart-life.agency&fp=firefox&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&sid=70c20a2f5a7d542e&serviceName=google.storage.v2.Storage#%F0%9F%87%AB%F0%9F%87%B7
+vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.101:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#%F0%9F%87%AB%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.176:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AB%F0%9F%87%B7
