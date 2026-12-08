@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://d5b9b669-40f8-4cbb-9920-073e63301391@185.249.154.70:443?sni=nl-hs.shelter-vpn.site&fp=firefox#%F0%9F%87%AE%F0%9F%87%B1
+hysteria2://d5b9b669-40f8-4cbb-9920-073e63301391@185.249.154.70:443?sni=nl-hs.shelter-vpn.site&fp=firefox&alpn=h3#%F0%9F%87%AE%F0%9F%87%B1
+hysteria2://d5b9b669-40f8-4cbb-9920-073e63301391@nl-hs.shelter-vpn.site:443?alpn=h3&fp=chrome&sni=nl-hs.shelter-vpn.site#%F0%9F%87%AE%F0%9F%87%B1
