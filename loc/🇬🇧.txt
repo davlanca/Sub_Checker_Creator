@@ -1,10 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@smart-api02.burevestnik.io:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=smart-api02.burevestnik.io&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw&fp=ios#%F0%9F%87%AC%F0%9F%87%A7
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@smart-api02.burevestnik.io:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=smart-api02.burevestnik.io&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&fp=ios#%F0%9F%87%AC%F0%9F%87%A7
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.179.114:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h4.smart-life.agency&type=grpc#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 vless://5616efe6-28e9-445c-be5b-51c7e78d7d17@94.183.179.223:443?security=reality&sni=tsum.tsumshop.org&fp=firefox&pbk=DfnFVdC-dz1d543rDLosl8dWJo8PDa-ppIzWcp2jdQI&type=grpc&serviceName=grpc-tunnel&mode=gun#%F0%9F%87%AC%F0%9F%87%A7
-vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?flow=xtls-rprx-vision&fp=random&host=ads.x5.ru&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&security=reality&sid=8debcf36f1cc69ff&sni=ads.x5.ru&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?encryption=none&type=xhttp&security=tls&alpn=h2&fp=firefox&sni=96c7d0b7.ferrin.uk&path=%2Ffr&mode=stream-one&extra=%7B%22xmux%22%3A%7B%22hMaxReusableSecs%22%3A%221140-1260%22%2C%22maxConnections%22%3A3%7D%7D#%F0%9F%87%AC%F0%9F%87%A7
-vless://95265479-f2be-4f87-b3e2-e8aea4bc86b3@80.66.79.148:43000?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=80.66.79.148&fp=chrome&pbk=kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA&sid=07e75086#%F0%9F%87%AC%F0%9F%87%A7
+vless://443b1e88-41fa-43bb-ff6c-982544254b74@wandering-river-cd33.mramezanian1375.workers.dev:443?host=wandering-river-cd33.mramezanian1375.workers.dev&path=%2F87fab74555d6e093&security=tls&sni=wandering-river-cd33.mramezanian1375.workers.dev&type=ws#%F0%9F%87%AC%F0%9F%87%A7
