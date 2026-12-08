@@ -1,9 +1,9 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.10:6666#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid&host=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
-vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?encryption=none&security=reality&sni=www.tesla.com&fp=chrome&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060&type=tcp&headerType=none#%F0%9F%87%AF%F0%9F%87%B5
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.17.50.227:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=unsafe&encryption=none#%F0%9F%87%AF%F0%9F%87%B5
+hysteria2://ff664ac3-e1e8-4d3a-aa47-b76b89a1930e@tk-006.xiaoxiaobujidao.xyz:443?sni=tk-006.xiaoxiaobujidao.xyz#%F0%9F%87%AF%F0%9F%87%B5
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.41.139:5555#%F0%9F%87%AF%F0%9F%87%B5
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=files2.plumstatic.com&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@storage.plumstatic.com:443?type=ws&security=tls&encryption=none&sni=storage.plumstatic.com&path=%2Fws#%F0%9F%87%AF%F0%9F%87%B5
+vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5

@@ -2,7 +2,7 @@
 //profile-update-interval: 1
 
 vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:5443?flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%BE
-vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#%F0%9F%87%A8%F0%9F%87%BE
 vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp#%F0%9F%87%A8%F0%9F%87%BE
 vless://3b19c8c8-81b9-4b68-8fb5-c7d199b69d02@194.76.147.247:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=fr-ufo.maxleshax.icu&fp=firefox&pbk=bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8&sid=71c5a02053cc07ed#%F0%9F%87%A8%F0%9F%87%BE
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@base.shelter-vpn.site:5443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c#%F0%9F%87%A8%F0%9F%87%BE
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2084?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841&sni=ams.shelter-vpn.site#%F0%9F%87%A8%F0%9F%87%BE
+vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#%F0%9F%87%A8%F0%9F%87%BE
