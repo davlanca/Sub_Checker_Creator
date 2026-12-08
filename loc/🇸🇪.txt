@@ -2,7 +2,7 @@
 //profile-update-interval: 1
 
 vless://624a583a-0d4a-41ce-aceb-47be4cfbd7d8@84.23.52.100:14443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=G5cT5eTWB3XGD_oeV_dG8L5EK8TByckAVAvw4LpLSwA&security=reality&sid=1b90bb2fac726370&sni=84.23.52.100&type=raw#%F0%9F%87%B8%F0%9F%87%AA
-hysteria2://df8f4fdc-995f-4415-a005-b7e988e271c6@2.27.23.149:443?sni=sw-medic-reader.govt.hu&fp=randomized#%F0%9F%87%B8%F0%9F%87%AA
+vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=firefox&mode=gun&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&spx=%2Fv%2F7zpgaxfzqzed6&type=grpc#%F0%9F%87%B8%F0%9F%87%AA
 vless://7e26882b-1f84-4ecb-ae14-94d49aad5374@187.54.13.69:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=se01.static-s3.org&fp=firefox&pbk=Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw&sid=4ed692757445e6ab&spx=%2F#%F0%9F%87%B8%F0%9F%87%AA
 vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@0ec80ag.se-p1.hopnode.icu:443?encryption=none&type=grpc&security=reality&sni=0ec80ag.se-p1.hopnode.icu&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sid=95f0026670f74aee&serviceName=cc7ad600b3af#%F0%9F%87%B8%F0%9F%87%AA
 vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&sid=227f99523234d6c5&sni=aa4de5t.se-p1.hopnode.icu#%F0%9F%87%B8%F0%9F%87%AA
