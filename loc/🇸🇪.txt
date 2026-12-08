@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA
-vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=firefox&mode=gun&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&spx=%2Fv%2F7zpgaxfzqzed6&type=grpc#%F0%9F%87%B8%F0%9F%87%AA
-vless://234eec5c-6983-43c6-9284-7d95f9a3fcd0@48.102.143.73:6443?type=xhttp&security=reality&fp=edge&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&sid=f4c2&sni=qyui.trumpvpn.online&mode=auto#%F0%9F%87%B8%F0%9F%87%AA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
+vless://234eec5c-6983-43c6-9284-7d95f9a3fcd0@48.102.143.73:6443?type=xhttp&security=reality&fp=edge&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&sid=f4c2&sni=qyui.trumpvpn.online&mode=auto&encryption=none#%F0%9F%87%B8%F0%9F%87%AA
+vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?type=grpc&security=reality&fp=firefox&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&mode=gun&serviceName=sync.v1.RelayService#%F0%9F%87%B8%F0%9F%87%AA
+vless://e725bea2-9d2a-4d18-bafb-4e01f798ab0b@178.214.108.51:443?flow=xtls-rprx-vision&security=reality&sni=a9e49.marovellia.xyz&fp=firefox&pbk=ax8KyOYnJhr4l_-VXcETx2gCcqSG4cMsYwLr15Pd5T4&sid=70b34b71#%F0%9F%87%B8%F0%9F%87%AA
+vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?flow=xtls-rprx-vision&security=reality&sni=aa4de5t.se-p1.hopnode.icu&fp=firefox&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&sid=227f99523234d6c5#%F0%9F%87%B8%F0%9F%87%AA
