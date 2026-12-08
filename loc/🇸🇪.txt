@@ -2,7 +2,6 @@
 //profile-update-interval: 1
 
 vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=firefox&mode=gun&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&spx=%2Fv%2F7zpgaxfzqzed6&type=grpc#%F0%9F%87%B8%F0%9F%87%AA
-hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?sni=se-reserv.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%B8%F0%9F%87%AA
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#%F0%9F%87%B8%F0%9F%87%AA
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@swe2.baterium.space:443?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=iLN3k0fC_wfIm-UiBJ-zM4TGDaUnoSJupvdfc66gqxA&security=reality&sni=swe2.baterium.space&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
 hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@177.3.209.210:443?alpn=h2&fp=firefox&sni=se.alderfield.apruxdomain.xyz#%F0%9F%87%B8%F0%9F%87%AA
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@swe2.baterium.space:443?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=iLN3k0fC_wfIm-UiBJ-zM4TGDaUnoSJupvdfc66gqxA&security=reality&sni=swe2.baterium.space&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
