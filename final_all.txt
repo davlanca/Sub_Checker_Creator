@@ -33,12 +33,10 @@ vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@zzzzzzzz.66-02.kdns.fr:443?sni=zzzz
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@s.55-p1.kdns.fr:443?sni=s.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@aaaaaaa.66-02.kdns.fr:443?sni=aaaaaaa.66-02.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?sni=sssss.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
-vless://32949baa-dd13-41e0-bd3e-63f42432f5d9@46.8.210.128:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=6abab4e36397&sni=app.fan-video.study&type=grpc#%F0%9F%87%A9%F0%9F%87%AA
 vless://eb6f652f-ea57-4058-9b00-ab765cd695a0@79.137.174.211:443?security=tls&flow=xtls-rprx-vision&sni=app.streamru29.net&fp=firefox#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://8de4d0ce-9cef-4192-b579-f88066d0101b@143.246.200.104:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
 vless://81307067-a97f-426b-a777-568bbd9204eb@83.141.70.194:443?flow=xtls-rprx-vision&security=tls&sni=0igt8445.nexprox.tech&alpn=http%2F1.1&fp=firefox&encryption=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision&encryption=none#%F0%9F%87%AA%F0%9F%87%AA
-trojan://O7F9vNndhp@46.173.17.131:443?security=tls&sni=46.173.17.131&alpn=h2&fp=ios#%F0%9F%87%AB%F0%9F%87%B7
 hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@37.18.14.174:8444?sni=o2.origincache.net#%F0%9F%87%B3%F0%9F%87%B1
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 hysteria2://41edb44c8e@103.88.243.142:11592/?insecure=1#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
@@ -240,4 +238,3 @@ vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.138:25353?flow=xtls-rpr
 vless://1c41daa8-7c4e-452e-8ec3-07692196d57e@168.113.142.147:2083?flow=xtls-rprx-vision&security=reality&sni=avoro104.maxleshax.icu&fp=firefox&pbk=vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0#%F0%9F%87%A9%F0%9F%87%AA
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu#%F0%9F%87%B3%F0%9F%87%B1
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.179.114:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h4.smart-life.agency&type=grpc#%F0%9F%87%AC%F0%9F%87%A7

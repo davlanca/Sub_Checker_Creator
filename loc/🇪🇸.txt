@@ -2,5 +2,4 @@
 //profile-update-interval: 1
 
 vless://618f55cd-951d-411e-aa0f-ef8adc64930b@9b6f0dt.es17.hopnode.icu:443?security=reality&sni=9b6f0dt.es17.hopnode.icu&pbk=zj0D-D5ss1L0lNjmLWOKzP2VKYtTQsgv9O66MS6njjs&sid=a62377ef6d7fb210&type=tcp&packetEncoding=xudp&encryption=none&fp=ios#%F0%9F%87%AA%F0%9F%87%B8
-vless://f83188ee-b78d-4a79-8345-692832b9dfc9@164.5.225.126:443?security=reality&sni=035677g.es10.hopnode.icu&fp=firefox&pbk=oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU&sid=a682bd9b1dc20feb&type=grpc&serviceName=fd7b2ebfdde7&mode=gun#%F0%9F%87%AA%F0%9F%87%B8
-vless://f83188ee-b78d-4a79-8345-692832b9dfc9@035677g.es10.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU&sid=a682bd9b1dc20feb&sni=035677g.es10.hopnode.icu&mode=gun&serviceName=fd7b2ebfdde7#%F0%9F%87%AA%F0%9F%87%B8
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&security=reality&sid=0dfc23fe80778c00&sni=www.cloudflare.com&type=raw#%F0%9F%87%AA%F0%9F%87%B8
