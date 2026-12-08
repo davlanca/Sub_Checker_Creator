@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://1d19ad61-2107-41e3-a850-7c74b2fabda0@185.86.145.39:7448?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FTpxb0Xj2DqueaTxpHFS-SvNrxQxg9zeS9LG3WWiLA0&security=reality&sid=acbceb502c63dcde&sni=node-200-09.whitenetwork.cloud&type=raw#%F0%9F%87%B8%F0%9F%87%AA
+vless://3a1c700b-2516-45c6-a838-927f74a049f6@5.42.113.201:443?flow=xtls-rprx-vision&security=tls&sni=zestycider.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B8%F0%9F%87%AA
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA
 vless://8b557c27-da14-4947-92d5-bbb75283c1b4@88.216.130.35:443?encryption=none&fp=firefox&mode=gun&pbk=YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg&security=reality&serviceName=sync.v1.RelayService&sid=1ffa7edc68cbee82&sni=store.shiftsforge.com&spx=%2Fv%2F7zpgaxfzqzed6&type=grpc#%F0%9F%87%B8%F0%9F%87%AA
 vless://234eec5c-6983-43c6-9284-7d95f9a3fcd0@48.102.143.73:6443?type=xhttp&security=reality&fp=edge&pbk=xRsMdZMiSYnD41O9PWABx2V1TTX-Gr6rzMLCv8UL8Hk&sid=f4c2&sni=qyui.trumpvpn.online&mode=auto#%F0%9F%87%B8%F0%9F%87%AA
