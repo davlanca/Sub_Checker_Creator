@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 
 vless://4411b617-20d4-4cae-a7d9-15012bfa847b@201.24.125.191:25570?flow=xtls-rprx-vision&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp&fp=edge#%F0%9F%87%AB%F0%9F%87%AE
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?flow=xtls-rprx-vision&security=reality&sni=fi1.s812331.shop&fp=firefox&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789#%F0%9F%87%AB%F0%9F%87%AE
 vless://df8f4fdc-995f-4415-a005-b7e988e271c6@13.143.173.167:8443?security=reality&sni=www.yandex.ru&fp=randomized&pbk=bypZzqFh5WM6Kr9D5y0SSVUaF18oImA-w5pETH2X2Xk&sid=0123456789abcdef&type=grpc&serviceName=grpc-reality&mode=gun#%F0%9F%87%AB%F0%9F%87%AE
 vless://45e66283-51ea-4184-8104-bef27b73b989@196.245.217.74:443?flow=xtls-rprx-vision&security=reality&sni=714058t.ee4.hopnode.icu&fp=firefox&pbk=HiXXJWUYioMARBcpnIDqPAUwpKJOYYno3u6Wc9lUsVc&sid=bfcc65e82d079dd3&encryption=none&type=tcp#%F0%9F%87%AB%F0%9F%87%AE
