@@ -1,4 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://8bbd1025-182e-4aa5-a745-6b8911ed4394@ru1.olympicvpn.online:8444?encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=qq&mode=gun&pbk=gI0l4S9nB4ufHHzHGCp42TT-ZovsyphQ2U4ewZeO7Fw&security=reality&serviceName=grpc&sid=55590104&sni=ru1.olympicvpn.online&spx=%2F&type=grpc#%F0%9F%87%AA%F0%9F%87%AA
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%F0%9F%87%AA%F0%9F%87%AA

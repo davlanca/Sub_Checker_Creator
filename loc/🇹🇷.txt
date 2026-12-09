@@ -1,0 +1,7 @@
+//profile-title: base64:Q2hlY2tlZCBjb25maWdz
+//profile-update-interval: 1
+
+hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@89.45.45.159:444?sni=tr-bur-02.theunknows.com&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7
+hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@185.255.94.2:444?sni=tr-bur-01.theunknows.com&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7
+hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-02.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-02.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7
+hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-01.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-01.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7
