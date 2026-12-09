@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.224:9447?security=reality&sni=b.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=ios#%F0%9F%87%AA%F0%9F%87%B8
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@b.webcraft-lab.org:9447?security=reality&type=raw&path=&host=b.webcraft-lab.org&sni=b.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=chrome#%F0%9F%87%AA%F0%9F%87%B8
-vless://c0e61190-d8be-49e5-ac13-d8b321110774@83.147.242.230:443?flow=xtls-rprx-vision&security=reality&sni=h8wfq9h89fqwhq8wf9.datahubfiles.com&fp=firefox&pbk=mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA&sid=496ec87bcb686a66#%F0%9F%87%AA%F0%9F%87%B8
+vless://9f61cdf4-810d-4052-bbc7-2da0c8e20104@83.147.18.3:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA&security=reality&sid=fd8cf7e1173f0edb&sni=www.cloudflare.com&type=raw#%F0%9F%87%AA%F0%9F%87%B8
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&security=reality&sid=0dfc23fe80778c00&sni=www.cloudflare.com&type=raw#%F0%9F%87%AA%F0%9F%87%B8
 vless://c0e61190-d8be-49e5-ac13-d8b321110774@h8wfq9h89fqwhq8wf9.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=h8wfq9h89fqwhq8wf9.datahubfiles.com&fp=firefox&pbk=mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA&sid=496ec87bcb686a66&spx=%2F#%F0%9F%87%AA%F0%9F%87%B8
+vless://61efbc97-887b-468b-bca3-b25005b81e51@es.menzyla.ru:443?security=reality&type=raw&sni=es.filezix.com&fp=firefox&sid=e1fc0015ba318ec1&pbk=GPqiWBYszlO27yHpw09at0QVptpRG_a1bqSZqob833I#%F0%9F%87%AA%F0%9F%87%B8
