@@ -2,3 +2,6 @@
 //profile-update-interval: 1
 
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#%F0%9F%87%AC%F0%9F%87%A7
+vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@155.212.145.89:2083?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=tpl1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#%F0%9F%87%AC%F0%9F%87%A7
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?&security=tls&fp=firefox&alpn=h2&sni=96c7d0b7.ferrin.uk&type=xhttp#%F0%9F%87%AC%F0%9F%87%A7
+vless://95265479-f2be-4f87-b3e2-e8aea4bc86b3@80.66.79.148:43000?security=reality&encryption=none&pbk=kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=80.66.79.148&sid=07e75086#%F0%9F%87%AC%F0%9F%87%A7
