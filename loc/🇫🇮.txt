@@ -1,5 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@37.27.90.102:2053?&security=tls&fp=chrome&packet-encoding=xudp&sni=senflarelink-node-s5t61x.pages.dev&type=ws&headerType=none&host=senflarelink-node-s5t61x.pages.dev&path=%2F#%F0%9F%87%AB%F0%9F%87%AE
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?encryption=none&flow=xtls-rprx-vision&security=reality&sni=storage-finland.peregrine-sub.net&fp=chrome&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&type=tcp&headerType=none&host=storage-finland.peregrine-sub.net&path=%2F#%F0%9F%87%AB%F0%9F%87%AE
+vless://ab88b2e0-3cfa-4625-8aa2-52b1a973d089@141.133.181.137:2096?security=reality&sni=id.vk.com&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&mode=gun&fp=qq#%F0%9F%87%AB%F0%9F%87%AE
+vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@37.27.90.102:2053?security=tls&sni=senflarelink-node-s5t61x.pages.dev&fp=chrome&type=ws&path=%2F&host=senflarelink-node-s5t61x.pages.dev#%F0%9F%87%AB%F0%9F%87%AE
+vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&security=reality&sid=56cf3d9448b626bf&sni=fi-outgress.cdn.msemse.ru&type=tcp#%F0%9F%87%AB%F0%9F%87%AE
