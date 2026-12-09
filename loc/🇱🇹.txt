@@ -2,4 +2,3 @@
 //profile-update-interval: 1
 
 vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.132:443?security=reality&sni=ufw.org&fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&sid=595704f74eb6&type=grpc&serviceName=UserService&encryption=none#%F0%9F%87%B1%F0%9F%87%B9
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.215.133:443?type=grpc&security=reality&encryption=none&sni=ufw.org&fp=firefox&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&sid=595704f74eb6&serviceName=UserService&mode=gun#%F0%9F%87%B1%F0%9F%87%B9
