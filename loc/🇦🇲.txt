@@ -2,4 +2,3 @@
 //profile-update-interval: 1
 
 vless://f2075382-3d59-03e9-8e39-4f4b182a59f1@94.228.120.27:443?encryption=none&flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&pbk=7Cgg97ISPWUuXd5vEz0tDCmDVqSJ5hlaOwB8T8F6Chg&security=reality&sid=cc1b6561e8c9c8d4&sni=ru8.rupanel.top&type=tcp&fp=chrome#%F0%9F%87%A6%F0%9F%87%B2
-vless://645b4b57-d18c-4695-88b2-230e5cfef014@159.194.255.208:443?security=reality&sni=bru3.piggy-videos.art&fp=firefox&pbk=hP6TpELD9Xi87i-kRvw_Im-bWl9F_noOH0mD1PGrq2s&sid=f3f55ffc6e64e4c5&type=grpc&serviceName=api&mode=gun&encryption=none#%F0%9F%87%A6%F0%9F%87%B2

@@ -1,9 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@89.45.45.159:444?sni=tr-bur-02.theunknows.com&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-02.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-02.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@185.255.94.2:444?sni=tr-bur-01.theunknows.com&fp=firefox&alpn=h3#%F0%9F%87%B9%F0%9F%87%B7
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-01.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-01.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?security=tls&type=xhttp&path=%2Ffr&host=api.ferrin.uk&packetEncoding=none&alpn=h2&sni=96c7d0b7.ferrin.uk&fp=firefox&mode=stream-one#%F0%9F%87%B9%F0%9F%87%B7
 vless://d3f69409-2298-4d9f-adf1-c90812f0bffa@b2f3fet.tr2.safetunn.shop:443?encryption=none&security=reality&sni=b2f3fet.tr2.safetunn.shop&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&fp=firefox&type=tcp#%F0%9F%87%B9%F0%9F%87%B7
