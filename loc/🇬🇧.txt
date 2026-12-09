@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#%F0%9F%87%AC%F0%9F%87%A7
+vless://9be16b8a-41c9-4c85-b317-74410633a06a@91.107.122.74:13919?type=xhttp&security=reality&encryption=none&sni=live.vkvideo.ru&fp=firefox&pbk=FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI&sid=acbbf43494088ac2&path=%2F&mode=auto#%F0%9F%87%AC%F0%9F%87%A7
 vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.244:9446?security=reality&sni=a.webcraft-lab.org&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&encryption=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@a.webcraft-lab.org:9446?type=tcp&security=reality&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&sni=a.webcraft-lab.org&host=a.webcraft-lab.org#%F0%9F%87%AC%F0%9F%87%A7
-vless://06285b43-b428-4512-9e49-715154406d4a@186.246.2.185:5443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=anycast-download.msemse.ru&fp=firefox&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3#%F0%9F%87%AC%F0%9F%87%A7
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?security=tls&type=xhttp&path=%2Ffr&host=api.ferrin.uk&packetEncoding=none&alpn=h2&sni=96c7d0b7.ferrin.uk&fp=firefox&mode=stream-one#%F0%9F%87%AC%F0%9F%87%A7
