@@ -1,8 +1,11 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://ab88b2e0-3cfa-4625-8aa2-52b1a973d089@78.159.245.97:2096?encryption=none&fp=safari&mode=gun&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&serviceName=vless-grpc-reality&sni=id.vk.com&type=grpc#%F0%9F%87%A8%F0%9F%87%AD
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.190.215.251:19999#%F0%9F%87%A8%F0%9F%87%AD
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#%F0%9F%87%A8%F0%9F%87%AD
+vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&security=reality&sid=19253fae84102271&sni=www.cloudflare.com&type=raw#%F0%9F%87%A8%F0%9F%87%AD
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#%F0%9F%87%A8%F0%9F%87%AD
 vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.17.139:9448?security=reality&sni=c.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=ios#%F0%9F%87%A8%F0%9F%87%AD
+vless://851608cf-695a-000a-856c-9459172a3798@176.108.248.88:443?flow=xtls-rprx-vision&security=reality&sni=cloud.somoni-network.work&fp=firefox&pbk=F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%AD
+vless://b8a81f29-0a64-49b5-b2de-64499196bf0a@179.236.128.86:3421?flow=xtls-rprx-vision&security=reality&sni=ch1-6k5.wcloud.su&fp=firefox&pbk=ggmv5hp1odVTtTzJtS1KvVYfYif7YvGlAD00RihZIwM&sid=012306dcf6ccc4c8&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%AD
+vless://851608cf-695a-000a-856c-9459172a3798@176.108.255.190:443?flow=xtls-rprx-vision&security=reality&sni=cloud.somoni-network.work&fp=firefox&pbk=F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%AD
 vless://851608cf-695a-000a-856c-9459172a3798@cloud.somoni-network.work:443?encryption=none&flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4&security=reality&sni=cloud.somoni-network.work&type=tcp#%F0%9F%87%A8%F0%9F%87%AD
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%F0%9F%87%A8%F0%9F%87%AD
