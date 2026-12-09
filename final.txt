@@ -1,6 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
-
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&encryption=none&insecure=0&host=d.nehtar.ru&type=ws&allowInsecure=0&sni=d.nehtar.ru&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8
 vless://04327ec5-354e-4122-bd4c-20b1f63abf03@185.178.208.167:443?encryption=none&fp=firefox&path=%2Flive%2Fprofile%2Fwatch&security=tls&sni=edge-ingest.cyou&type=ws#%F0%9F%87%B3%F0%9F%87%B1
 vless://10db96d1-281d-44bc-95d1-fe18f68a3857@5.175.138.168:443?encryption=none&fp=firefox&host=suboard.net&path=%2Fmp3%2Fall&security=tls&sni=suboard.net&type=ws#%F0%9F%87%A8%F0%9F%87%BE
@@ -25,11 +24,8 @@ vless://906814df-0fa2-4c20-b061-d5c1a2131bdb@154.64.249.76:443?security=tls&flow
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.213:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?alpn=h3&sni=atelier.asoft.help#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@200.165.228.30:443?sni=folio30.illustrates.help&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjMuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQbUNxSzk4V3FoU0NAMTM0LjE5NS4xOTguMTYzOjQ0Mw==#%F0%9F%87%A8%F0%9F%87%A6
 ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#%F0%9F%87%B0%F0%9F%87%B7
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#%F0%9F%87%AC%F0%9F%87%A7
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.177.9:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h18.smart-life.agency&type=grpc#%F0%9F%87%AB%F0%9F%87%B7
+vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&security=reality&sid=19253fae84102271&sni=www.cloudflare.com&type=raw#%F0%9F%87%A8%F0%9F%87%AD
 vless://fbcfc513-04da-40dc-ae87-c48466dd1d35@46.149.68.20:8457?encryption=none&flow=xtls-rprx-vision&pbk=Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA&security=reality&sid=802d309a6102f126&sni=ads.x5.ru&type=tcp&fp=safari#%F0%9F%87%A9%F0%9F%87%AA
 vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:3444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn.jsdelivr.net&fp=chrome&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=ee51be1a0a1a8ca7&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA
 vless://645b4b57-d18c-4695-88b2-230e5cfef014@bru1.piggy-videos.art:443?encryption=none&type=grpc&serviceName=api&mode=gun&security=reality&sni=bru1.piggy-videos.art&fp=chrome&pbk=-EX_PWZtL9wJc8UumwCgSxjIdWmvEiugulmc14DBPTA&sid=f3f55ffc6e64e4c5#%F0%9F%87%BA%F0%9F%87%B8
