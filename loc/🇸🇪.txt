@@ -2,4 +2,3 @@
 //profile-update-interval: 1
 
 vless://0da4d54c-89b4-4566-b564-dcf5e5d60777@cdn2.misagh.my.id:2087?path=%2Fws&security=tls&host=cdn2.misagh.my.id&type=ws&sni=cdn2.misagh.my.id#%F0%9F%87%B8%F0%9F%87%AA
-vless://b214c5ce-6da1-492d-a166-da051607878b@atelier.marmeliones.ru:30123?alpn=h2&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=studio.asset.v2.SyncService&sni=atelier.marmeliones.ru&type=grpc#%F0%9F%87%B8%F0%9F%87%AA

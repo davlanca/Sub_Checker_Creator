@@ -2,5 +2,4 @@
 //profile-update-interval: 1
 
 vless://3fec5e01-bee1-4e03-90eb-534778cea2ea@5.42.107.188:443?flow=xtls-rprx-vision&security=tls&sni=pl.zipmarine.pro&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1
-vless://b8a81f29-0a64-49b5-b2de-64499196bf0a@145.79.141.31:3224?flow=xtls-rprx-vision&security=reality&sni=pl2-vlv85.vpvr4ib84nuv6hdkt.ru&fp=firefox&pbk=nzLMl1f-eXxM4fedUNTof0Lk9Sg-SryCS3NXOsuyEE0&sid=301b31dd4385fd92&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
 vless://1a038ff5-2d9e-4d19-9076-18af3c70d672@48.103.203.71:8445?encryption=none&security=reality&sni=ya.ru&pbk=V-BZWAlTakICVLt6AyVFmFyipXV0mKaUQHsZkiBDJEY&sid=a1b2c3d4e5f6a7b8&fp=firefox&type=grpc&serviceName=k7f3qx9api#%F0%9F%87%B5%F0%9F%87%B1
