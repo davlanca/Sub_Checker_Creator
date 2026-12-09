@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 
 vless://81d586b4-d555-491d-b72b-81bbeae1258d@185.178.208.140:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=cubeland.top&type=ws#%F0%9F%87%B5%F0%9F%87%B1
+vless://06285b43-b428-4512-9e49-715154406d4a@151.236.114.138:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=cdn.tvzvezda.ru&type=raw#%F0%9F%87%B5%F0%9F%87%B1
 vless://96da5f27-24ed-484c-be42-d4e4334af326@188.225.75.236:9462?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=tDq99wIzG_GRRs22ymAMkpzZ6GeHVvcViLgJnS530C4&security=reality&sid=0c1cfb38572fee3a&sni=bde2.haar.lol&type=raw#%F0%9F%87%B5%F0%9F%87%B1
 vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@195.206.235.114:443?fp=firefox&pbk=ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w&security=reality&serviceName=df97e0be0d84&sid=5cbfeb6eeec6c9d0&sni=85d9e9g.pl17.hopnode.icu&type=grpc#%F0%9F%87%B5%F0%9F%87%B1
