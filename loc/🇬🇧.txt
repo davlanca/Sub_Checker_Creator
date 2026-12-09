@@ -1,11 +1,11 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?alpn=h3&sni=atelier.asoft.help#%F0%9F%87%AC%F0%9F%87%A7
-vless://bc41084e-ed5b-4379-b9fd-41034f03126b@194.55.239.93:443?alpn=http%2F1.1&encryption=none&fp=edge&path=%2Fapi%2Fv1%2Fevents&security=tls&sni=verif.dotafunskill.app&type=ws#%F0%9F%87%AC%F0%9F%87%A7
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@217.199.252.41:443?encryption=none&flow=xtls-rprx-vision&pbk=uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y&security=reality&sid=db45c4b584b4c3d8&sni=folio245.illustrates.help&spx=%2F&type=tcp&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#%F0%9F%87%AC%F0%9F%87%A7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?sni=atelier.asoft.help&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7
 vless://e41cbdee-c936-4004-bff2-cfe71b5e3255@77.221.150.181:2066?encryption=none&flow=xtls-rprx-vision&fp=&pbk=L93OxrFez67ebzgltMo_9Orj9evPXeWvTkAjmCpm0m4&security=reality&sid=1b2a3f&sni=google.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
 vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?security=reality&flow=xtls-rprx-vision&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&fp=chrome&sni=ads.x5.ru&type=tcp&headerType=none&path=%2F#%F0%9F%87%AC%F0%9F%87%A7

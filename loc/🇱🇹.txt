@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://d4f09c83-3391-46d8-ab66-0005937cf9c7@wiki.mossgate-assets.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eTToSsL9lcblBhremRzECO3hxNt1Hn5NrFnWjhax520&security=reality&sid=10187b196b4cc9b3&sni=wiki.mossgate-assets.com&type=tcp#%F0%9F%87%B1%F0%9F%87%B9
+vless://0605fed5-ce33-0067-9a93-2c72347cb649@95.129.234.95:8443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=nerp-bridge&sni=edge06.nerpvpn.net&type=grpc&fp=chrome#%F0%9F%87%B1%F0%9F%87%B9
+trojan://14715670-8c72-4589-b076-c7a92d24fa14@192.144.59.17:62108?alpn=http%2F1.1&security=tls&sni=89.40.1.173&type=tcp&fp=edge#%F0%9F%87%B1%F0%9F%87%B9

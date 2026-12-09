@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:9443?flow=xtls-rprx-vision&security=reality&sni=tde1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149&encryption=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7
+vless://5788c099-b46c-470b-b984-11a31a67ac64@orbit.gaznw.my:443?encryption=none&mode=gun&pbk=uq4dRrdBLHDk5f003NHFb9i4jPjficp_DxzS_60xzlc&security=reality&serviceName=grpc&sid=b50a9d1c01519af4&sni=orbit.gaznw.my&type=grpc&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7
+vless://5788c099-b46c-470b-b984-11a31a67ac64@176.108.251.112:443?encryption=none&fp=qq&mode=gun&pbk=uq4dRrdBLHDk5f003NHFb9i4jPjficp_DxzS_60xzlc&security=reality&serviceName=grpc&sid=b50a9d1c01519af4&sni=orbit.gaznw.my&type=grpc#%F0%9F%87%B9%F0%9F%87%B7
 hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-02.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-02.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7
 hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-01.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-01.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?&security=tls&fp=firefox&alpn=h2&sni=96c7d0b7.ferrin.uk&type=xhttp#%F0%9F%87%B9%F0%9F%87%B7
