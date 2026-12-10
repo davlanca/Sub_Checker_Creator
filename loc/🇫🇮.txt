@@ -1,6 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://7fd391cd-fe5d-422b-8a28-09cc4afaaa32@62.238.72.246:2056?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=NanQBOLQ6K25hHycg8yaNMniHccWXMAj2UQ_Lf_SQVs&sid=45f5c415127b1f47&encryption=none&type=tcp#%F0%9F%87%AB%F0%9F%87%AE
-vless://763619a3-16b7-4ef2-8e14-c083e77570a7@193.35.17.223:22444?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=T1BWBw3lq9G1LiQ7eQSPfdNQic7bUMEbdFNJBewAwB8&sid=6ad3c0f1e9b2478a&sni=fontanka.ru#%F0%9F%87%AB%F0%9F%87%AE
-vless://369b346d-9e35-42c2-8b72-6399c691af98@31.76.31.88:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=filasssa2.white-aist.com&pbk=sGlaNHK8ML5XFA2XDMhnKh6fOfGQPjdP0IXQWCWKsSA&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
+vless://98bf7a11-dc28-45d8-a10e-5182314adbe5@217.144.186.218:2053?type=grpc&security=reality&fp=firefox&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8&sni=cover.pulsedvpn.ru&serviceName=grpc#%F0%9F%87%AB%F0%9F%87%AE
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?security=reality&type=tcp&packetEncoding=xudp&sni=storage-finland.peregrine-sub.net&fp=chrome&flow=xtls-rprx-vision&sid=664b92f5168dd1b4&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&encryption=none#%F0%9F%87%AB%F0%9F%87%AE
+vless://ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e@2.26.133.250:443?security=tls&sni=ws-fi.myspctr.ru&fp=firefox&type=ws&host=ws-fi.myspctr.ru&path=%2Fapi%2Fv2%2Fstream&encryption=none#%F0%9F%87%AB%F0%9F%87%AE
