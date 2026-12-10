@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:41:31.740500+00:00",
+  "generated_at": "2026-12-10T07:43:35.400193+00:00",
   "count": 206,
   "results": [
     {
@@ -2199,7 +2199,7 @@
       "tag": "🇷🇴",
       "ping_ms": 2644,
       "speed_kbps": 391,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://c86adbe2-1bf6-4dd1-9a63-2808b897cc78@187.54.7.229:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&security=reality&sid=1fc0086b06f0c819&sni=ro.static-s3.org&type=tcp#%F0%9F%87%B7%F0%9F%87%B4"
     },
     {
@@ -2210,7 +2210,7 @@
       "tag": "🇮🇹",
       "ping_ms": 6500,
       "speed_kbps": 272,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@5.231.80.69:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=emotionalsupportbrick.space&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo#%F0%9F%87%AE%F0%9F%87%B9"
     },
     {
@@ -2221,7 +2221,7 @@
       "tag": "🇪🇸",
       "ping_ms": 1517,
       "speed_kbps": 479,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-f9q8w7h-0qw9ef8.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=img-f9q8w7h-0qw9ef8.datahubfiles.com&fp=firefox&pbk=DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc&sid=538a4190e54e8b5f&spx=%2F#%F0%9F%87%AA%F0%9F%87%B8"
     },
     {
@@ -2232,7 +2232,7 @@
       "tag": "🇰🇿",
       "ping_ms": 5787,
       "speed_kbps": 194,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@kaz02.stillgrid.net:44444?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&security=reality&sid=54e6b22bb76580ce&sni=kaz02.stillgrid.net&type=tcp#%F0%9F%87%B0%F0%9F%87%BF"
     },
     {
@@ -2243,7 +2243,7 @@
       "tag": "🇩🇪",
       "ping_ms": 1010,
       "speed_kbps": 286,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@edge.teahouse.wiki:443?flow=xtls-rprx-vision&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=edge.teahouse.wiki&type=raw#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
