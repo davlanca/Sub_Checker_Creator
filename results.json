@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:11:35.193611+00:00",
+  "generated_at": "2026-12-10T01:11:57.183020+00:00",
   "count": 208,
   "results": [
     {
@@ -76,7 +76,7 @@
       "tag": "🇺🇸",
       "ping_ms": 2611,
       "speed_kbps": 201,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxMDQuMTcuMTM2LjE5OCIsInBvcnQiOjQ0MywiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwicGF0aCI6Ii93cz9lZD0yMDQ4IiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmcifQ"
     },
     {
@@ -252,7 +252,7 @@
       "tag": "🇺🇸",
       "ping_ms": 925,
       "speed_kbps": 307,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@zzz.66-02.kdns.fr:443?sni=zzz.66-02.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -340,7 +340,7 @@
       "tag": "🇺🇸",
       "ping_ms": 732,
       "speed_kbps": 826,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none&path=%2F#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -692,7 +692,7 @@
       "tag": "🇺🇸",
       "ping_ms": 196,
       "speed_kbps": 5182,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.91.100.39:19999#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -703,7 +703,7 @@
       "tag": "🇺🇸",
       "ping_ms": 181,
       "speed_kbps": 4024,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.121.43.18:19999#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -714,7 +714,7 @@
       "tag": "🇯🇵",
       "ping_ms": 1877,
       "speed_kbps": 82,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -2276,7 +2276,7 @@
       "tag": "🇧🇾",
       "ping_ms": 746,
       "speed_kbps": 677,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@45.84.1.215:443?flow=xtls-rprx-vision&security=reality&sni=img.iknoweverything.wiki&fp=firefox&pbk=2BAmwEAoASfrR1wKvUudCJk3HCIXzjb0Qpq__zWieAM&sid=f565c09921428117#%F0%9F%87%A7%F0%9F%87%BE"
     },
     {
