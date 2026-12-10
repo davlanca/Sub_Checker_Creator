@@ -1,20 +1,16 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg&security=reality&sid=a44ff7d2e80213c2&sni=www.cloudflare.com&type=raw#%F0%9F%87%AB%F0%9F%87%B7
+vless://06285b43-b428-4512-9e49-715154406d4a@188.225.33.242:9443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.162.152.22:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.110:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
 vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?encryption=none&type=xhttp&security=reality&path=%2F&host=yandex.ru&mode=auto&sni=yandex.ru&fp=chrome&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&sid=77#%F0%9F%87%AB%F0%9F%87%B7
-vless://ca416814-a49f-4994-8558-b0475df6b217@46.8.220.11:443?encryption=none&security=reality&sni=tvsportslive.fr&fp=chrome&pbk=xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q&sid=4a6efd81&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%B7
 vless://784c9548-434a-4412-979f-08f73f2c61c4@185.156.72.173:32631?security=reality&encryption=mlkem768x25519plus.native.0rtt.zdVkYPbFGhWBw9DUHn15qeVEyWS285XRAHQBTkMyzEE&pbk=HqaQdD7buKSTfjnVRkurgqFEeP-C8q7HlXk5iMpanyY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=77da2204487a7e19#%F0%9F%87%AB%F0%9F%87%B7
 vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-0f9qwhe8-fq093ju.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=img-0f9qwhe8-fq093ju.datahubfiles.com&fp=firefox&pbk=rzOuGKSW_QLdzmfWpEZMipclMGm_H1OCNFFw3xBgnhc&sid=7b6afb306b031c55&spx=%2F#%F0%9F%87%AB%F0%9F%87%B7
 vless://06285b43-b428-4512-9e49-715154406d4a@194.87.151.64:9443?flow=xtls-rprx-vision&security=reality&sni=anycast-download.msemse.ru&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3&encryption=none&type=tcp&fp=safari#%F0%9F%87%AB%F0%9F%87%B7
 vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.239:9543?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#%F0%9F%87%AB%F0%9F%87%B7
-vless://b5bf9485-f066-448d-afb6-ad4a003573cd@d-de7.mixerobxod.site:2053?encryption=none&type=ws&path=%2Fe836aaccf195&host=d-de7.mixerobxod.site&security=tls&sni=d-de7.mixerobxod.site&fp=chrome&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7
 vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&spx=%2F#%F0%9F%87%AB%F0%9F%87%B7
+vless://b5bf9485-f066-448d-afb6-ad4a003573cd@d-de7.mixerobxod.site:2053?encryption=none&type=ws&path=%2Fe836aaccf195&host=d-de7.mixerobxod.site&security=tls&sni=d-de7.mixerobxod.site&fp=chrome&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7
 vless://b5bf9485-f066-448d-afb6-ad4a003573cd@173.249.12.48:2053?security=tls&sni=d-de7.mixerobxod.site&alpn=http%2F1.1&fp=firefox&type=ws&host=d-de7.mixerobxod.site&path=%2Fe836aaccf195&encryption=none#%F0%9F%87%AB%F0%9F%87%B7
-vless://06285b43-b428-4512-9e49-715154406d4a@5.129.252.226:9443?flow=xtls-rprx-vision&security=reality&sni=anycast-download.msemse.ru&fp=firefox&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3&type=raw#%F0%9F%87%AB%F0%9F%87%B7
-vless://06285b43-b428-4512-9e49-715154406d4a@186.246.2.185:9443?flow=xtls-rprx-vision&security=reality&sni=anycast-download.msemse.ru&fp=firefox&pbk=HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY&sid=089727d3#%F0%9F%87%AB%F0%9F%87%B7
 vless://c0e61190-d8be-49e5-ac13-d8b321110774@45.134.12.117:443?flow=xtls-rprx-vision&security=reality&sni=img-0f9qwhe8-fq093ju.datahubfiles.com&fp=firefox&pbk=rzOuGKSW_QLdzmfWpEZMipclMGm_H1OCNFFw3xBgnhc&sid=7b6afb306b031c55#%F0%9F%87%AB%F0%9F%87%B7
-vless://c0e61190-d8be-49e5-ac13-d8b321110774@45.134.12.133:443?flow=xtls-rprx-vision&security=reality&sni=999a-poaw4jop3d2-12qwfd.datahubfiles.com&fp=firefox&pbk=3goli7IfJRMwHKcXTxRpkLUGtrSZNxwk0slBhcsXoHc&sid=e2fc96dd0700e9ee&type=raw#%F0%9F%87%AB%F0%9F%87%B7
