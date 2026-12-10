@@ -2,7 +2,6 @@
 //profile-update-interval: 1
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
-vless://10aecc96-5d86-432b-bc1c-c7e53515508d@asnom.bestcats-video.online:443?encryption=none&type=tcp&security=reality&sni=asnom.bestcats-video.online&flow=xtls-rprx-vision&fp=safari&pbk=XdawL9YwchBTM5adQCc9hgPBD0b02HBL6C8SVAkhvGA#%F0%9F%87%B8%F0%9F%87%AA
-vless://d15522ca-4673-47a8-8b05-fdbb00cc2ab1@samtalsrum.mooo.com:443?type=tcp&encryption=none&security=reality&pbk=W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc&sid=&sni=samtalsrum.mooo.com&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA
-vless://06285b43-b428-4512-9e49-715154406d4a@st2-sitestorage.msemse.ru:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f&sni=st2-sitestorage.msemse.ru#%F0%9F%87%B8%F0%9F%87%AA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.155:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AA
+vless://d15522ca-4673-47a8-8b05-fdbb00cc2ab1@136.148.219.215:443?flow=xtls-rprx-vision&security=reality&sni=samtalsrum.mooo.com&fp=firefox&pbk=W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA
+vless://d15522ca-4673-47a8-8b05-fdbb00cc2ab1@samtalsrum.mooo.com:443?type=raw&security=reality&pbk=W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc&sid=&sni=samtalsrum.mooo.com&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA
+vless://3d20f6cb-a995-4655-8590-8fd122f69b20@95.182.85.134:65447?flow=xtls-rprx-vision&security=reality&sni=rigainsweden.stopurban.ru&fp=firefox&pbk=3PQgsVYMWisVVfYMOvaZXdWH9VaTM8Up05ZhD_Gcdzs&sid=6fbb7889d79d0359#%F0%9F%87%B8%F0%9F%87%AA
