@@ -2,16 +2,17 @@
 //profile-update-interval: 1
 
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.11.25:5555#%F0%9F%87%AF%F0%9F%87%B5
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.253.213:5555#%F0%9F%87%AF%F0%9F%87%B5
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.14:5555#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.175:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.55:5555#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.77:5555#%F0%9F%87%AF%F0%9F%87%B5
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.14.94:5555#%F0%9F%87%AF%F0%9F%87%B5
+vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?encryption=none&security=reality&sni=www.tesla.com&fp=chrome&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060&type=tcp&headerType=none#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?encryption=none&host=sync.2ml.bid&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=safari#%F0%9F%87%AF%F0%9F%87%B5
-vless://d64cd1db-0720-4139-b366-ad6803ae53e3@35.212.159.236:59098?encryption=none&security=reality&sni=www.tesla.com&fp=chrome&pbk=4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4&sid=c7f3a060&type=tcp&headerType=none#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.9.21:5555#%F0%9F%87%AF%F0%9F%87%B5
-vless://b59b6535-5309-4646-b2ee-b57ed5519c56@crgwntjqdnlmyxnlggbrdnlm.jiedddym.com:43134?flow=xtls-rprx-vision&fp=ios&pbk=Bdup-jn3dG-JRryfGq9zrP-lTbR01BDHSWBlDD-iY1k&security=reality&sid=5f25f58033eb9e24&sni=fastcdn.hoyoverse.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.52:5555#%F0%9F%87%AF%F0%9F%87%B5
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@38.207.178.173:2087?security=tls&sni=jp3.yohototo.top&type=ws&host=jp3.yohototo.top&path=%2Ftyxyws&fp=unsafe&allowInsecure=0#%F0%9F%87%AF%F0%9F%87%B5
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.33.59:443?security=tls&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&sni=jp3.yohototo.top&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5
