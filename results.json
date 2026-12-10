@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:11:22.062804+00:00",
+  "generated_at": "2026-12-10T08:11:36.969052+00:00",
   "count": 212,
   "results": [
     {
@@ -2276,7 +2276,7 @@
       "tag": "🇩🇪",
       "ping_ms": 4043,
       "speed_kbps": 195,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@edge.teahouse.wiki:443?flow=xtls-rprx-vision&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=edge.teahouse.wiki&type=raw#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -2287,7 +2287,7 @@
       "tag": "🇷🇴",
       "ping_ms": 6181,
       "speed_kbps": 101,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://c86adbe2-1bf6-4dd1-9a63-2808b897cc78@187.54.7.229:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&security=reality&sid=1fc0086b06f0c819&sni=ro.static-s3.org&type=tcp#%F0%9F%87%B7%F0%9F%87%B4"
     },
     {
@@ -2298,7 +2298,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 5194,
       "speed_kbps": 146,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@31.76.111.230:44444?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=de03.stillgrid.net&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&sid=54e6b22bb76580ce#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     },
     {
@@ -2309,7 +2309,7 @@
       "tag": "🇪🇸",
       "ping_ms": 11765,
       "speed_kbps": 202,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-f9q8w7h-0qw9ef8.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=img-f9q8w7h-0qw9ef8.datahubfiles.com&fp=firefox&pbk=DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc&sid=538a4190e54e8b5f&spx=%2F#%F0%9F%87%AA%F0%9F%87%B8"
     },
     {
