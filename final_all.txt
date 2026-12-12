@@ -1,6 +1,4 @@
 vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?encryption=none&type=ws&security=tls&sni=journal14.pocketfern.top&alpn=http%2F1.1&path=%2Fapi%2Feditions%2Fj14-de&host=journal14.pocketfern.top&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
-vless://749f5705-2df3-4c3f-aee4-16dbf9c9d42e@95.129.232.184:443?security=tls&sni=global.prem-ai.shop&alpn=http%2F1.1&type=ws&host=global.prem-ai.shop&path=%2Fgateway%2Fv1%2Fws%2F7b101e2ddcdc731ab25531e04f964444&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@ridge79.nookandladle.xyz:443?alpn=http%2F1.1&host=ridge79.nookandladle.xyz&path=%2Fapi%2Fridge%2Fr79-nl&security=tls&sni=ridge79.nookandladle.xyz&type=ws&fp=android#%F0%9F%87%B3%F0%9F%87%B1
 vless://5a41360b-2bb7-4343-8cf1-10571e234052@95.129.236.117:443?encryption=none&fp=qq&path=%2Fedge%2Fnode8%2Fpush&security=tls&sni=static.stream.dash.gearmonster.org&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://5a41360b-2bb7-4343-8cf1-10571e234052@95.129.236.216:443?encryption=none&fp=qq&path=%2Fstream%2Fvideo%2Fffmpeg&security=tls&sni=static.media.crm.hourtley.com&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?fp=firefox&host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws#%F0%9F%87%B8%F0%9F%87%AC
@@ -26,7 +24,6 @@ hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pi
 hysteria2://41edb44c8e@103.88.243.142:11592?sni=srv-17e124.21freedom.net#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.27:19999#%F0%9F%87%AB%F0%9F%87%B7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjE3Ni4yMDYuOToxOTk5OQ==#%F0%9F%87%AC%F0%9F%87%A7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.162.152.22:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#%F0%9F%87%AE%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7
