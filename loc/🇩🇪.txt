@@ -1,12 +1,14 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?encryption=none&security=tls&sni=journal14.pocketfern.top&type=ws&path=%2Fapi%2Feditions%2Fj14-de&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-vless://55c344e6-4a63-4cbe-aa1b-a4608f17651d@78.159.246.34:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=D5O4nlmn8d3r2okzJyMjbxeXzsKTrVSuaCEs-Q8e3j0&security=reality&sid=4d3068f7578dd33d&sni=1e1147c9036e4cbd9894dd6f08fd9574.l7.invalid&type=raw#%F0%9F%87%A9%F0%9F%87%AA
+vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?encryption=none&security=tls&sni=journal14.pocketfern.top&type=ws&path=%2Fapi%2Feditions%2Fj14-de&fp=qq#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
+vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.145.43:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA
 vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@95.129.236.121:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2F74c4d5e82a8e50ccf09fc628c17dc9be&security=tls&sni=hub.victoriamet.net&type=ws#%F0%9F%87%A9%F0%9F%87%AA
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?security=tls&sni=st3b6e5.rumedia-cdn.com&fp=firefox&type=ws&path=/cdn/v3/live&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#%F0%9F%87%A9%F0%9F%87%AA
 vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@87.242.94.130:7452?security=reality&encryption=none&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=190c27ae5f2e4d2c#%F0%9F%87%A9%F0%9F%87%AA
+vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?security=tls&type=raw&sni=ge.flen-service.biz&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
+vless://529c133c-46ff-4a47-ac8d-cdef2b300fb5@test-bridge.tlsov.pro:443?encryption=none&type=grpc&security=reality&sni=teamviewer.com&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&sid=50&fp=qq&serviceName=ads.x5.ru#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@63.35.163.200:443#%F0%9F%87%A9%F0%9F%87%AA
