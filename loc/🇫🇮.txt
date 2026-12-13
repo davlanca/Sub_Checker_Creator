@@ -1,5 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@109.61.108.67:9445?security=tls&sni=drill.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&fp=edge#%F0%9F%87%AB%F0%9F%87%AE
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
 trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@drill.shubnechkin.online:9445?security=tls&sni=drill.shubnechkin.online&alpn=http%2F1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE
+trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@109.61.108.67:9445?security=tls&sni=drill.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE

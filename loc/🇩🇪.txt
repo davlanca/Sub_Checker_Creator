@@ -1,5 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@95.129.236.121:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2F74c4d5e82a8e50ccf09fc628c17dc9be&security=tls&sni=hub.victoriamet.net&type=ws#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
+vless://5c44c7a4-327d-45d3-8dc1-d9a1c0da993b@46.182.24.234:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00&security=reality&sid=a931c1b4e496caa2&sni=helper.x5.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA
 vless://a709ec9d-9fbd-438b-8779-bf249668449f@93.123.85.80:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=cloud.sber.work&fp=firefox&pbk=eM76ZrTWv3DONNy2Lpv-Qz_7Zud1W_BJHf_1X4Ss7mo&sid=25ec6a31c3851e38&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA
