@@ -1,9 +1,9 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://7d003d6f-dd47-4865-9751-1ff137166205@nl3.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl3.zipmarine.pro&pbk=Fph-ml5OddvIE9bVf2suodsjac6cEf404xWYsfxjF20&sid=9b75f920402e79d6&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@frame47.northcreek.top:443?type=ws&security=tls&sni=frame47.northcreek.top&alpn=http%2F1.1&path=%2Fapi%2Fframe%2Ff47-nl&host=frame47.northcreek.top&fp=android#%F0%9F%87%B3%F0%9F%87%B1
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@72.56.8.47:443?security=tls&sni=frame47.northcreek.top&alpn=http%2F1.1&type=ws&host=frame47.northcreek.top&path=%2Fapi%2Fframe%2Ff47-nl&fp=android#%F0%9F%87%B3%F0%9F%87%B1
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@frame47.northcreek.top:443?type=ws&security=tls&sni=frame47.northcreek.top&alpn=http%2F1.1&path=%2Fapi%2Fframe%2Ff47-nl&host=frame47.northcreek.top&fp=android#%F0%9F%87%B3%F0%9F%87%B1
+vless://7d003d6f-dd47-4865-9751-1ff137166205@nl3.zipmarine.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl3.zipmarine.pro&pbk=Fph-ml5OddvIE9bVf2suodsjac6cEf404xWYsfxjF20&sid=9b75f920402e79d6&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#%F0%9F%87%B3%F0%9F%87%B1
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#%F0%9F%87%B3%F0%9F%87%B1
 vless://85acc4cb-b7c1-46db-91f5-d64b781bfac4@185.86.145.83:10667?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&security=reality&sid=d94d3f6d21961589&sni=passport.yandex.ru&type=raw#%F0%9F%87%B3%F0%9F%87%B1
