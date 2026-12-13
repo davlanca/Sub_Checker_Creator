@@ -1,16 +1,19 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?encryption=none&type=ws&security=tls&sni=journal14.pocketfern.top&alpn=http%2F1.1&path=%2Fapi%2Feditions%2Fj14-de&host=journal14.pocketfern.top&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
+vless://b523d3cf-e126-4471-9f83-db99a8570436@185.86.145.142:10479?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=m_VBCKYMvEtTMdf11roseMW367CwPmwUlqdhWX-w4V8&security=reality&sid=40f2647f014474a4&sni=passport.yandex.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA
+vless://b523d3cf-e126-4471-9f83-db99a8570436@185.229.9.79:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fsyvGBPzzwpnSA0UnJML_cDqviNSEdj9zktpC1EeFhY&security=reality&sid=743541f932fa3959&sni=yandex.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA
+vless://b523d3cf-e126-4471-9f83-db99a8570436@185.229.9.209:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r6LKP3g2W5ruKICTDfH8rwM1PbMjdcgHU7cG6jppxTs&security=reality&sid=27e53bbcab7593d7&sni=yandex.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA
 vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
+vless://e5e572e3-54f1-48ef-8897-039cf2df0a2c@185.86.145.64:10452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&security=reality&sid=c8a79c7b64adca2a&sni=passport.yandex.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA
+vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@95.129.236.121:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2F74c4d5e82a8e50ccf09fc628c17dc9be&security=tls&sni=hub.victoriamet.net&type=ws#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@153.52.85.142:8443?security=reality&sni=www.oxaeprivett.ru&fp=randomized&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&sid=fbcbe39a1765a63d&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
 vless://61e05716-d2dd-47e0-914e-8d1eb6e7f952@151.241.173.122:443?encryption=none&type=tcp&security=reality&pbk=IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA&sid=4fc5cca298754087&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA
-vless://06d371b4-84d5-46a6-8e9c-b12c88bd78ca@89.34.219.222:8443?security=tls&fp=firefox&sni=ge.flen-service.biz&encryption=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
 vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.58.182.10:443?encryption=none&fp=&pbk=m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc&security=reality&serviceName=grpc&sid=011cbb7196964a86&sni=31-58-182-10.sslip.io&type=grpc#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA
 hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA
-vless://e5e572e3-54f1-48ef-8897-039cf2df0a2c@cloud-nine.whitenw.net:10452?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&sid=c8a79c7b64adca2a&fp=firefox&spx=%2F#%F0%9F%87%A9%F0%9F%87%AA
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.139.193:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=%2F&host=site.check-looks.space#%F0%9F%87%A9%F0%9F%87%AA
-vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&sid=c0129ed0f372d951&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA
 vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@185.86.147.143:32944?flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=Te3ZcFFTilb6_j4hdotSvXaRYBzGuNiRxuBh8n1NezU&sid=91d2d3db690f4b59&encryption=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
+vless://e5e572e3-54f1-48ef-8897-039cf2df0a2c@cloud-nine.whitenw.net:10452?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=passport.yandex.ru&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&sid=c8a79c7b64adca2a&fp=firefox&spx=%2F#%F0%9F%87%A9%F0%9F%87%AA
