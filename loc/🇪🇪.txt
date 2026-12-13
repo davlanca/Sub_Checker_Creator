@@ -2,3 +2,4 @@
 //profile-update-interval: 1
 
 vless://3e50a1fb-79f2-4ae4-be30-3b6e314beeaf@190.93.246.1:2053?encryption=none&type=ws&security=tls&sni=api-tll.skorishop.store&fp=chrome&alpn=http/1.1&path=/assets-v2/static/&host=api-tll.skorishop.store#%F0%9F%87%AA%F0%9F%87%AA
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none&path=%2F#%F0%9F%87%AA%F0%9F%87%AA
