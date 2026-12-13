@@ -1,7 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://3721a581-102b-474c-a54b-d3111c03210c@45.132.176.92:443?security=reality&type=tcp&sni=site.ya-go.online&flow=xtls-rprx-vision&sid=bef3831d2c74952d&pbk=mNDyZJHMijRFBB2iJELDQ-t98-mplslLYD6zhRlezAM&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
 vless://5cfd876e-1f8d-4f9f-8ebb-87a033d8c8c8@95.129.236.54:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2F4242d527136c6507b7b9cd31b91f3d50&security=tls&sni=app.lk.nehtar.online&type=ws#%F0%9F%87%AB%F0%9F%87%AE
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@144.31.7.244:443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI&sid=7c4615605525e3b4&sni=fin7.starmy.store#%F0%9F%87%AB%F0%9F%87%AE
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@fin7.starmy.store:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fin7.starmy.store&pbk=SpJ_m3x3l5BoaLACieepIXKqJyJecO9Tbw3Y7s-_qBI&sid=7c4615605525e3b4&fp=edge&type=tcp#%F0%9F%87%AB%F0%9F%87%AE
 vless://4bb44798-b7a3-4f82-92ad-8ac811dc7f7e@177.202.79.39:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=hshdb.pashalloh.org&pbk=TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg&sid=da4d87fa&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
-vless://51413ff2-53af-4354-9423-e6e375168439@f0d6a8t.fi10.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=f0d6a8t.fi10.hopnode.icu&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&sid=e4df9a46ae4246b7&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@fin6.starmy.store:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fin6.starmy.store&fp=edge&pbk=2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw&sid=a1de153fb7a7709c&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE
 vless://455cb695-7ba2-4e31-9b18-ab5574960110@filasssa2.white-aist.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=filasssa2.white-aist.com&pbk=sGlaNHK8ML5XFA2XDMhnKh6fOfGQPjdP0IXQWCWKsSA&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
