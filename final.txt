@@ -1,11 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
-
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@72.56.8.47:443?alpn=http%2F1.1&host=frame47.northcreek.top&path=%2Fapi%2Fframe%2Ff47-nl&security=tls&sni=frame47.northcreek.top&type=ws&fp=android#%F0%9F%87%B3%F0%9F%87%B1
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&type=ws&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&fp=edge#%F0%9F%87%AB%F0%9F%87%AE
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@168.113.137.79:443?security=tls&sni=ridge79.nookandladle.xyz&alpn=http%2F1.1&type=ws&host=ridge79.nookandladle.xyz&path=%2Fapi%2Fridge%2Fr79-nl&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@frame47.northcreek.top:443?alpn=http%2F1.1&host=frame47.northcreek.top&path=%2Fapi%2Fframe%2Ff47-nl&security=tls&sni=frame47.northcreek.top&type=ws&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxMDQuMTcuMTM2LjE5OCIsInBvcnQiOjQ0MywiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwicGF0aCI6Ii93cz9lZD0yMDQ4IiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmcifQ
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@45.142.120.7:8443?security=tls&type=ws&path=/dula?Telegram-WangCai2&host=speed.dulacloud.store&ed=2560&packetEncoding=xudp&sni=speed.dulacloud.store&fp=chrome&encryption=none#%F0%9F%87%B8%F0%9F%87%AC
@@ -18,9 +14,6 @@ vless://7967bf59-57e3-4cde-9898-527b0fe60022@45.12.30.7:8443?sni=speed.dulacloud
 trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@drill.shubnechkin.online:9445?security=tls&sni=drill.shubnechkin.online&alpn=http%2F1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE
 trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@109.61.108.67:9445?security=tls&sni=drill.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjMuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjAuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AOTUuMjE1LjIwMS4xODoxOTk5OQ==#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#%F0%9F%87%B0%F0%9F%87%B7
 vless://5c44c7a4-327d-45d3-8dc1-d9a1c0da993b@46.182.24.234:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0kNvgruPzd9u70wqDKOBeSTGkg-xp80cNoQtbkqWm00&security=reality&sid=a931c1b4e496caa2&sni=helper.x5.ru&type=raw#%F0%9F%87%A9%F0%9F%87%AA
 vless://d199d953-be71-4e19-807b-7df54286733f@1c.hlclub.tech:27020?fp=ios&pbk=XxWn04baea-nyjxLud3mjo15Xz1DNwlDOOken4qHNVA&security=reality&serviceName=grpc-tunnel&sid=555ac69b22424282&sni=1c.hlclub.tech&type=grpc#%F0%9F%87%B3%F0%9F%87%B1
