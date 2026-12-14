@@ -1,7 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@89.208.197.185:443?security=tls&sni=maple185.aldercraft.top&alpn=http%2F1.1&fp=firefox&type=ws&host=maple185.aldercraft.top&path=%2Fapi%2Fmaple%2Fm185-fi#%F0%9F%87%AB%F0%9F%87%AE
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?alpn=http%2F1.1&fp=edge&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws#%F0%9F%87%AB%F0%9F%87%AE
+vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@89.208.197.185:443?security=tls&sni=maple185.aldercraft.top&alpn=http%2F1.1&fp=firefox&type=ws&host=maple185.aldercraft.top&path=%2Fapi%2Fmaple%2Fm185-fi#%F0%9F%87%AB%F0%9F%87%AE
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=chrome&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sni=fi1.s812331.shop&sid=e5853a24e1dcb789&spx=/HesarWeb#%F0%9F%87%AB%F0%9F%87%AE
