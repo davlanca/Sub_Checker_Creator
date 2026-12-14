@@ -1,7 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://834f621a-8033-4529-b1be-7eae628b256c@91.214.78.155:443?flow=xtls-rprx-vision&security=reality&sni=ru25.addonway.top&fp=firefox&pbk=7FHkLyvjMXLuRv_BUv5ZMcj-Ik73-x0q6Uy0X6EjLxY&sid=cf87d86271b63fcb#%F0%9F%87%AB%F0%9F%87%AE
+vless://06e1172f-2bf8-4cb6-8a4e-7f690c2d2fc7@bug.ladybug.su:8880?encryption=none&type=grpc&security=tls&sni=cdn.juk.su&fp=firefox&alpn=h2&serviceName=grpc#%F0%9F%87%AB%F0%9F%87%AE
 vless://9d0e275e-d1b5-4c71-98e6-b331213504de@103.74.93.52:443?security=tls&sni=stone52.copperkiln.top&alpn=http%2F1.1&fp=firefox&type=ws&host=stone52.copperkiln.top&path=%2Fapi%2Fstone%2Fs52-fi#%F0%9F%87%AB%F0%9F%87%AE
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=android#%F0%9F%87%AB%F0%9F%87%AE
-vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@89.208.197.185:443?security=tls&sni=maple185.aldercraft.top&alpn=http%2F1.1&fp=firefox&type=ws&host=maple185.aldercraft.top&path=%2Fapi%2Fmaple%2Fm185-fi#%F0%9F%87%AB%F0%9F%87%AE

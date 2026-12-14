@@ -1,5 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
+
 vless://9d0e275e-d1b5-4c71-98e6-b331213504de@103.74.93.52:443?security=tls&sni=stone52.copperkiln.top&alpn=http%2F1.1&fp=firefox&type=ws&host=stone52.copperkiln.top&path=%2Fapi%2Fstone%2Fs52-fi#%F0%9F%87%AB%F0%9F%87%AE
 vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@elm220.copperkiln.top:443?encryption=none&type=ws&security=tls&sni=elm220.copperkiln.top&fp=firefox&alpn=http/1.1&path=/api/elm/e220-nl&host=elm220.copperkiln.top#%F0%9F%87%B3%F0%9F%87%B1
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@frame47.northcreek.top:443?alpn=http%2F1.1&fp=firefox&host=frame47.northcreek.top&path=%2Fapi%2Fframe%2Ff47-nl&security=tls&sni=frame47.northcreek.top&type=ws#%F0%9F%87%B3%F0%9F%87%B1
@@ -8,7 +9,7 @@ vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@ridge79.nookandladle.xyz:443?&secur
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@162.159.254.3:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#%F0%9F%87%AF%F0%9F%87%B5
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.164.155:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vmess://eyJhZGQiOiIxNzIuNjYuMC4xIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJwb3J0IjoiODQ0MyIsInNjeSI6ImF1dG8iLCJ2IjoiMiIsIm5ldCI6IndzIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwicGF0aCI6Ii9sTW5zWlVONC8iLCJ0bHMiOiJ0bHMiLCJhbHBuIjoiaHR0cC8xLjEiLCJmcCI6ImNocm9tZSIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwicHMiOiJbT3BlblJheV0g8J+MkFhYLTE2NjAifQ==#Бесплатный VPN tg:VLESSFORU 🇺🇸%20t.me%2Frjsxrd
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@72.56.246.220:443?security=tls&sni=elm220.copperkiln.top&alpn=http%2F1.1&fp=firefox&type=ws&host=elm220.copperkiln.top&path=%2Fapi%2Felm%2Fe220-nl#%F0%9F%87%B3%F0%9F%87%B1
+
 vless://06e1172f-2bf8-4cb6-8a4e-7f690c2d2fc7@bug.ladybug.su:8880?encryption=none&type=grpc&security=tls&sni=cdn.juk.su&fp=firefox&alpn=h2&serviceName=grpc#%F0%9F%87%AB%F0%9F%87%AE
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@qqqqqqqq.66-02.kdns.fr:443?type=grpc&security=tls&encryption=none&sni=qqqqqqqq.66-02.kdns.fr&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&security=tls&sni=sssss.55-p1.kdns.fr&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8
