@@ -2,5 +2,3 @@
 //profile-update-interval: 1
 
 vless://9d0e275e-d1b5-4c71-98e6-b331213504de@103.74.93.52:443?security=tls&sni=stone52.copperkiln.top&alpn=http%2F1.1&fp=firefox&type=ws&host=stone52.copperkiln.top&path=%2Fapi%2Fstone%2Fs52-fi#%F0%9F%87%AB%F0%9F%87%AE
-vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@89.208.197.185:443?security=tls&sni=maple185.aldercraft.top&alpn=http%2F1.1&fp=firefox&type=ws&host=maple185.aldercraft.top&path=%2Fapi%2Fmaple%2Fm185-fi#%F0%9F%87%AB%F0%9F%87%AE
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?alpn=http%2F1.1&fp=edge&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws#%F0%9F%87%AB%F0%9F%87%AE

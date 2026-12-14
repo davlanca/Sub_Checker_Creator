@@ -1,15 +1,8 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://2aba0cf4-29b1-4fd4-857e-741c288cb706@37.252.23.227:25566?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kookas.fi&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA
-vless://9be4a83d-3717-418d-a845-e49147cf7d63@151.241.173.79:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw&sid=c0129ed0f372d951&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443?#%F0%9F%87%A9%F0%9F%87%AA
+vless://6c8d0d37-a4ba-47e9-9cdc-f8bfd668485c@194.55.239.206:443?alpn=h2&encryption=none&fp=qq&mode=gun&security=tls&serviceName=bedfe5b80d03&sni=cdn.land-new.shop&type=grpc#%F0%9F%87%A9%F0%9F%87%AA
+vless://e0a488d0-1757-4c7d-b475-c6e5981e01f9@91.215.43.208:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2Fcdd3a5b88062b0c84b4a613f5ab47ddd&security=tls&sni=api.kempekl.online&type=ws#%F0%9F%87%A9%F0%9F%87%AA
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@153.52.85.142:8443?security=reality&sni=www.oxaeprivett.ru&fp=randomized&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&sid=fbcbe39a1765a63d&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.24.9.103:2083?&security=tls&sni=site.check-looks.space&type=ws&headerType=none&host=site.check-looks.space&path=%2F#%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.39.242.163:443?#%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.44.17:443?#%F0%9F%87%A9%F0%9F%87%AA
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
