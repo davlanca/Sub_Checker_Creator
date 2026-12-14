@@ -2,12 +2,7 @@
 //profile-update-interval: 1
 
 vless://eb49d7c0-b97f-470a-86eb-323587467980@109.66.98.237:25336?encryption=none&security=reality&sni=cdn-us.floweb.club&fp=firefox&pbk=thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0&sid=d5f229ca5b84385c&type=grpc&authority=&serviceName=assets&mode=gun#%F0%9F%87%BA%F0%9F%87%B8
-vmess://eyJhZGQiOiIxMDQuMjYuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsIm5ldCI6IndzIiwicGF0aCI6Ii93cyIsInBvcnQiOiI0NDMiLCJzbmkiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInNjeSI6ImF1dG8iLCJwcyI6IvCfh7rwn4e4In0
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&security=tls&sni=sssss.55-p1.kdns.fr&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTkzLjE1MS4xNjMuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@cdn-usa.peregrine-sub.net:25323?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4&sid=9b4f3c3936a17085&sni=cdn-usa.peregrine-sub.net#%F0%9F%87%BA%F0%9F%87%B8
 vless://cd600c44-1030-4a83-aab0-39ce3504c22d@usa-tcp.h1.vpnprime.ru:443?pbk=TdAhn-R7afHIL9xeIgjd6yJ62UNTA3NAaJuN9DM5oBE&security=reality&sid=8885adebb7620569&sni=794b2ft.us9.hopnode.icu&type=tcp#%F0%9F%87%BA%F0%9F%87%B8
-hysteria2://bwKo1u_r-UpjELxU0RFg2Wsaqm2OWpOXzk0-Ee65x8rgcbp87yOu3cPh6yFTi0dO@208.123.119.252:443?sni=208.123.119.252#%F0%9F%87%BA%F0%9F%87%B8
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@s.55-p1.kdns.fr:443?sni=s.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTg1LjIxNS4xMzIuMTg6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%B8
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@zzzzzzzz.66-02.kdns.fr:443?sni=zzzzzzzz.66-02.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
