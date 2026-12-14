@@ -2,3 +2,6 @@
 //profile-update-interval: 1
 
 vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@mediakz-1cdn.cdcult.ru:443?security=reality&encryption=none&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mediakz-1cdn.cdcult.ru#%F0%9F%87%B0%F0%9F%87%BF
+vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@2.135.146.103:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mediakz-1cdn.cdcult.ru&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF
+vless://86e548ab-a33a-4cf6-98dd-2fa1158afaaa@5.180.21.86:443?flow=xtls-rprx-vision&security=reality&sni=kazakhstan.letsconnectpoint.com&fp=firefox&pbk=v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk&sid=a9c3f7e2#%F0%9F%87%B0%F0%9F%87%BF
+vless://86e548ab-a33a-4cf6-98dd-2fa1158afaaa@kazakhstan.letsconnectpoint.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kazakhstan.letsconnectpoint.com&pbk=v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk&sid=a9c3f7e2&fp=firefox&spx=/#%F0%9F%87%B0%F0%9F%87%BF
