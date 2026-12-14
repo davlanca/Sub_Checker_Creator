@@ -1,20 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.164.78:443?#%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.39.242.163:443?#%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.44.17:443?#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=ios#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=safari#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%F0%9F%87%A9%F0%9F%87%AA
-vless://e0a488d0-1757-4c7d-b475-c6e5981e01f9@155.212.215.147:9443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=wf9.sondore.com&pbk=6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY&sid=911debda80e7b51b&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
+vless://490fcb18-cefb-460e-845b-6806c043a527@161.104.105.155:20360?flow=xtls-rprx-vision&security=reality&sni=web.belka.tv&pbk=D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo&sid=26e2b503fada0e3a&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
 vless://a709ec9d-9fbd-438b-8779-bf249668449f@93.123.85.80:8443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=cloud.sber.work&fp=firefox&pbk=eM76ZrTWv3DONNy2Lpv-Qz_7Zud1W_BJHf_1X4Ss7mo&sid=25ec6a31c3851e38&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA
-vless://34d43061-c814-4de8-a01b-7f59741090d4@ddnddns.aether-runet.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=depius.aether-runet.top&pbk=rCkSHJ7goy7ZvSlau4LfXF-QLloOJMNeMxpeeQtwtVs&sid=4fa44664f6a566d3&fp=firefox&spx=/#%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.142.154:443?#%F0%9F%87%A9%F0%9F%87%AA
 vless://98b845d5-853b-45d4-ac13-3fd76cfbbb87@130.78.20.57:443?flow=xtls-rprx-vision&security=reality&sni=de4.swcdn.xyz&fp=firefox&pbk=eFo0DRrxqwDF2c99aEpSqh1bSzOZhy41h2drddNwyUE&sid=9d12079868304f37&encryption=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#%F0%9F%87%A9%F0%9F%87%AA
-vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@45.131.65.250:443?flow=xtls-rprx-vision&security=reality&sni=modx-au.bachidze.com&fp=firefox&pbk=EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE#%F0%9F%87%A9%F0%9F%87%AA
-vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@217.60.190.101:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=gm.omgcloud.ru&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
-vless://107f9488-11b1-4b69-b57a-f8c6fbc9a7b2@45.88.177.7:443?encryption=none&type=grpc&security=reality&sni=assets.sosun4ik.top&pbk=mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY&sid=c8df58dd5062193b&fp=firefox&serviceName=grpc-matryoshka-entry-9x4q#%F0%9F%87%A9%F0%9F%87%AA
-vless://b8cd379e-a275-4893-b6ee-4d45f8d36b9d@gm.omgcloud.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=gm.omgcloud.ru&pbk=itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
-vless://e9d0739e-8e5c-4660-8082-aecc169b3ddf@185.86.147.158:443?type=ws&security=tls&encryption=none&sni=volga-snabservice.ru&fp=firefox&alpn=http%2F1.1&path=%2Fws%3Fx%3Dk2&host=volga-snabservice.ru#%F0%9F%87%A9%F0%9F%87%AA
-vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@153.52.85.142:8443?security=reality&sni=www.oxaeprivett.ru&fp=randomized&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&sid=fbcbe39a1765a63d&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
+vless://5009a88b-5980-421b-9fa1-cabafbd706d8@37.139.42.179:443?path=%2Fe8ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=ws&allowInsecure=0&sni=vivozim.vyvoz-musora.cc#%F0%9F%87%A9%F0%9F%87%AA
