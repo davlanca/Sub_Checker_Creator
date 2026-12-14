@@ -1,10 +1,9 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#%F0%9F%87%A9%F0%9F%87%AA
 vless://b8a81f29-0a64-49b5-b2de-64499196bf0a@de2-vk6.wcloud.su:3043?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de2-vk6.wcloud.su&pbk=_EqYRA3yDNjMfmCd-JLitcrD_VTStaoGmahrdt2SGVQ&sid=22cf74a3ec42493a&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
+vless://e9d0739e-8e5c-4660-8082-aecc169b3ddf@185.86.147.158:443?type=ws&security=tls&encryption=none&sni=volga-snabservice.ru&fp=firefox&alpn=http%2F1.1&path=%2Fws%3Fx%3Dk2&host=volga-snabservice.ru#%F0%9F%87%A9%F0%9F%87%AA
 vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@153.52.85.142:8443?security=reality&sni=www.oxaeprivett.ru&fp=chrome&pbk=8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc&sid=fbcbe39a1765a63d&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
 vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@84.75.64.219:443?type=xhttp&security=reality&fp=firefox&pbk=F8pbRR5bpvXacLJjO-Vm0CYwN4ckbTIjfWgsEGey3yk&sid=17d0adf3c7d8345b&sni=7c0838t.de18.safetunn.shop&mode=auto&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
 vless://a083b3b6-40b2-4e56-9a3d-dec544126d22@71b840t.de40.hopnode.icu:443?encryption=none&security=reality&sni=71b840t.de40.hopnode.icu&fp=firefox&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA
