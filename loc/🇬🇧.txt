@@ -1,7 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.222:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7
-vless://cc0057ef-b6db-447b-afcc-3a4f97f77dad@77.73.135.69:443?encryption=none&fp=firefox&pbk=l8_MR8n8uGxd6dbI5jEYF4dLk45rs7cOI562q69xYUE&security=reality&sid=59&sni=google-analytics.com&spx=%2Fae336be197b0064&support-x25519mlkem768=true&type=tcp#%F0%9F%87%AC%F0%9F%87%A7
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?type=xhttp&security=tls&path=/fr&sni=96c7d0b7.ferrin.uk&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
+vless://38c5f027-fa19-4575-921d-e2febb8ee508@83.141.78.175:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de5.anycast-edge.online&pbk=IjpixnqH2k1QLbnXPaVVPBhiYD9Y9kmh8AV9OF68Nms&sid=5cf739136136b91e&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
+vless://0456b119-77f5-4262-9220-a4ce928de66a@nl9.nihaoschool.space:443?type=grpc&security=reality&fp=chrome&pbk=XMNApEKwzW4_kw-HTMO_D32C-Oa59viqZC9IB8bQEgc&sid=ad462e3d&sni=nl9.nihaoschool.space&serviceName=grpc#%F0%9F%87%AC%F0%9F%87%A7
