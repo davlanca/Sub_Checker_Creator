@@ -1,13 +1,15 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://7d7ddbc1-c455-4f01-b858-46b37e8e5a8d@gw4.securecdn-app.xyz:23457?flow=xtls-rprx-vision&type=raw&security=reality&sni=n15.securecdn-app.xyz&pbk=BrpbXfB9LOjhxGAp4vSR_vUn_p2EvLKSJvDOPXxI-hg&sid=b7f40172d30c6412&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1
+vless://7d7ddbc1-c455-4f01-b858-46b37e8e5a8d@201.24.125.66:23457?flow=xtls-rprx-vision&security=reality&sni=n15.securecdn-app.xyz&pbk=BrpbXfB9LOjhxGAp4vSR_vUn_p2EvLKSJvDOPXxI-hg&sid=b7f40172d30c6412&fp=edge#%F0%9F%87%B3%F0%9F%87%B1
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@168.113.137.79:443?alpn=http%2F1.1&host=ridge79.nookandladle.xyz&path=%2Fapi%2Fridge%2Fr79-nl&security=tls&sni=ridge79.nookandladle.xyz&type=ws&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#%F0%9F%87%B3%F0%9F%87%B1
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#%F0%9F%87%B3%F0%9F%87%B1
 vless://5cdb8568-8036-41de-b07d-62e2d5d479c2@167.148.180.102:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=n-neth.snowdnvpno4.com&pbk=56QUSkgaBUAruo4LoZnfo6z6Y4CGZRTx1zdNLYKKGRk&sid=530db35e324c3aa5&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1
-vless://184b846e-2dca-470f-a055-55147d815215@nl-2.cdn.fast1984.io:443?encryption=none&type=grpc&security=reality&sni=nl-2.cdn.fast1984.io&pbk=1mr4N_Er5MMk-uRGqcVq8u5e4vQeoq2-q3MHweg-DE8&sid=e096da9e5664aade&fp=chrome&serviceName=grpc#%F0%9F%87%B3%F0%9F%87%B1
 vless://4677902c-a62c-4060-bf26-cbf03b125971@eurocast.work:26060?flow=xtls-rprx-vision&type=raw&security=tls&sni=eurocast.work&fp=firefox&alpn=http%2F1.1#%F0%9F%87%B3%F0%9F%87%B1
 vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@frame47.northcreek.top:443?type=ws&security=tls&sni=frame47.northcreek.top&alpn=http%2F1.1&path=%2Fapi%2Fframe%2Ff47-nl&host=frame47.northcreek.top&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@72.56.8.47:443?security=tls&sni=frame47.northcreek.top&alpn=http%2F1.1&type=ws&host=frame47.northcreek.top&path=%2Fapi%2Fframe%2Ff47-nl&fp=android#%F0%9F%87%B3%F0%9F%87%B1
 vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@165.231.104.218:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v2.adhara.gripe&fp=firefox&alpn=h2&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B1
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.63:443?security=reality&sni=717252g.nl8.h1clayd.click&insecure=0&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da#%F0%9F%87%B3%F0%9F%87%B1
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@72.56.8.47:443?security=tls&sni=frame47.northcreek.top&alpn=http%2F1.1&type=ws&host=frame47.northcreek.top&path=%2Fapi%2Fframe%2Ff47-nl&fp=android#%F0%9F%87%B3%F0%9F%87%B1
 vless://bc058e69-0444-4c7b-98da-bd67f0b143da@130.12.242.106:443?flow=xtls-rprx-vision&fp=random&pbk=vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8&security=reality&sid=15affa0af66dfc79&sni=deepl.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1
