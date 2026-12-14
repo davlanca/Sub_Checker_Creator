@@ -1,10 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://6a591a99-d7cb-4d4a-9bb0-8a9eb95d3195@95.129.236.121:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2F74c4d5e82a8e50ccf09fc628c17dc9be&security=tls&sni=hub.victoriamet.net&type=ws#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
 vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=edge#%F0%9F%87%A9%F0%9F%87%AA
 vless://490fcb18-cefb-460e-845b-6806c043a527@web.belka.tv:20360?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=web.belka.tv&pbk=D0VJmmIifi3bUyMzYYNwEU0X28N4JK-jDAmCCf8hZEo&sid=26e2b503fada0e3a&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&type=ws&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
+vless://df53b00c-45fd-4599-8e37-886898ecde23@188.225.45.89:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=VNNMseT4k8W3SDpbqxSyZ8Xv-St7iKR-MfowJZEj_C4&security=reality&sid=f3f67386b3490035&sni=tw-lb-2-1.xxxlumaxxx.com&type=raw#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?sni=www.godotengine.org&pinSHA256=70:11:D3:D0:D2:D1:F2:28:54:4F:FD:92:C1:4F:0D:C4:D0:11:A1:A3:68:2D:85:A7:1B:91:3D:16:1F:D4:1A:61#%F0%9F%87%A9%F0%9F%87%AA
 vless://b8a81f29-0a64-49b5-b2de-64499196bf0a@de2-vk6.wcloud.su:3043?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de2-vk6.wcloud.su&pbk=_EqYRA3yDNjMfmCd-JLitcrD_VTStaoGmahrdt2SGVQ&sid=22cf74a3ec42493a&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
 vless://e9d0739e-8e5c-4660-8082-aecc169b3ddf@185.86.147.158:443?type=ws&security=tls&encryption=none&sni=volga-snabservice.ru&fp=firefox&alpn=http%2F1.1&path=%2Fws%3Fx%3Dk2&host=volga-snabservice.ru#%F0%9F%87%A9%F0%9F%87%AA
