@@ -1,6 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@mediakz-1cdn.cdcult.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mediakz-1cdn.cdcult.ru&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF
-vless://86e548ab-a33a-4cf6-98dd-2fa1158afaaa@kazakhstan.letsconnectpoint.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kazakhstan.letsconnectpoint.com&pbk=v36yrZJ-5Zikx9eh_SXaoDS2GuobOA4_WLagBVO0vxk&sid=a9c3f7e2&fp=firefox&spx=/#%F0%9F%87%B0%F0%9F%87%BF
-vless://7a570199-815b-4e75-af37-bc8216c4b31b@mev3.pixel-static.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=almaty.pixel-static.com&pbk=oKyNJcAyJGz9WTb-z4ihXpvv5m3fddnniG71CQI3kgQ&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF
+vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@mediakz-1cdn.cdcult.ru:443?security=reality&encryption=none&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mediakz-1cdn.cdcult.ru#%F0%9F%87%B0%F0%9F%87%BF
