@@ -2,5 +2,8 @@
 //profile-update-interval: 1
 
 vless://283578e7-8dc1-4cc5-9d29-f9eb318bfb65@188.130.233.136:8509?security=tls&flow=xtls-rprx-vision&sni=gitore.hagrid-connected.com&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1
+vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?encryption=none&flow=xtls-rprx-vision&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
 vless://d6d3f29b-3445-4704-a1b9-da0e355e3ccc@201.24.118.207:2067/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=e3.softlightgallery.com&fp=firefox&security=reality&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=6ba85179e30d4fc2#%F0%9F%87%B5%F0%9F%87%B1
 vless://4bd8dd4b-290a-4292-af7a-e48bf836de03@48.103.203.128:443?encryption=none&type=tcp&security=reality&sni=pl.netvora.space&pbk=VthbHFyD4P2o4Kf4jPwScPNcDkEOwZMNDU1HV1pR9Gs&sid=953af45396913b64&fp=firefox&spx=/#%F0%9F%87%B5%F0%9F%87%B1
+vless://c40c6200-a858-2139-b5c5-f712904f77c0@entry12.hagrid-connected.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=entry12.hagrid-connected.com&fp=firefox&alpn=h2%2Chttp/1.1#%F0%9F%87%B5%F0%9F%87%B1
