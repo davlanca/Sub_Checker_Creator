@@ -1,12 +1,9 @@
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@95.129.236.54:443?alpn=http%252F1.1&encryption=none&fp=firefox&host=lk.nehtar.online&path=%252Fgateway%252Fv1%252Fws%252F664a6330e44c11cef47aba817f840caa&security=tls&sni=lk.nehtar.online&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
 vless://a8f26491-1297-40b8-bbec-8d2213fca049@de132.tcpnet.fun:443?host=de132.tcpnet.fun&path=%2Fshop%2Fcheckout%2Fmerge&security=tls&sni=de132.tcpnet.fun&type=ws#%F0%9F%87%BA%F0%9F%87%B8
-vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@fern39.pocketfern.top:443?type=ws&security=tls&sni=fern39.pocketfern.top&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Ffern%2Ff39-fi&host=fern39.pocketfern.top#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://9d0e275e-d1b5-4c71-98e6-b331213504de@creek146.harborlinepress.org:443?type=ws&security=tls&sni=creek146.harborlinepress.org&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fcreek%2Fc146-de&host=creek146.harborlinepress.org#%F0%9F%87%A9%F0%9F%87%AA
 vless://79a7fdb0-0897-4319-978b-c782620e45ef@5.129.253.99:443?security=tls&sni=marigold.gerqix.online&alpn=h2&fp=firefox&type=grpc&serviceName=glush.de5.v1&mode=gun#%F0%9F%87%A9%F0%9F%87%AA
 vless://56a0d84f-2bfe-446d-b2b2-ba16831fdcc8@83.217.201.164:8443?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#%F0%9F%87%AB%F0%9F%87%AE
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=45.145.56.78#%F0%9F%87%B8%F0%9F%87%A8
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?encryption=none&host=sync.2ml.bid&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=safari#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://c09ebee3-9f9d-4262-bb7b-81a1c9d508d9@cdn63.whitenw.net:444?encryption=none&type=grpc&security=tls&sni=brightdesk.videoclothing.xyz&fp=firefox&alpn=h2&serviceName=white14-grpc-test#%F0%9F%87%A9%F0%9F%87%AA
 vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@196.240.125.197:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v2.adhara.gripe&fp=firefox&type=tcp#%F0%9F%87%B3%F0%9F%87%B1
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?flow=xtls-rprx-vision&fp=firefox&path=%2F&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none&path=%2F#%F0%9F%87%BA%F0%9F%87%B8
@@ -15,7 +12,6 @@ vmess://eyJ2IjoiMiIsInBzIjoiIiwiYWRkIjoiODIuMTUzLjYyLjcxIiwicG9ydCI6IjEyNzAiLCJp
 hysteria2://c104d171-5b5c-4804-bc6c-8fa835a56be0@189.74.114.172:54183?sni=yandex.volgatrassa.top&fp=firefox&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%87%B8%F0%9F%87%AA
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#%F0%9F%87%AE%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#%F0%9F%87%AE%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.110:19999#%F0%9F%87%AB%F0%9F%87%B7
@@ -110,6 +106,4 @@ vless://a41749ca-eeee-4eb8-a665-83ffb12c3722@95.81.77.45:443?encryption=none&flo
 vless://804a5943-d73a-4961-aebc-aa73c8d6515c@196.196.204.171:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=f0d6a8t.fi11.hopnode.icu&fp=firefox&security=reality&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&sid=e4df9a46ae4246b7#%F0%9F%87%AB%F0%9F%87%AE
 vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@82.24.145.172:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=f0d6a8t.fi11.hopnode.icu&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&sid=e4df9a46ae4246b7&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@smart2.khinikadze.com:443?security=reality&type=raw&packetEncoding=xudp&sni=smart2.khinikadze.com&fp=qq&flow=xtls-rprx-vision&pbk=lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8#%F0%9F%87%B3%F0%9F%87%B1
-vless://e777327e-b885-4aba-9a4f-e0d0fc0986fb@f776ae32.al4.hopnode.icu:443?security=reality&type=tcp&packetEncoding=none&sni=f776ae32.al4.hopnode.icu&fp=chrome&sid=dc05dd1014774457&pbk=Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik#%F0%9F%87%A6%F0%9F%87%B1
-vless://4fdfd4a1-b556-4e10-b2d2-c18ec9b068a8@45.128.131.9:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=rail-data.top#%F0%9F%87%BA%F0%9F%87%B8
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?type=xhttp&security=tls&path=/fr&sni=96c7d0b7.ferrin.uk&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8
