@@ -14,7 +14,6 @@ vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?sni=sssss.5
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@q.66-02.kdns.fr:443?sni=q.66-02.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@zzz.55-p1.kdns.fr:443?sni=zzz.55-p1.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%87%BA%F0%9F%87%B8
 vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5
-vless://56a0d84f-2bfe-446d-b2b2-ba16831fdcc8@195.133.50.213:8443?encryption=none&security=tls&serviceName=vosk-grpc&sni=multilocation.voskvpn.ru&type=grpc#%F0%9F%87%AC%F0%9F%87%A7
 vless://5524a128-0265-49bb-9e9f-98d2b226b7bb@196.240.125.197:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v2.adhara.gripe&fp=firefox&type=tcp#%F0%9F%87%B3%F0%9F%87%B1
 vless://ec4d4019-f8a4-4507-9f23-7abbdacfde6d@165.231.104.220:8443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=admin.adhara.gripe#%F0%9F%87%B3%F0%9F%87%B1
 vless://2044bc08-2138-4e3f-bf7e-a26dbc818a6a@45.137.203.227:443?security=tls&type=tcp&packetEncoding=xudp&sni=fajube.hagrid-connected.com&fp=firefox&flow=xtls-rprx-vision&encryption=none#%F0%9F%87%B3%F0%9F%87%B1
