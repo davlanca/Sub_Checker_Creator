@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T19:11:44.944956+00:00",
-  "count": 120,
+  "generated_at": "2026-12-15T19:13:45.601533+00:00",
+  "count": 123,
   "results": [
     {
       "protocol": "vless",
@@ -103,6 +103,17 @@
     },
     {
       "protocol": "vless",
+      "transport": "ws+tls",
+      "host": "104.17.139.193",
+      "port": 2083,
+      "tag": "🇩🇪",
+      "ping_ms": 3004,
+      "speed_kbps": 246,
+      "ru_ok": true,
+      "config": "vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.139.193:2083?security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=/&host=site.check-looks.space&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA"
+    },
+    {
+      "protocol": "vless",
       "transport": "grpc+tls",
       "host": "sync.2ml.bid",
       "port": 443,
@@ -144,6 +155,17 @@
       "speed_kbps": 689,
       "ru_ok": true,
       "config": "vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?encryption=none&security=tls&sni=sync.2ml.bid&fp=chrome&type=grpc&authority=&serviceName=v3-direct&mode=gun#%F0%9F%87%AF%F0%9F%87%B5"
+    },
+    {
+      "protocol": "vless",
+      "transport": "grpc+tls",
+      "host": "zzzzzzzz.66-02.kdns.fr",
+      "port": 443,
+      "tag": "🏴‍☠️",
+      "ping_ms": 11046,
+      "speed_kbps": 207,
+      "ru_ok": true,
+      "config": "vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@zzzzzzzz.66-02.kdns.fr:443?sni=zzzzzzzz.66-02.kdns.fr&alpn=h2%2Chttp/1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     },
     {
       "protocol": "vless",
@@ -1321,6 +1343,17 @@
       "speed_kbps": 236,
       "ru_ok": false,
       "config": "vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?type=xhttp&security=tls&path=/fr&sni=96c7d0b7.ferrin.uk&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8"
+    },
+    {
+      "protocol": "vless",
+      "transport": "httpupgrade+tls",
+      "host": "qqqqqqq.33-02.kdns.fr",
+      "port": 443,
+      "tag": "🇺🇸",
+      "ping_ms": 995,
+      "speed_kbps": 484,
+      "ru_ok": true,
+      "config": "vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@qqqqqqq.33-02.kdns.fr:443?security=tls&type=httpupgrade&path=%2FWszDPCAg5aSGUcUART0iRzqa&host=qqqqqqq.33-02.kdns.fr&packetEncoding=none&alpn=http%2F1.1&sni=qqqqqqq.33-02.kdns.fr&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8"
     }
   ]
 }
