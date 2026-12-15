@@ -1,5 +1,4 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1
-vless://fdebe28e-ea0e-42ee-bbff-0ed1f5eaab07@185.86.145.79:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fcatalog%2Ffeed%2Fw7n367HyWHKu&security=tls&sni=planmark.pro&type=ws#%F0%9F%87%B5%F0%9F%87%B1
+vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:8446?security=reality&type=tcp&packetEncoding=xudp&sni=www.nvidia.com&fp=randomized&flow=xtls-rprx-vision&sid=a1b2c3d4e5f646&pbk=w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8#%F0%9F%87%B5%F0%9F%87%B1
