@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:11:14.109112+00:00",
-  "count": 135,
+  "generated_at": "2026-12-15T11:13:44.354351+00:00",
+  "count": 136,
   "results": [
     {
       "protocol": "vless",
@@ -1475,6 +1475,17 @@
       "speed_kbps": 305,
       "ru_ok": null,
       "config": "vless://5dc3e613-2c3d-4ddd-884c-1fe738719327@31.59.197.17:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=nld.milas.click&fp=firefox&pbk=P6dNPopeq41kZ2awgoii8yZ6NcmdB_kP5Es1ySWDKRw&sid=4fa44664f6a566d3#%F0%9F%87%B3%F0%9F%87%B1"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "185.151.242.97",
+      "port": 443,
+      "tag": "🇳🇱",
+      "ping_ms": 6593,
+      "speed_kbps": 94,
+      "ru_ok": null,
+      "config": "vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.151.242.97:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=netakeh583.lkfnvflknsdn.com&pbk=X8TDUdilp4xAh3qdng2fclqF2Qz_UbJj3JLNvUI0Lww&fp=qq#%F0%9F%87%B3%F0%9F%87%B1"
     },
     {
       "protocol": "vless",
