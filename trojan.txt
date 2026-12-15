@@ -1,4 +1,5 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://e-bQ4WdaBzLgpSMo_xUtSGTKPms7BhG3@grant.redshadow.space:9445?type=tcp&security=tls&sni=grant.redshadow.space&fp=chrome&alpn=http/1.1#%F0%9F%87%BA%F0%9F%87%B8
+trojan://hMd1HTMKXR9W5-MCU6GpTUbp7dobZ0C1@film.sream-video.shop:443?type=grpc&security=tls&sni=film.sream-video.shop&fp=firefox&alpn=h2&serviceName=trgrpc#%F0%9F%87%A6%F0%9F%87%B9
+trojan://hMd1HTMKXR9W5-MCU6GpTUbp7dobZ0C1@45.11.27.197:443?security=tls&sni=film.sream-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%A6%F0%9F%87%B9
