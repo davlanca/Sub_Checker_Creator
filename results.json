@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:11:35.922175+00:00",
+  "generated_at": "2026-12-16T19:12:15.861020+00:00",
   "count": 168,
   "results": [
     {
@@ -967,7 +967,7 @@
       "tag": "🇦🇹",
       "ping_ms": 848,
       "speed_kbps": 562,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBZGF3ZmZGTUh5bWxhc1JiMFZPUDNIRmY3c1RHNXNKeA@152.53.1.57:8388#%F0%9F%87%A6%F0%9F%87%B9"
     },
     {
@@ -1803,7 +1803,7 @@
       "tag": "🇺🇸",
       "ping_ms": 3074,
       "speed_kbps": 288,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://eb49d7c0-b97f-470a-86eb-323587467980@109.66.98.115:25336?encryption=none&security=reality&sni=cdn-us.floweb.club&fp=firefox&pbk=thpva6AKawoGN-yTuPIf4X2coLyJgUFNEc68wVPhCE0&sid=d5f229ca5b84385c&type=grpc&authority=&serviceName=assets&mode=gun#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -1825,7 +1825,7 @@
       "tag": "🇵🇱",
       "ping_ms": 4560,
       "speed_kbps": 55,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@pl2r-a.hpdata.click:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg&sid=b41a7f2ce963d81a&sni=wargaming.net&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1"
     },
     {
