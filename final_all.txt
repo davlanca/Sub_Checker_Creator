@@ -38,7 +38,6 @@ hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godoten
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?security=tls&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235&insecure=0#%F0%9F%87%B8%F0%9F%87%AA
 hy2://0ce8f6ebdfcd4e519fd72f95@217.60.61.160:4443/?hop_interval=10&sni=217.60.61.160#%F0%9F%87%B1%F0%9F%87%BB
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:3478/?sni=germanone.lahey.one#%F0%9F%87%A9%F0%9F%87%AA
-hysteria2://2WfsTR3PvPGMllVw6fhDy9CHEr9T3ciH7a7W8g@89.111.141.132:9445?sni=aiapi.aiagenfordocru.ru#%F0%9F%87%B5%F0%9F%87%B1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%F0%9F%87%A8%F0%9F%87%AD
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.110:19999#%F0%9F%87%AB%F0%9F%87%B7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7
@@ -197,5 +196,3 @@ vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl15.hopnode.icu:443?type=t
 vless://1235431b-b6b8-4add-bff4-a6d71bcc4d71@159.138.41.30:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dl.google.com&fp=firefox&pbk=qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg&sid=c11a9913#%F0%9F%87%AD%F0%9F%87%B0
 vless://99172fa6-a704-4859-a939-4047238a3f5a@200.165.227.60:443?flow=xtls-rprx-vision&security=reality&sni=msk1.stonebridge-static.com&fp=firefox&pbk=s1bZ87xQB8aE_3Uli8FdjzAUxfYwZQbmacK-uefvEF0&sid=7b660cda81ad19c2&encryption=none&type=tcp#%F0%9F%87%B3%F0%9F%87%B1
 vless://282b2515-01a8-4e1d-8266-c9207c0bf325@89.105.210.112:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=141.0.187.27&pbk=ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU&sid=cafbe8d6d681140d&fp=firefox#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F
-vless://0ee37a27-ce91-03e9-8861-03a55aad1b40@rub.strauspro.com:443?security=reality&encryption=none&pbk=gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mail.google.com&sid=df52bcc58115a930#%F0%9F%87%A9%F0%9F%87%AA
-vless://0ee37a27-ce91-03e9-8861-03a55aad1b40@46.8.221.72:443?flow=xtls-rprx-vision&security=reality&sni=mail.google.com&fp=firefox&pbk=gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA&sid=df52bcc58115a930#%F0%9F%87%A9%F0%9F%87%AA
