@@ -1,9 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?type=ws&security=tls&path=/api/wash/v74-de&sni=cedar74.tidecanvas.top&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
+vless://019c3410-5bef-4be8-997b-41a80ce2391e@bg-media.0nehub.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=bg-media.0nehub.xyz&pbk=5cwdF0FjiU3hbo3AgDP4dxC5-hU3INkIUEYoRr-QGD0&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?alpn=http%2F1.1&fp=ios&host=cedar74.tidecanvas.top&path=%2Fapi%2Fwash%2Fv74-de&security=tls&sni=cedar74.tidecanvas.top&type=ws#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@91.107.190.225:443?type=tcp&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=24c-48cf-8-de-d.vitaminp.ir#%F0%9F%87%A9%F0%9F%87%AA
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@91.107.175.106:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&type=ws&security=tls&sni=cedar74.tidecanvas.top&alpn=http%2F1.1&path=%2Fapi%2Fwash%2Fv74-de&host=cedar74.tidecanvas.top&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:3478/?sni=germanone.lahey.one#%F0%9F%87%A9%F0%9F%87%AA
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.205:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=safari#%F0%9F%87%A9%F0%9F%87%AA
 vless://c561d942-5c86-4abd-b6a9-6f32b0b9a4a5@5.231.91.84:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.flyproject.uk&pbk=0oe1nPbMgxznuB1h6qYp3PgNsZKtOp7YOpgi7K_vnF4&sid=53f89092c22a7ed5&fp=firefox&spx=/#%F0%9F%87%A9%F0%9F%87%AA

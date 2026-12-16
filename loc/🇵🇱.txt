@@ -1,8 +1,8 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@5.188.72.83:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=polhost683.digritallol.com&pbk=WXenkbeMNSct3nVzdLhoKdwMy5mg2HoRKMyxEGO_V34&sid=67375fb5fc0e8211&fp=qq&encryption=none#%F0%9F%87%B5%F0%9F%87%B1
-vless://eff3665b-0080-4bd0-b07e-833010fa2fa9@185.221.199.87:8182?encryption=none&type=grpc&security=reality&sni=hub.mult-universe.ru&pbk=Iu1pjP6sBtOMgzhyflXOb9Gb6GM4yzttdkqwXPnbtQ0&sid=facabd93fe5b9f41&fp=firefox&serviceName=grpc#%F0%9F%87%B5%F0%9F%87%B1
 vless://91f166f4-09d8-4cdc-b93b-2e008fd657df@109.66.98.220:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&sid=ade1cf236f098397&sni=6a64d6t.pl1.hopnode.icu&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
 vless://cd4d6821-8096-4f63-b853-9e587d72dadc@0dbe20t.pl9.pellwick.top:443?type=tcp&security=reality&sni=0dbe20t.pl9.pellwick.top&fp=firefox&pbk=NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM&sid=a0b179dd8354b7b2&spx=%2F&encryption=none#%F0%9F%87%B5%F0%9F%87%B1
+vless://55bd4521-3f45-4749-9855-6f37d0140984@188.132.174.143:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&sni=c739cet.pl6.hopnode.icu&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1
 vless://c45ff544-1c1b-425d-80a7-467c4fc8f223@84.75.64.147:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&sid=ade1cf236f098397&sni=6a64d6t.pl1.hopnode.icu#%F0%9F%87%B5%F0%9F%87%B1
+vless://55bd4521-3f45-4749-9855-6f37d0140984@c739cet.pl6.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&sni=c739cet.pl6.hopnode.icu#%F0%9F%87%B5%F0%9F%87%B1
