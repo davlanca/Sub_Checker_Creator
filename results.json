@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:11:21.760173+00:00",
-  "count": 336,
+  "generated_at": "2026-12-17T09:14:41.395005+00:00",
+  "count": 339,
   "results": [
     {
       "protocol": "vless",
@@ -133,6 +133,28 @@
       "speed_kbps": 86,
       "ru_ok": null,
       "config": "vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.86.147.158:443?security=tls&type=ws&path=%2Fws%3Fx%3Dw-ysyghu&host=volga-snabservice.ru&packetEncoding=xudp&alpn=http%2F1.1&sni=volga-snabservice.ru&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1"
+    },
+    {
+      "protocol": "vmess",
+      "transport": "ws+tls",
+      "host": "104.17.0.1",
+      "port": 8443,
+      "tag": "",
+      "ping_ms": 7680,
+      "speed_kbps": 101,
+      "ru_ok": null,
+      "config": "vmess://eyJhZGQiOiIxMDQuMTcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInYiOiIyIiwidHlwZSI6Im5vbmUiLCJzY3kiOiJhdXRvIiwicHMiOiJbT3BlblJheV0g8J+MkFhYLTE1OCJ9#%F0%9F%87%A8%F0%9F%87%B4%20%5BVM%5D%20%D0%9A%D0%BE%D0%BB%D1%83%D0%BC%D0%B1%D0%B8%D1%8F%20%23453%20%7C%20%D0%A0%D0%BE%D1%81%D0%A2%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D1%8C%20t.me%2Frjsxrd"
+    },
+    {
+      "protocol": "vless",
+      "transport": "ws+tls",
+      "host": "104.19.12.94",
+      "port": 443,
+      "tag": "🇯🇵",
+      "ping_ms": 2656,
+      "speed_kbps": 54,
+      "ru_ok": null,
+      "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.12.94:443?security=tls&sni=jp3.yohototo.top&fp=android&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
       "protocol": "vless",
@@ -3697,6 +3719,17 @@
       "speed_kbps": 275,
       "ru_ok": null,
       "config": "vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@84.38.188.42:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=nemicro781.digritallol.com&fp=edge&pbk=4CR_05DdEDYAGY8sVTU9rx_5iHzRu7V3YmBIvgAneCs#%F0%9F%87%B3%F0%9F%87%B1"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "144.31.63.56",
+      "port": 8444,
+      "tag": "🏴‍☠️",
+      "ping_ms": 1585,
+      "speed_kbps": 172,
+      "ru_ok": null,
+      "config": "vless://5e310fae-5cf6-4643-b6a2-953717cd35e8@144.31.63.56:8444?security=reality&encryption=none&pbk=aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=anima.ragnarok-it.ru&sid=565fe1#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     }
   ]
 }
