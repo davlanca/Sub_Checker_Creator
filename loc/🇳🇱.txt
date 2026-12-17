@@ -1,8 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@185.86.147.204:14443?host=ras.rtkdvbr.cc&path=%2Feuapws&security=tls&sni=ras.rtkdvbr.cc&type=ws#%F0%9F%87%B3%F0%9F%87%B1
+vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.wildberries.ru&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1
 vless://f01d4952-4931-4a6c-9f69-7a61e752efc8@sadydoma.top:443?encryption=none&type=ws&security=tls&sni=sadydoma.top&fp=firefox&alpn=http/1.1&path=/ws-602695121070de1527fbc815#%F0%9F%87%B3%F0%9F%87%B1
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@185.86.147.204:14443?host=ras.rtkdvbr.cc&path=%2Feuapws&security=tls&sni=ras.rtkdvbr.cc&type=ws#%F0%9F%87%B3%F0%9F%87%B1
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#%F0%9F%87%B3%F0%9F%87%B1
 vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.26:23576?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&security=reality&sid=01&sni=fuck.rkn&type=raw#%F0%9F%87%B3%F0%9F%87%B1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#%F0%9F%87%B3%F0%9F%87%B1
 hy2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1
@@ -15,9 +17,7 @@ vless://db9f5fea-f089-4cba-8c14-c0ad84e12d5e@user1.appstop.link:8443?encryption=
 vless://b4e7bb89-b2da-463e-9d22-dd13fac75cf5@nl155c.eurocast.work:443?encryption=none&type=ws&security=tls&sni=nl155c.eurocast.work&fp=firefox&alpn=http/1.1&path=/static/media/7Vu71Chb8uMqpyenij5ZIA.bin#%F0%9F%87%B3%F0%9F%87%B1
 vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@84.38.188.42:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=nemicro781.digritallol.com&fp=edge&pbk=4CR_05DdEDYAGY8sVTU9rx_5iHzRu7V3YmBIvgAneCs#%F0%9F%87%B3%F0%9F%87%B1
 vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443?security=reality&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&sni=4d4f0et.ee5.tidalnest.shop#%F0%9F%87%B3%F0%9F%87%B1
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@185.184.79.28:443?flow=xtls-rprx-vision&security=reality&sni=nemicro776.digritallol.com&fp=firefox&pbk=vLWlXU9HidGoJFWhxw2wbk9TIMXeVPTVwsjreFfc60E&encryption=none&type=tcp#%F0%9F%87%B3%F0%9F%87%B1
 vless://adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6@82.24.145.31:443?fp=firefox&pbk=Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY&security=reality&serviceName=320cf91358c1&sid=b562c58e1a4c8839&sni=64fcdag.nl28.hopnode.icu&type=grpc#%F0%9F%87%B3%F0%9F%87%B1
 vless://adeaaf7a-bb8c-48d6-b1cc-0645a3a619b6@64fcdag.nl28.hopnode.icu:443?security=reality&type=grpc&mode=gun&serviceName=320cf91358c1&packetEncoding=xudp&sni=64fcdag.nl28.hopnode.icu&fp=firefox&sid=b562c58e1a4c8839&pbk=Dkot74uZTbKvQ0_NcPHgdb8pq9j_RxigEMZUxeelDFY&encryption=none#%F0%9F%87%B3%F0%9F%87%B1
 vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?security=reality&encryption=none&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&headerType=&fp=firefox&type=tcp&sni=4d4f0et.ee5.tidalnest.shop&sid=e8295d03424ff37a&allowInsecure=0#%F0%9F%87%B3%F0%9F%87%B1
 vless://66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2@79.182.72.116:443?fp=firefox&pbk=udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ&security=reality&sid=fa70d1e471ada5da&sni=4cbbbbt.nl28.hopnode.icu&type=tcp#%F0%9F%87%B3%F0%9F%87%B1
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?path=%2Fwsnl&security=tls&sni=xinnusvpn.duckdns.org&type=ws#%F0%9F%87%B3%F0%9F%87%B1
