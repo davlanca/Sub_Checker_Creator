@@ -1,6 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://dfa197a9-e411-4a3c-aaa0-5ffcd90ac497@185.178.208.167:443?alpn=http%2F1.1&encryption=none&fp=edge&host=s677777.autokupol.ru&path=%2Fapi%2Fv2%2Fpartner-ddg%2F&security=tls&sni=trx.tools&type=ws#%F0%9F%87%AB%F0%9F%87%AE
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@107.149.35.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AB%F0%9F%87%AE
 vless://35b16659-6eea-4fd8-85ff-2a419ee275f4@31.76.120.220:8443?flow=xtls-rprx-vision&security=reality&sni=finland-8193797213.banovano.space&fp=firefox&pbk=bTGehPzQjr5iMGibD0tgKOCryrAGjzNeoSX0V4uKsFY&sid=f71b2e9cfcec00eb#%F0%9F%87%AB%F0%9F%87%AE
 vless://35b16659-6eea-4fd8-85ff-2a419ee275f4@finland-8193797213.banovano.space:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=finland-8193797213.banovano.space&pbk=bTGehPzQjr5iMGibD0tgKOCryrAGjzNeoSX0V4uKsFY&sid=f71b2e9cfcec00eb&fp=firefox&spx=/#%F0%9F%87%AB%F0%9F%87%AE
