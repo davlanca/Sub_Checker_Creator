@@ -1,4 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@195.110.15.138:443?security=reality&sni=tgju.org&fp=firefox&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&sid=42&encryption=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B1
+vless://9c9465c1-8795-4635-b8cd-33a5fd9b60c8@176.65.151.208:443?security=reality&encryption=none&pbk=Uqs9W1_WorAPlf9CH7VjDVeL_4DMgPsG-92-sCBsRSg&headerType=&fp=chrome&type=tcp&sni=www.microsoft.com#%F0%9F%87%AE%F0%9F%87%B1
 vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@www.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=42#%F0%9F%87%AE%F0%9F%87%B1
+vless://9c9465c1-8795-4635-b8cd-33a5fd9b60c8@176.65.151.208:8443?security=reality&encryption=none&pbk=Uqs9W1_WorAPlf9CH7VjDVeL_4DMgPsG-92-sCBsRSg&headerType=&fp=chrome&type=tcp&sni=www.microsoft.com&sid=3caa1d5e6fb07aec#%F0%9F%87%AE%F0%9F%87%B1
