@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?sni=cdn.cloudapp.info#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?sni=cdn.cloudapp.info&security=tls&fm={}#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%BA%F0%9F%87%B8
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@timber.cloudapp.info:443?security=tls&fm=%7B%7D&sni=timber.cloudapp.info#%F0%9F%87%B5%F0%9F%87%B1
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?security=tls&insecure=0&sni=cdn.cloudapp.info#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?security=tls&insecure=0&sni=cdn.cloudapp.info#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://4eedcde6-d16a-11ef-973a-f23c913c8d2b@e6b91583-tm96o0-tnhquc-1j0a4.hk3.hyhuawei.com:443?sni=e6b91583-tm96o0-tnhquc-1j0a4.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0
