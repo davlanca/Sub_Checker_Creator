@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:11:25.503998+00:00",
+  "generated_at": "2026-12-19T16:16:02.004951+00:00",
   "count": 442,
   "results": [
     {
@@ -4256,7 +4256,7 @@
       "tag": "🇺🇸",
       "ping_ms": 1407,
       "speed_kbps": 514,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://45e66283-51ea-4184-8104-bef27b73b989@82.24.145.119:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&sid=0fce982486ad9e62&sni=8cc3e3t.us14.garnetvale.icu#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
