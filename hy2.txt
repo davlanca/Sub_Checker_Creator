@@ -1,7 +1,10 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?sni=cdn.cloudapp.info#%F0%9F%87%AC%F0%9F%87%A7
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?sni=cdn.cloudapp.info&security=tls&fm={}#%F0%9F%87%AC%F0%9F%87%A7
-hy2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?security=tls&insecure=0&sni=cdn.cloudapp.info#%F0%9F%87%AC%F0%9F%87%A7
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?insecure=0&obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%87%B8%F0%9F%87%AA
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?security=tls&insecure=0&sni=cdn.cloudapp.info#%F0%9F%87%AC%F0%9F%87%A7
+hysteria2://VUSfwox0erdmfxJR@83.147.15.125:36001?sni=tw-akile-2.apcwjtnmuwembbfzmxqx.cc#%F0%9F%87%B9%F0%9F%87%BC
+hysteria2://lpTaIW36cwNpHqKE@130.94.46.65:36001?sni=ae-1-d.nebulacloud.win#%F0%9F%87%A6%F0%9F%87%AA
+hysteria2://EpNb5TDdurZysjd9@130.94.106.113:46001?sni=ar2.nebulacloud.win#%F0%9F%87%A6%F0%9F%87%B7
+hysteria2://HOGEwIs4EL9KtJ8f@130.94.26.110:46001?sni=kh3.nebulacloud.win#%F0%9F%87%B0%F0%9F%87%AD
