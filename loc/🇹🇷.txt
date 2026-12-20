@@ -1,5 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:10443?encryption=none&type=grpc&security=reality&sni=archive.copperfield-notes.uk&pbk=kqDSPkwII5bZySu0wH946NywwY_lXeb5j0uIvawGwTg&sid=9404dce2&fp=firefox&serviceName=cas-tr&mode=multi#%F0%9F%87%B9%F0%9F%87%B7
 vless://7d136cb1-7132-422b-9e2b-22891d0159e3@pnl.tiop.site:8080?security=reality&encryption=none&pbk=6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk&headerType=none&fp=chrome&spx=/67c5623585112a6&type=tcp&sni=beta.www.cloudflare.com&sid=f4f0cf#%F0%9F%87%B9%F0%9F%87%B7
+vless://7d136cb1-7132-422b-9e2b-22891d0159e3@206.1.103.201:8080/?type=tcp&encryption=none&flow=&sni=beta.www.cloudflare.com&fp=firefox&security=reality&pbk=6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk&sid=f4f0cf#%F0%9F%87%B9%F0%9F%87%B7
+vless://7d136cb1-7132-422b-9e2b-22891d0159e3@pnl.tiop.site:443/?type=tcp&encryption=none&flow=&sni=yellowpages.amazon.com&fp=chrome&security=reality&pbk=9ueTBramoqJ-03CCR9TghWwC_A-k6NfiPwGB-GcNsHk&sid=5c626d669162#%F0%9F%87%B9%F0%9F%87%B7
