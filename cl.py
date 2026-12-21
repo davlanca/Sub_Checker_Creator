@@ -2382,7 +2382,8 @@ def _write_incremental_files(configs):
     # final.txt: живые + доступные из России (True) И непроверенные (None).
     # Выкидываются только подтвержденно заблокированные (False).
     # Файл ВСЕГДА перезаписывается результатом текущего прогона.
-    merged_strict = list(strict)
+    merged_strict = [c for c in configs
+                     if RESULTS.get(result_key(c), {}).get("ru_ok") is not False]
     merged_strict = sort_by_transport(merged_strict)
     with open(FIN_PATH, "w", encoding="utf-8") as f:
         f.write(FILE_HEADER_TEXT)
