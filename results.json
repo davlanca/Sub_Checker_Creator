@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T12:11:24.166331+00:00",
-  "count": 475,
+  "generated_at": "2026-12-21T12:12:42.820997+00:00",
+  "count": 478,
   "results": [
     {
       "protocol": "vless",
@@ -56,6 +56,17 @@
       "speed_kbps": 136,
       "ru_ok": null,
       "config": "vless://38927582-4cf8-44cb-95e3-1b117ca89737@78.159.245.203:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=78.159.245.203&path=%2Fclient%2Ftelemetry%2Fd811b0842d6d%2F&security=tls&sni=78.159.245.203&type=ws#%F0%9F%87%A6%F0%9F%87%AA"
+    },
+    {
+      "protocol": "vless",
+      "transport": "ws+tls",
+      "host": "172.67.159.162",
+      "port": 443,
+      "tag": "🇱🇺",
+      "ping_ms": 6455,
+      "speed_kbps": 68,
+      "ru_ok": null,
+      "config": "vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?type=ws&security=tls&sni=abibas.nl.eu.org&host=abibas.nl.eu.org&path=%2Fl33tLhx0SFASG4l9FERJ1g#%F0%9F%87%B1%F0%9F%87%BA"
     },
     {
       "protocol": "vless",
@@ -5182,6 +5193,28 @@
       "speed_kbps": 2736,
       "ru_ok": null,
       "config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@173.249.164.25:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "3b4fabt.al1.safetunn.shop",
+      "port": 443,
+      "tag": "🇦🇱",
+      "ping_ms": 9592,
+      "speed_kbps": 227,
+      "ru_ok": null,
+      "config": "vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@3b4fabt.al1.safetunn.shop:443?&security=reality&pbk=q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg&sid=72fdcea12cbe1349&fp=firefox&sni=3b4fabt.al1.safetunn.shop&type=tcp&headerType=none&host=3b4fabt.al1.safetunn.shop&path=%2F#%F0%9F%87%A6%F0%9F%87%B1"
+    },
+    {
+      "protocol": "vless",
+      "transport": "reality",
+      "host": "87.82.61.61",
+      "port": 52014,
+      "tag": "🇬🇧",
+      "ping_ms": 3824,
+      "speed_kbps": 173,
+      "ru_ok": null,
+      "config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.61:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%AC%F0%9F%87%A7"
     },
     {
       "protocol": "vmess",
