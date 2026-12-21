@@ -206,9 +206,17 @@ CHECK_HOST_RU_NODES = [
 RU_CHECK_CACHE_FILE = "ru_check_cache.json"
 RU_CHECK_CACHE_TTL = 0  # cache disabled: every host re-checked fresh every run
 RU_CHECK_MAX_NODES = 2  # try nodes in order, stop at the first success
+# Wall-clock budget for the RU phase. On a non-RU runner every server's RU
+# reachability goes through check-host.net, and each blocked host can burn the
+# full poll deadline. Without a cap a large, mostly-blocked subscription can
+# grind for 30+ minutes. Once this budget (in seconds) is exhausted from when
+# the RU worker starts, remaining hosts stay unverified (None -> kept), so the
+# run stays bounded and final.txt is never emptied.
+RU_CHECK_TIME_BUDGET = 300
 _ru_check_cache = None
 _ru_check_cache_dirty = False
 _ru_check_rate_limited = False
+_ru_time_deadline = None  # set when RU workers start
 
 def remove_empty_strings(input_list):
     return [item for item in input_list if item and item != "\n" ]
@@ -1201,6 +1209,8 @@ def is_host_port_accessible_from_ru(host: str, port: int):
     global _ru_check_cache_dirty, _ru_check_rate_limited
     if _ru_check_rate_limited:
         return None
+    if _ru_time_deadline and time.time() > _ru_time_deadline:
+        return None
     if not host or not port:
         return None
     cache = _ru_cache_load()
@@ -1329,6 +1339,10 @@ def _ru_worker_loop():
             if item is None:
                 return
             host, port = item
+            if _ru_time_deadline and time.time() > _ru_time_deadline:
+                # RU time budget exhausted: keep the rest unverified (None)
+                # and burn through the queue fast so the run can finish.
+                continue
             try:
                 verdict = is_host_port_accessible_from_ru(host, port)
             except Exception as e:
@@ -1353,7 +1367,8 @@ def _ru_worker_loop():
 
 def _ru_worker_start():
     """Start the RU worker threads (idempotent)."""
-    global _ru_worker_threads
+    global _ru_worker_threads, _ru_time_deadline
+    _ru_time_deadline = time.time() + RU_CHECK_TIME_BUDGET
     _ru_worker_threads = [t for t in _ru_worker_threads if t.is_alive()]
     if _ru_worker_threads:
         return
@@ -2419,13 +2434,15 @@ def _publish_incremental(force=False):
         ok, out = _run_git(["push"])
         if not ok:
             print(f"Incremental publish: push failed, trying pull --rebase: {out[:200]}")
-            ok2, out2 = _run_git(["pull", "--rebase", "--autostash"])
+            ok2, out2 = _run_git(["pull", "--rebase", "--autostash", "-X", "theirs"])
             if not ok2:
                 _run_git(["rebase", "--abort"])
+                _last_publish_ts = time.time()  # back off: don't retry in a tight loop
                 print(f"Incremental publish: rebase failed, will retry later: {out2[:200]}")
                 return
             ok, out = _run_git(["push"])
             if not ok:
+                _last_publish_ts = time.time()  # back off
                 print(f"Incremental publish: push still failed: {out[:200]}")
                 return
         _last_publish_ts = time.time()
