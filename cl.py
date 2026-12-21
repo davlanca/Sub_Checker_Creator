@@ -181,6 +181,31 @@ def transport_rank(config_str: str):
 def sort_by_transport(configs):
     """Stable sort: stealthier transports first, original order kept in a tier."""
     return sorted(configs, key=transport_rank)
+
+
+def dedup_configs(configs):
+    """Drop duplicate configs: same (protocol, host, port) and identical full
+    strings are kept only once, preserving first occurrence order. Final
+    subscription files (final.txt / final_all.txt) must not carry two links
+    to the same server or blank lines."""
+    out = []
+    seen_keys = set()
+    seen_raw = set()
+    for c in configs:
+        s = c.strip()
+        if not s:
+            continue
+        if s in seen_raw:
+            continue
+        rk = result_key(s)
+        key = rk if rk is not None else ("raw", s)
+        if key in seen_keys:
+            continue
+        seen_keys.add(key)
+        seen_raw.add(s)
+        out.append(s)
+    return out
+
 CHECK_LOC=True
 CHECK_IRAN=False
 CHECK_HOST_IRANIAN_NODES = [
@@ -2367,13 +2392,13 @@ def _write_incremental_files(configs):
             alive_keys.add(rk)
     # final_all.txt - все живые через прокси (пинг+скорость прошли), без
     # фильтра по России: то же, что в results.json, но конфигами в строки.
-    # Файл ВСЕГДА перезаписывается результатом текущего прогона: сервер,
-    # исчезнувший из подписки, исчезает и из списка - файл не растёт.
-    merged_all = list(configs)
+    # Файл ВСЕГДА перезаписывается результатом текущего прогона, без дублей
+    # и пустых строк: сервер, исчезнувший из подписки, исчезает из списка.
+    merged_all = dedup_configs(configs)
     merged_all = sort_by_transport(merged_all)
     with open("final_all.txt", "w", encoding="utf-8") as f:
         for c in merged_all:
-            f.write(c.strip() + "\n")
+            f.write(c + "\n")
     has_verdicts = any(
         RESULTS.get(result_key(c), {}).get("ru_ok") in (True, False)
         for c in configs)
@@ -2382,8 +2407,9 @@ def _write_incremental_files(configs):
     # final.txt: живые + доступные из России (True) И непроверенные (None).
     # Выкидываются только подтвержденно заблокированные (False).
     # Файл ВСЕГДА перезаписывается результатом текущего прогона.
-    merged_strict = [c for c in configs
-                     if RESULTS.get(result_key(c), {}).get("ru_ok") is not False]
+    merged_strict = dedup_configs(
+        c for c in configs
+        if RESULTS.get(result_key(c), {}).get("ru_ok") is not False)
     merged_strict = sort_by_transport(merged_strict)
     with open(FIN_PATH, "w", encoding="utf-8") as f:
         f.write(FILE_HEADER_TEXT)
@@ -2696,8 +2722,8 @@ def main():
     # фильтра по России: то же, что в results.json, но конфигами в строки.
     # Пишется ДО строгой обрезки FIN_CONF.
     with open("final_all.txt", "w", encoding="utf-8") as _f:
-        for _c in sort_by_transport(FIN_CONF):
-            _f.write(_c.strip() + "\n")
+        for _c in sort_by_transport(dedup_configs(FIN_CONF)):
+            _f.write(_c + "\n")
     print(f"final_all.txt: kept {len(FIN_CONF)} servers alive via proxy (all, regardless of Russia).")
 
     # final.txt: живые + доступные из России (True) И непроверенные (None).
@@ -2712,7 +2738,7 @@ def main():
         print("!!! RU check produced NO verdicts at all (check-host.net unreachable?) - keeping proxy-tested survivors unverified in final.txt instead of emptying it.")
 
     # مرحله ۳: ذخیره نتایج نهایی به صورت مرتب‌شده
-    save_sorted_configs(FIN_CONF)
+    save_sorted_configs(dedup_configs(FIN_CONF))
 
     # مرحله ۴: اطمینان از توقف تمام فرآیندها در انتها
     process_manager.stop_all()
