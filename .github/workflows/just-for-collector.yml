@@ -17,6 +17,9 @@ concurrency:
 permissions:
   contents: write # مجوز نوشتن برای پوش کردن لازم است
 
+env:
+  SING_BOX_VERSION: "1.14.10"
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -49,20 +52,19 @@ jobs:
       - name: Install dependencies
         # بهتره یک فایل requirements.txt بسازید و از اون استفاده کنید:
         # run: pip install -r requirements.txt
-        run: pip install requests psutil retrying PyYaml # <--- وابستگی‌های خودت رو اینجا بذار
+        run: pip install requests psutil retrying # <--- وابستگی‌های خودت رو اینجا بذار
 
-      - name: Update Xray core to latest
+      - name: Install sing-box
         run: |
-          curl -sL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
-          mkdir -p /tmp/xraydir && unzip -o /tmp/xray.zip -d /tmp/xraydir
-          mv -f /tmp/xraydir/xray xray/xray
-          chmod +x xray/xray
-
-      - name: Set execute permissions
-        run: |
-          chmod +x xray/xray
-          chmod +x hy2/hysteria
-
+          set -euo pipefail
+          SB_DIR="sing-box-${SING_BOX_VERSION}-linux-amd64"
+          SB_URL="https://github.com/SagerNet/sing-box/releases/download/v${SING_BOX_VERSION}/${SB_DIR}.tar.gz"
+          curl -fSL "$SB_URL" -o /tmp/sing-box.tar.gz
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          mkdir -p sing-box
+          cp -a "/tmp/${SB_DIR}/." sing-box/
+          chmod +x sing-box/sing-box
+          sing-box/sing-box version
 
       - name: Run checker script
         run: python cl.py # <--- اسکریپت اصلی پایتون شما

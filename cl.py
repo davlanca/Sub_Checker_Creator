@@ -1,5 +1,10 @@
+import atexit
+import ipaddress
 import os
+import shutil
+import socket
 import sys
+import tempfile
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
@@ -19,15 +24,13 @@ import re
 from typing import List, Dict, Any, Optional
 from dataclasses import dataclass,field
 from json import JSONEncoder
-import yaml
 import logging
 import base64
 import urllib.parse
 import urllib.request
 import signal
-os.system("chmod +x hy2/hysteria")
 IPDATA_API_KEY = "45d33281a59a93aeb7227414b15038f7a5a591c7e68962aa1c37d159"
-TH_MAX_WORKER=15
+TH_MAX_WORKER=40
 # --- patch: honest check ---
 # Unique loopback IP per test. Old code built "127.0.0.<n>" and wrapped the
 # test index at 100, so tests #1 and #101 shared one IP, one temp file and one
@@ -42,15 +45,38 @@ def _b64decode_padded(s: str) -> bytes:
     s = s.strip()
     s += '=' * ((4 - len(s) % 4) % 4)
     return base64.urlsafe_b64decode(s)
-# Connection-style ping (like v2box "Connection"): a full HTTP roundtrip
-# through the proxy to Google, not just an empty 204. A server whose
-# outbound to Google is dead or crawling fails here even if a 204 passes.
-PING_URL = "https://www.google.com/"
-PING_TIMEOUT = 12
-# Speed test: 1 MB download through the proxy, minimum usable speed.
-# Servers slower than this feel dead on the phone even if one empty 204 passes.
-SPEED_URL = "https://speed.cloudflare.com/__down?bytes=1048576"
-SPEED_TIMEOUT = 20
+# Connection test: the Apple captive-portal probe through the proxy.
+# Any working tunnel returns a small "Success" page over plain HTTP, so this
+# measures tunnel setup + first response without downloading a heavy homepage.
+PING_URL = "http://captive.apple.com/hotspot-detect.html"
+PING_TIMEOUT = 8
+PING_ATTEMPTS = 2
+# Hiddify-style "ping": Hiddify's Unified Delay warms up the tunnel connection
+# and times a second HTTPS request on the same kept-alive connection. The cold
+# Apple probe above stays the liveness gate; this warm probe is the latency we
+# report, so values are comparable with the Hiddify app instead of including
+# the full VLESS/REALITY/gRPC/hysteria2 handshake on every measurement.
+WARM_PING_URLS = [
+    ("cloudflare", "https://cp.cloudflare.com/generate_204"),
+    ("apple", "https://captive.apple.com/hotspot-detect.html"),
+]
+WARM_PING_TIMEOUT = 6
+WARM_PING_BUDGET = 18
+# Speed test: 1 MB HTTPS download through the proxy, minimum usable speed.
+# Servers slower than this feel dead on the phone even if one probe passes.
+# Several independent CDNs are tried because one of them may be blocked or
+# slow from a particular server while the tunnel itself carries traffic fine.
+# Speed is measured after response headers (ping already accounts for RTT)
+# and the read loop stops at SPEED_MAX_SECONDS; the whole multi-CDN attempt
+# is capped by SPEED_TOTAL_BUDGET so one slow server cannot hold a worker.
+SPEED_URLS = [
+    ("cloudflare", "https://speed.cloudflare.com/__down?bytes=1048576"),
+    ("cachefly", "https://cachefly.cachefly.net/1mb.test"),
+    ("ovh", "https://proof.ovh.net/files/1Mb.dat"),
+]
+SPEED_TIMEOUT = 8
+SPEED_MAX_SECONDS = 10
+SPEED_TOTAL_BUDGET = 24
 SPEED_MIN_KBPS = 50
 CONF_PATH="config.json"
 with open(CONF_PATH,"r") as file_client_set:
@@ -231,1400 +257,716 @@ def clear_p(configs_list: list) -> list:
     final_list = [f"{config}\n" for config in unique_configs.values()]
     return remove_empty_strings(final_list)
 class ProcessManager:
-    """
-    Manages background processes (like Xray, Hysteria) started by the script.
-    Ensures proper termination on Linux systems using SIGTERM and SIGKILL.
-    """
+    """Tracks background sing-box processes started by the checker and stops them reliably on Linux and Windows."""
+
     def __init__(self):
         self.active_processes = {}
         self.lock = threading.Lock()
         print("ProcessManager initialized.")
-    def add_process(self, name: str, pid: int):
-        """یک پردازش جدید را به لیست مدیریت‌شده اضافه می‌کند."""
+
+    def add_process(self, name: str, proc):
+        """Track a subprocess.Popen (a bare PID is also accepted)."""
         with self.lock:
-            if name in self.active_processes:
-                print(f"Warning: Process name '{name}' already exists with PID {self.active_processes[name]}. Overwriting with new PID {pid}.")
+            old = self.active_processes.get(name)
+            if old is not None:
+                print(f"Warning: process '{name}' is already tracked; replacing it.")
+            pid = proc.pid if hasattr(proc, "pid") else proc
             print(f"Tracking process '{name}' with PID {pid}.")
-            self.active_processes[name] = pid
-    def stop_process(self, name: str):
-        """یک پردازش مشخص را با نام آن متوقف می‌کند."""
-        pid_to_stop = None
-        with self.lock:
-            if name in self.active_processes:
-                pid_to_stop = self.active_processes.pop(name)
-                print(f"Attempting to stop process '{name}' with PID {pid_to_stop}. Removed from tracking list.")
-            else:
-                print(f"Process '{name}' not found in active processes list for stopping.")
-                return
-        if pid_to_stop is None:
-             print(f"Error: Could not retrieve PID for '{name}' despite being found initially.")
-             return
+            self.active_processes[name] = proc
+
+    @staticmethod
+    def _terminate_pid(pid: int, timeout: float = 3.0):
         try:
-            if psutil.pid_exists(pid_to_stop):
-                print(f"  Sending SIGTERM (polite request) to PID {pid_to_stop}...")
-                os.kill(pid_to_stop, signal.SIGTERM)
-                time.sleep(1)
-                if psutil.pid_exists(pid_to_stop):
-                    print(f"  PID {pid_to_stop} still exists after SIGTERM. Sending SIGKILL (force kill)...")
-                    os.kill(pid_to_stop, signal.SIGKILL)
-                    time.sleep(0.1)
-                    if psutil.pid_exists(pid_to_stop):
-                        print(f"  WARNING: PID {pid_to_stop} could not be terminated even with SIGKILL!")
-                    else:
-                        print(f"  PID {pid_to_stop} terminated successfully by SIGKILL.")
-                else:
-                    print(f"  PID {pid_to_stop} terminated gracefully by SIGTERM.")
-            else:
-                print(f"  Process with PID {pid_to_stop} was already gone before stop attempt.")
-        except (ProcessLookupError, psutil.NoSuchProcess):
-            print(f"  Process with PID {pid_to_stop} disappeared during termination attempt.")
-        except PermissionError:
-            print(f"  ERROR: Permission denied to send signal to PID {pid_to_stop}.")
-        except Exception as e:
-            print(f"  ERROR: An unexpected error occurred while stopping PID {pid_to_stop}: {e}")
-    def stop_all(self):
-        """تمام پردازش‌های مدیریت‌شده را متوقف می‌کند."""
-        print("Stopping all tracked processes...")
-        names_to_stop = []
-        with self.lock:
-             names_to_stop = list(self.active_processes.keys())
-        if not names_to_stop:
-            print("No active processes were being tracked.")
+            p = psutil.Process(pid)
+        except psutil.NoSuchProcess:
             return
-        print(f"Found {len(names_to_stop)} processes to stop: {names_to_stop}")
-        for name in names_to_stop:
-             self.stop_process(name)
-        print("Finished stopping all tracked processes.")
-process_manager = ProcessManager()
-xray_abs="xray/xray"
-def parse_configs(conifg,num=0,cv=1,hy2_path="hy2/config.yaml",is_hy2=False): # nuitka: pragma: no cover
-    @dataclass
-    class ConfigParams:
-        protocol: str
-        address: str
-        port: int
-        security: Optional[str] = ""
-        encryption: Optional[str] = "none"
-        header_type: Optional[str] = "none"
-        network: Optional[str] = "tcp"
-        flow: Optional[str] = ""
-        sni: Optional[str] = ""
-        fp: Optional[str] = ""
-        alpn: Optional[str] = None
-        pbk: Optional[str] = ""
-        sid: Optional[str] = ""
-        spx: Optional[str] = ""
-        tag: Optional[str] = ""
-        id: Optional[str] = ""
-        type: Optional[str] = "tcp"
-        alter_id: Optional[str] = ""
-        mode: Optional[str] = None
-        host: Optional[str] = None
-        path: Optional[str] = None
-        scy: Optional[str] = ""
-        socks_user: Optional[str] = ""
-        ss_method: Optional[str] = "chacha20-poly1305"
-        ss_password: Optional[str] = ""
-        hy2_insecure: Optional[str] = "0"
-        hy2_obfs_password: Optional[str] = ""
-        hy2_hop_interval: Optional[str] = "30"
-        hy2_pinsha256: Optional[str] = ""
-        hy2_obfs: Optional[str] = ""
-        wg_reserved: Optional[str] = ""
-        wg_public_key: Optional[str] = ""
-        wg_endpoint: Optional[str] = ""
-        wg_secret_key: Optional[str] = ""
-        wg_keep_alive: Optional[int] = 10
-        wg_mtu: Optional[int] = 0
-        wg_address: Optional[str] = ""
-        wnoise: Optional[str] = "quic"
-        wnoisecount: Optional[str] = "15"
-        wnoisedelay: Optional[str] = "1-3"
-        wpayloadsize: Optional[str] = "1-8"
-        extra_params: Dict[str, Any] = field(default_factory=dict)
-    def parse_configs_by_get(config: str) -> ConfigParams:
-        """Parse all possible parameters from config strings"""
         try:
-            config = config.strip()
-            config = urllib.parse.unquote(config)
-            config_parts = config.split('#', 1)
-            main_config = config_parts[0]
-            print(config_parts)
-            tag = urllib.parse.unquote(config_parts[1]) if len(config_parts) > 1 else ""
-            protocol = next((p for p in ["vless", "vmess", "trojan", "hy2", "hysteria2",
-                                        "ss", "socks", "wireguard"] if main_config.startswith(p+ "://")), None)
-            if not protocol:
-                raise ValueError("Invalid protocol")
-            common_params = {"protocol": protocol, "tag": tag}
-            if protocol in ["vless", "trojan"]:
-                match = re.search(r'([^:]+)@([^:]+):(\d+)', main_config)
-                if match:
-                    common_params.update({
-                        "id": match.group(1).replace("//","") if protocol != "trojan" else "",
-                        "address": match.group(2),
-                        "port": int(match.group(3))
-                    })
-            elif protocol == "wireguard":
-                match = re.search(r'([^@]+)@([^:]+):(\d+)', main_config)
-                if match:
-                    common_params.update({
-                        "wg_secret_key": match.group(1).split('wireguard://')[1],
-                        "address": match.group(2),
-                        "port": int(match.group(3))
-                    })
-            elif protocol in ["hy2", "hysteria2"]:
-                    match = re.search(rf"{protocol}://([^@]+)@([^:/?#]+):(\d+)", main_config)
-                    if match:
-                        common_params.update(
-                            {
-                                "ss_password": match.group(1),
-                                "address": match.group(2),
-                                "port": int(match.group(3)),
-                            }
-                        )
-            else:
-                match = re.search(r'@([^:]+):(\d+)', main_config)
-                if match:
-                    common_params.update({
-                        "address": match.group(1),
-                        "port": int(match.group(2))
-                    })
-            protocol_handlers = {
-                "vless": parse_vless,
-                "vmess": parse_vmess,
-                "trojan": parse_trojan,
-                "hy2": parse_hysteria,
-                "hysteria2": parse_hysteria,
-                "ss": parse_shadowsocks,
-                "socks": parse_socks,
-                "wireguard": parse_wireguard
-            }
-            parser = protocol_handlers.get(protocol)
-            if not parser:
-                raise NotImplementedError(f"Unsupported protocol: {protocol}")
-            return parser(main_config, common_params)
+            p.terminate()
+            p.wait(timeout=timeout)
+        except psutil.NoSuchProcess:
+            return
+        except psutil.TimeoutExpired:
+            try:
+                p.kill()
+                p.wait(timeout=2)
+            except Exception:
+                pass
         except Exception as e:
-            logging.error(f"Error parsing config: {e}")
-            return ConfigParams(protocol="", address="", port=0)
-    def parse_vless(config: str, common: dict) -> ConfigParams:
-        query = re.split(r"\?", config, maxsplit=1)[1] if "?" in config else ""
-        params = parse_query_params(query)
-        host_params = {
-            "tcp": params.get("host",None),
-            "ws": params.get("host",None),
-            "h2": params.get("host",None),
-            "httpupgrade": params.get("host",None),
-            "xhttp": params.get("host",None),
-            "splithttp": params.get("host",None),
-            "quic": params.get("quicSecurity", None),
-            "grpc": params.get("authority", None)
-        }
-        path_params = {
-            "ws": params.get("path",None),
-            "h2": params.get("path",None),
-            "httpupgrade": params.get("path",None),
-            "splithttp": params.get("path",None),
-            "xhttp": params.get("path",None),
-            "kcp": params.get("seed", None),
-            "grpc": params.get("serviceName",None),
-            "quic": params.get("key",None)
-        }
-        return ConfigParams(
-            **common,
-            security=params.get("security", ""),
-            encryption=params.get("encryption", "none"),
-            type=params.get("type", "tcp"),
-            host=host_params.get(params.get("type", "tcp"), None),
-            path=path_params.get(params.get("type", "tcp"), None),
-            flow=params.get("flow", ""),
-            sni=params.get("sni", ""),
-            fp=params.get("fp", ""),
-            alpn=params.get("alpn", None),
-            pbk=params.get("pbk", ""),
-            sid=params.get("sid", ""),
-            spx=params.get("spx", ""),
-            mode=params.get("mode", None)
-        )
-    def parse_vmess(config: str, common: dict) -> ConfigParams:
-        encoded_part = config.split("://")[1]
-        missing_padding = len(encoded_part) % 4
-        if missing_padding:
-            encoded_part += '=' * (4 - missing_padding)
-        decoded = base64.b64decode(encoded_part).decode("utf-8")
-        vmess_data = json.loads(decoded)
-        address = vmess_data.get("add", "")
-        port = int(vmess_data.get("port", 0))
-        tag = vmess_data.get("ps", "none")
-        sec=vmess_data.get("tls", "")
-        return ConfigParams(
-            protocol=common.get("protocol",""),
-            address=address,
-            port=port,
-            tag=tag,
-            security=sec,
-            id=vmess_data.get("id", ""),
-            alter_id=int(vmess_data.get("aid", 0)),
-            scy=vmess_data.get("scy", ""),
-            sni=vmess_data.get("sni", ""),
-            fp=vmess_data.get("fp", ""),
-            type=vmess_data.get("net","tcp"),
-            host=vmess_data.get("host", None),
-            path=vmess_data.get("path", None),
-            alpn=vmess_data.get("alpn", None),
-            mode=vmess_data.get("mode", None)
-        )
-    def parse_trojan(config: str, common: dict) -> ConfigParams:
-        query = re.split(r"\?", config, maxsplit=1)[1] if "?" in config else ""
-        params = parse_query_params(query)
-        password = re.search(r'trojan://([^@]+)@', config).group(1) if "trojan://" in config else ""
-        host_params = {
-            "tcp": params.get("host",None),
-            "ws": params.get("host",None),
-            "h2": params.get("host",None),
-            "httpupgrade": params.get("host",None),
-            "xhttp": params.get("host",None),
-            "splithttp": params.get("host",None),
-            "quic": params.get("quicSecurity", None),
-            "grpc": params.get("authority", None)
-        }
-        path_params = {
-            "ws": params.get("path",None),
-            "h2": params.get("path",None),
-            "httpupgrade": params.get("path",None),
-            "splithttp": params.get("path",None),
-            "xhttp": params.get("path",None),
-            "kcp": params.get("seed", None),
-            "grpc": params.get("serviceName",None),
-            "quic": params.get("key",None)
-        }
-        return ConfigParams(
-            **common,
-            security="tls",
-            ss_password=password,
-            sni=params.get("sni", ""),
-            fp=params.get("fp", ""),
-            alpn=params.get("alpn", None),
-            pbk=params.get("pbk", ""),
-            sid=params.get("sid", ""),
-            type=params.get("type", "tcp"),
-            host=host_params.get(params.get("type", "tcp"), None),
-            path=path_params.get(params.get("type", "tcp"), None),
-            spx=params.get("spx", ""),
-            mode=params.get("mode", None)
-        )
-    def parse_hysteria(config: str, common: dict) -> ConfigParams:
-        query = re.split(r"\?", config, maxsplit=1)[1] if "?" in config else ""
-        params = parse_query_params(query)
-        print(params.get("obfs-password", ""))
-        return ConfigParams(
-            **common,
-            security="tls",
-            hy2_insecure=params.get("insecure", "0") == "1",
-            hy2_obfs_password=params.get("obfs-password", ""),
-            hy2_hop_interval=int(params.get("hopInterval", 30)),
-            hy2_pinsha256=params.get("pinSHA256", ""),
-            hy2_obfs=params.get("obfs", ""),
-            sni=params.get("sni", common.get("address","")),
-            alpn=params.get("alpn", None),
-        )
-    def parse_socks(config: str, common: dict) -> ConfigParams:
-        auth_part = config.split("://")[1].split("@")[0]
-        user_pass = base64.b64decode(auth_part).decode("utf-8").split(":")
-        return ConfigParams(
-            **common,
-            socks_user=user_pass[0],
-            ss_password=user_pass[1],
-            security="none"
-        )
-    def parse_wireguard(config: str, common: dict) -> ConfigParams:
-        query = re.split(r"\?", config, maxsplit=1)[1] if "?" in config else ""
-        params = parse_query_params(query)
-        return ConfigParams(
-            **common,
-            wg_reserved=params.get("reserved", ""),
-            wg_public_key=params.get("publickey", ""),
-            wg_endpoint=params.get("endpoint", ""),
-            wg_keep_alive=int(params.get("keepalive", 5)),
-            wg_mtu=int(params.get("mtu",0)),
-            wg_address=params.get("address",""),
-            wnoise=params.get("wnoise", "quic"),
-            wnoisecount=params.get("wnoisecount", "15"),
-            wnoisedelay=params.get("wnoisedelay", "1-3"),
-            wpayloadsize=params.get("wpayloadsize", "1-8")
-        )
-    def parse_shadowsocks(config: str, common: dict) -> ConfigParams:
-        main_part = config.split("ss://", 1)[1].split("#", 1)[0]
-        ss_method = "chacha20-poly1305"
-        ss_password = ""
-        address = common.get("address", "")
-        port = common.get("port", 0)
+            print(f"  ERROR stopping PID {pid}: {e}")
+
+    def stop_process(self, name: str, timeout: float = 3.0):
+        """Stop one tracked process (graceful terminate, then kill)."""
+        with self.lock:
+            proc = self.active_processes.pop(name, None)
+        if proc is None:
+            return False
         try:
-            if "@" in main_part:
-                parts = main_part.split("@", 1)
-                auth_encoded = parts[0]
-                server_info = parts[1].split("?", 1)[0]  # strip ?udp=1 etc before port parsing
-                auth_decoded_bytes = _b64decode_padded(auth_encoded)
-                auth_decoded_str = auth_decoded_bytes.decode("utf-8")
-                method_pass_parts = auth_decoded_str.split(":", 1)
-                if len(method_pass_parts) == 2:
-                    ss_method = method_pass_parts[0]
-                    ss_password = method_pass_parts[1]
-                else:
-                    logging.warning(f"SS: Auth part '{auth_decoded_str}' not in 'method:pass' format. Using defaults or what's available.")
-                    if ":" not in auth_decoded_str and auth_decoded_str:
-                        ss_password = auth_decoded_str
-                if ":" in server_info:
-                    server_parts = server_info.rsplit(":", 1)
-                    address = server_parts[0]
+            if isinstance(proc, subprocess.Popen):
+                if proc.poll() is None:
+                    proc.terminate()
                     try:
-                        port = int(server_parts[1])
-                    except ValueError:
-                        logging.error(f"SS: Invalid port in server_info: {server_info}")
-                        return ConfigParams(protocol=common.get("protocol", "ss"), address="", port=0, tag=common.get("tag", "PARSE_ERROR_SS"))
-                else:
-                    address = server_info
-                    logging.warning(f"SS: Port not found in server_info: {server_info}. Using port from common if available.")
-            else:
-                decoded_bytes = _b64decode_padded(main_part)
-                decoded_str = decoded_bytes.decode("utf-8")
-                if "@" in decoded_str:
-                    auth_part_decoded, server_info_decoded = decoded_str.split("@", 1)
-                    server_info_decoded = server_info_decoded.split("?", 1)[0]  # strip ?udp=1 etc before port parsing
-                    method_pass_parts = auth_part_decoded.split(":", 1)
-                    if len(method_pass_parts) == 2:
-                        ss_method = method_pass_parts[0]
-                        ss_password = method_pass_parts[1]
-                    else:
-                        logging.warning(f"SS (Full Base64): Auth part '{auth_part_decoded}' not in 'method:pass' format.")
-                        if ":" not in auth_part_decoded and auth_part_decoded:
-                            ss_password = auth_part_decoded
-                    if ":" in server_info_decoded:
-                        server_parts = server_info_decoded.rsplit(":", 1)
-                        address = server_parts[0]
+                        proc.wait(timeout=timeout)
+                    except subprocess.TimeoutExpired:
+                        proc.kill()
                         try:
-                            port = int(server_parts[1])
-                        except ValueError:
-                            logging.error(f"SS (Full Base64): Invalid port in server_info_decoded: {server_info_decoded}")
-                            return ConfigParams(protocol=common.get("protocol", "ss"), address="", port=0, tag=common.get("tag", "PARSE_ERROR_SS_FULLB64"))
-                    else:
-                        address = server_info_decoded
-                        logging.warning(f"SS (Full Base64): Port not found in server_info_decoded: {server_info_decoded}. Using default port 0.")
-                        port = 0
-                else:
-                    logging.error(f"SS: Decoded string '{decoded_str}' from full Base64 is not in 'auth@server:port' format.")
-                    return ConfigParams(protocol=common.get("protocol", "ss"), address="", port=0, tag=common.get("tag", "PARSE_ERROR_SS_MALFORMED_B64"))
-        except (base64.binascii.Error, UnicodeDecodeError) as e:
-            logging.error(f"SS: Base64 decoding error for '{main_part[:50]}...': {e}")
-            return ConfigParams(protocol=common.get("protocol", "ss"), address="", port=0, tag=common.get("tag", "PARSE_ERROR_SS_B64DEC"))
+                            proc.wait(timeout=2)
+                        except subprocess.TimeoutExpired:
+                            print(f"  WARNING: process '{name}' did not exit after kill.")
+            else:
+                self._terminate_pid(int(proc), timeout)
         except Exception as e:
-            logging.error(f"SS: Unexpected error parsing shadowsocks config '{config[:50]}...': {e}")
-            return ConfigParams(protocol=common.get("protocol", "ss"), address="", port=0, tag=common.get("tag", "PARSE_ERROR_SS_UNEXPECTED"))
-        plugin_params = {}
-        if "?" in config:
-            query_str = config.split("?", 1)[1].split("#", 1)[0]
-            plugin_params = parse_query_params(query_str)
-        final_params = {
-            **common,
-            "ss_method": ss_method,
-            "ss_password": ss_password,
-            "address": address,
-            "port": port,
-            "security": "none",
-        }
-        return ConfigParams(**final_params)
-    def parse_query_params(query: str) -> Dict[str, str]:
-        params = {}
-        for pair in query.split("&"):
-            if "=" in pair:
-                key, value = pair.split("=", 1)
-                params[key] = urllib.parse.unquote(value)
-        return params
-    conifg=urllib.parse.unquote(conifg)
-    dict_conf=parse_configs_by_get(conifg)
-    print("the cv is"+ str(cv))
-    LOCAL_HOST = loopback_ip(cv)
-    DEFAULT_PORT = 443
-    DEFAULT_SECURITY = "auto"
-    DEFAULT_LEVEL = 8
-    DEFAULT_NETWORK = "tcp"
-    TLS = "tls"
-    REALITY = "reality"
-    HTTP = "http"
+            print(f"  ERROR stopping process '{name}': {e}")
+        return True
+
+    def stop_all(self):
+        """Stop every tracked process."""
+        with self.lock:
+            names = list(self.active_processes.keys())
+        if not names:
+            return
+        print(f"Stopping {len(names)} tracked process(es)...")
+        for name in names:
+            self.stop_process(name)
+        print("Finished stopping all tracked processes.")
+
+process_manager = ProcessManager()
+class UnsupportedConfig(Exception):
+    """Config uses a protocol/transport/feature that sing-box cannot dial."""
+
+
+_SINGBOX_TLS_FINGERPRINTS = {
+    "chrome", "firefox", "edge", "safari", "360", "qq", "ios", "android",
+    "random", "randomized",
+}
+_SINGBOX_LOG_LEVELS = {
+    "trace": "trace", "debug": "debug", "info": "info",
+    "warning": "warn", "warn": "warn", "error": "error",
+    "fatal": "fatal", "panic": "panic", "none": "error",
+}
+_SINGBOX_SS_METHOD_ALIASES = {
+    "chacha20-poly1305": "chacha20-ietf-poly1305",
+    "xchacha20-poly1305": "xchacha20-ietf-poly1305",
+    "chacha20": "chacha20-ietf",
+    "xchacha20": "xchacha20-ietf",
+}
+
+
+def _load_core_settings() -> dict:
     try:
-        with open(CONF_PATH,"r") as f:
-            file=json.load(f)
-        core=file['core']
-        warp_sets = file['warp_on_warp']
-        fragment_sets=core["fragment"]
-        fake_host_sets =core["fake_host"]
-        mux_sets= core["mux"]
-        dns_sets = core["dns"]
-        routing_sets = core["routing_rules"]
-        inbound_ports = core["inbound_ports"]
-        PACKETS=fragment_sets["packets"]
-        LENGTH=fragment_sets["length"]
-        INTERVAL=fragment_sets["interval"]
-        FAKEHOST_ENABLE= fake_host_sets["enabled"]
-        HOST1_DOMAIN=fake_host_sets["domain"]
-        HOST2_DOMAIN=HOST1_DOMAIN
-        MUX_ENABLE= mux_sets["enabled"]
-        CONCURRENCY=mux_sets["concurrency"]
-        FRAGMENT= fragment_sets["enabled"]
-        IS_WARP_ON_WARP= warp_sets["enabled"]
-        WARPONWARP=urllib.parse.unquote(warp_sets["config_url"])
-        ENABLELOCALDNS = dns_sets["enabled"]
-        ENABLEFAKEDNS = dns_sets["fake_dns_enabled"]
-        LOCALDNSPORT = dns_sets["local_port"]
-        ALLOWINCREASE = core["allow_insecure_tls"]
-        DOMAINSTRATEGY = core["domain_strategy"]
-        CUSTOMRULES_PROXY = routing_sets["proxy"].split(",")
-        CUSTOMRULES_DIRECT = routing_sets["direct"].split(",")
-        CUSTOMRULES_BLOCKED = routing_sets["block"].split(",")
-        SOCKS5 = inbound_ports["socks"]
-        HTTP5 = inbound_ports["http"]
-        REMOTEDNS = dns_sets["remote_server"]
-        DOMESTICDNS = dns_sets["domestic_server"]
-        LOGLEVEL = core["log_level"]
-        SNIFFING = core["sniffing_enabled"]
-    except Exception as E:
-        print(E)
-    is_warp=False
-    class V2rayConfig:
-        def __init__(self, remarks: Optional[str] = None, stats: Optional[Any] = None, log: 'LogBean' = None,
-                    policy: Optional['PolicyBean'] = None, inbounds: List['InboundBean'] = None,
-                    outbounds: List['OutboundBean'] = None, dns: 'DnsBean' = None, routing: 'RoutingBean' = None,
-                    api: Optional[Any] = None, transport: Optional[Any] = None, reverse: Optional[Any] = None,
-                    fakedns: Optional[Any] = None, browserForwarder: Optional[Any] = None,
-                    observatory: Optional[Any] = None, burstObservatory: Optional[Any] = None):
-            self.remarks = remarks
-            self.stats = stats
-            self.log = log
-            self.policy = policy
-            self.inbounds = inbounds if inbounds is not None else None
-            self.outbounds = outbounds if outbounds is not None else None
-            self.dns = dns
-            self.routing = routing
-            self.api = api
-            self.transport = transport
-            self.reverse = reverse
-            self.fakedns = fakedns
-            self.browserForwarder = browserForwarder
-            self.observatory = observatory
-            self.burstObservatory = burstObservatory
-        class LogBean:
-            def __init__(self, access: str, error: str, loglevel: Optional[str] = None, dnsLog: Optional[bool] = None):
-                self.access = access
-                self.error = error
-                self.loglevel = loglevel
-                self.dnsLog = dnsLog
-        class InboundBean:
-            def __init__(self, tag: str, port: int, protocol: str, listen: Optional[str] = None, settings: Optional[Any] = None,
-                        sniffing: Optional['V2rayConfig.InboundBean.SniffingBean'] = None, streamSettings: Optional[Any] = None, allocate: Optional[Any] = None):
-                self.tag = tag
-                self.port = port
-                self.protocol = protocol
-                self.listen = listen
-                self.settings = settings
-                self.sniffing = sniffing
-                self.streamSettings = streamSettings
-                self.allocate = allocate
-            class InSettingsBean:
-                def __init__(self, auth: Optional[str] = None, udp: Optional[bool] = None,allowTransparent: Optional[bool] = None, userLevel: Optional[int] = None,
-                            address: Optional[str] = None, port: Optional[int] = None, network: Optional[str] = None):
-                    self.auth = auth
-                    self.udp = udp
-                    self.userLevel = userLevel
-                    self.address = address
-                    self.port = port
-                    self.network = network
-                    self.allowTransparent=allowTransparent
-            class SniffingBean:
-                def __init__(self, enabled: bool, destOverride: List[str], metadataOnly: Optional[bool] = None, routeOnly: Optional[bool] = None):
-                    self.enabled = enabled
-                    self.destOverride = destOverride
-                    self.metadataOnly = metadataOnly
-                    self.routeOnly = routeOnly
-        @dataclass
-        class OutboundBean:
-            def __init__(self, tag: str = "proxy", protocol: str = "", settings: Optional['V2rayConfig.OutboundBean.OutSettingsBean'] = None,
-                        streamSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean'] = None, proxySettings: Optional[Any] = None,
-                        sendThrough: Optional[str] = None, mux: 'V2rayConfig.OutboundBean.MuxBean' = None):
-                self.tag = tag
-                self.protocol = protocol
-                self.settings = settings
-                self.streamSettings = streamSettings
-                self.proxySettings = proxySettings
-                self.sendThrough = sendThrough
-                self.mux = mux if mux is not None else self.MuxBean(False)
-            class BeforeFrgSettings:
-                def __init__(self,tag:Optional[str] = None,protocol:Optional[str]="freedom",settings:Optional['V2rayConfig.OutboundBean.OutSettingsBean.FragmentBean']=None,streamSettings:Optional['V2rayConfig.OutboundBean.StreamSettingsBean'] = None) :
-                    self.tag=tag
-                    self.protocol=protocol
-                    self.settings=settings
-                    self.streamSettings=streamSettings
-            class OutSettingsBean:
-                def __init__(self, vnext: Optional[List['V2rayConfig.OutboundBean.OutSettingsBean.VnextBean']] = None,
-                            fragment: Optional['V2rayConfig.OutboundBean.OutSettingsBean.FragmentBean'] = None,
-                            noises: Optional[List['V2rayConfig.OutboundBean.OutSettingsBean.NoiseBean']] = None,
-                            servers: Optional[List['V2rayConfig.OutboundBean.OutSettingsBean.ServersBean']] = None,
-                            response: Optional['V2rayConfig.OutboundBean.OutSettingsBean.Response'] = None,
-                            network: Optional[str] = None, address: Optional[Any] = None, port: Optional[int] = None,
-                            domainStrategy: Optional[str] = None, redirect: Optional[str] = None, userLevel: Optional[int] = None,
-                            inboundTag: Optional[str] = None, secretKey: Optional[str] = None,
-                            peers: Optional[List['V2rayConfig.OutboundBean.OutSettingsBean.WireGuardBean']] = None,
-                            reserved: Optional[List[int]] = None, mtu: Optional[int] = None, obfsPassword: Optional[str] = None,
-                            wnoise:Optional[str]=None,wnoisecount:Optional[str]=None,keepAlive:Optional[int]= None,wnoisedelay:Optional[str]=None,wpayloadsize:Optional[str]=None):
-                    self.vnext = vnext
-                    self.fragment = fragment
-                    self.noises = noises
-                    self.servers = servers
-                    self.response = response
-                    self.network = network
-                    self.address = address
-                    self.port = port
-                    self.domainStrategy = domainStrategy
-                    self.redirect = redirect
-                    self.userLevel = userLevel
-                    self.inboundTag = inboundTag
-                    self.secretKey = secretKey
-                    self.peers = peers
-                    self.reserved = reserved
-                    self.mtu = mtu
-                    self.obfsPassword = obfsPassword
-                    self.wnoise=wnoise
-                    self.wnoisecount=wnoisecount
-                    self.wnoisedelay=wnoisedelay
-                    self.wpayloadsize=wpayloadsize
-                    self.keepAlive=keepAlive
-                class VnextBean:
-                    def __init__(self, address: str = "", port: int = DEFAULT_PORT, users: List['V2rayConfig.OutboundBean.OutSettingsBean.VnextBean.UsersBean'] = None):
-                        self.address = address
-                        self.port = port
-                        self.users = users if users is not None else None
-                    class UsersBean:
-                        def __init__(self, id: str = "", alterId: Optional[int] = None, security: str = DEFAULT_SECURITY,
-                                    level: int = DEFAULT_LEVEL, encryption: str = "", flow: str = ""):
-                            self.id = id
-                            self.alterId = alterId
-                            self.security = security
-                            self.level = level
-                            self.encryption = encryption
-                            self.flow = flow
-                class FragmentBean:
-                    def __init__(self, packets: Optional[str] = PACKETS, length: Optional[str] = LENGTH, interval: Optional[str] = INTERVAL,host1_domain: Optional[str] = None,host2_domain: Optional[str] = None,):
-                        self.packets = packets
-                        self.length = length
-                        self.interval = interval
-                        self.host1_domain = host1_domain
-                        self.host2_domain = host2_domain
-                class NoiseBean:
-                    def __init__(self, type: Optional[str] = None, packet: Optional[str] = None, delay: Optional[str] = None):
-                        self.type = type
-                        self.packet = packet
-                        self.delay = delay
-                class ServersBean:
-                    def __init__(self, address: str = "", method: Optional[str] = None, ota: bool = False,
-                                password: Optional[str] = None, port: int = DEFAULT_PORT, level: int = DEFAULT_LEVEL,
-                                email: Optional[str] = None, flow: Optional[str] = None, ivCheck: Optional[bool] = None,
-                                users: Optional[List['V2rayConfig.OutboundBean.OutSettingsBean.ServersBean.SocksUsersBean']] = None):
-                        self.address = address
-                        self.method = method if users is  None else "chacha20-poly1305"
-                        self.ota = ota
-                        self.password = password
-                        self.port = port
-                        self.level = level
-                        self.email = email
-                        self.flow = flow
-                        self.ivCheck = ivCheck
-                        self.users = users if users is not None else None
-                    class SocksUsersBean:
-                        def __init__(self, user: str = "", passw: str = "", level: int = DEFAULT_LEVEL):
-                            self.user = user
-                            self.passw = passw
-                            self.level = level
-                class Response:
-                    def __init__(self, type: str):
-                        self.type = type
-                class WireGuardBean:
-                    def __init__(self, keepAlvie:int=None,publicKey: str = "", endpoint: str = ""):
-                        self.publicKey = publicKey
-                        self.endpoint = endpoint
-                        self.keepAlvie=keepAlvie
-            class StreamSettingsBean:
-                def __init__(self, network: str = DEFAULT_NETWORK, security: str = "", tcpSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.TcpSettingsBean'] = None,
-                            kcpSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.KcpSettingsBean'] = None,
-                            wsSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.WsSettingsBean'] = None,
-                            httpupgradeSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.HttpupgradeSettingsBean'] = None,
-                            xhttpSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.XhttpSettingsBean']= None,
-                            splithttpSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.SplithttpSettingsBean'] = None,
-                            httpSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.HttpSettingsBean'] = None,
-                            tlsSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.TlsSettingsBean'] = None,
-                            quicSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.QuicSettingBean'] = None,
-                            realitySettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.TlsSettingsBean'] = None,
-                            grpcSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.GrpcSettingsBean'] = None,
-                            hy2steriaSettings: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.Hy2steriaSettingsBean'] = None,
-                            dsSettings: Optional[Any] = None, sockopt: Optional['V2rayConfig.OutboundBean.StreamSettingsBean.SockoptBean'] = None):
-                    self.network = network
-                    self.security = security
-                    self.tcpSettings = tcpSettings
-                    self.kcpSettings = kcpSettings
-                    self.wsSettings = wsSettings
-                    self.httpupgradeSettings = httpupgradeSettings
-                    self.splithttpSettings = splithttpSettings
-                    self.httpSettings = httpSettings
-                    self.tlsSettings = tlsSettings
-                    self.quicSettings = quicSettings
-                    self.realitySettings = realitySettings
-                    self.grpcSettings = grpcSettings
-                    self.hy2steriaSettings = hy2steriaSettings
-                    self.dsSettings = dsSettings
-                    self.sockopt = sockopt
-                # ... (Nested classes for TcpSettingsBean, KcpSettingsBean, etc.  -  See below for these) ...
-                def populateTransportSettings(self, transport: str, headerType: Optional[str], host: Optional[str], path: Optional[str], seed: Optional[str],
-                                            quicSecurity: Optional[str], key: Optional[str], mode: Optional[str], serviceName: Optional[str],
-                                            authority: Optional[str]) -> str:
-                    sni = ""
-                    self.network = transport
-                    # ... (Implementation for transport settings - see below)
-                    return sni
-                def populateTlsSettings(self, streamSecurity: str, allowInsecure: bool, sni: str, fingerprint: Optional[str], alpns: Optional[str],
-                                    publicKey: Optional[str], shortId: Optional[str], spiderX: Optional[str]):
-                    self.security = streamSecurity
-                    # ... (Implementation for TLS settings - see below)
-            class MuxBean:
-                def __init__(self, enabled: bool, concurrency: int = 8, xudpConcurrency: int = None, xudpProxyUDP443: str = None):
-                    self.enabled = enabled
-                    self.concurrency = concurrency
-                    self.xudpConcurrency = xudpConcurrency
-                    self.xudpProxyUDP443 = xudpProxyUDP443
-            class HeadersBean:
-                def __init__(self, Host: Optional[str] = None, userAgent: Optional[str] = None,
-                            acceptEncoding: Optional[str] = None, Connection: Optional[str] = None,
-                            Pragma: Optional[str] = None, Host_single: str = ""):  #Added Host_single for WsSettingsBean compatibility
-                    self.Host = Host if Host is not None else None
-                    self.userAgent = userAgent if userAgent is not None else None
-                    self.acceptEncoding = acceptEncoding if acceptEncoding is not None else None
-                    self.Connection = Connection if Connection is not None else None
-                    self.Pragma = Pragma
-                    self.Host_single = Host_single
-            class RequestBean:
-                def __init__(self, path: List[str] = None, headers:Optional['V2rayConfig.OutboundBean.HeadersBean'] = None, version: Optional[str] = None,
-                            method: Optional[str] = None):
-                    self.path = path if path is not None else None
-                    self.headers = headers if headers is not None else V2rayConfig.OutboundBean.HeadersBean()
-                    self.version = version
-                    self.method = method
-            class HeaderBean:
-                def __init__(self, type: str = "none", request:Optional['V2rayConfig.OutboundBean.RequestBean'] = None, response: Any = None):
-                    self.type = type
-                    self.request = request
-                    self.response = response
-            class TcpSettingsBean:
-                def __init__(self, header: Optional['V2rayConfig.OutboundBean.HeaderBean'] = None, acceptProxyProtocol: Optional[bool] = None):
-                    self.header = header if header is not None else V2rayConfig.OutboundBean.HeaderBean()
-                    self.acceptProxyProtocol = acceptProxyProtocol
-            class KcpSettingsBean:
-                def __init__(self, mtu: int = 1350, tti: int = 50, uplinkCapacity: int = 12, downlinkCapacity: int = 100,
-                            congestion: bool = False, readBufferSize: int = 1, writeBufferSize: int = 1,
-                            header: Optional['V2rayConfig.OutboundBean.HeaderBean'] = None, seed: Optional[str] = None):
-                    self.mtu = mtu
-                    self.tti = tti
-                    self.uplinkCapacity = uplinkCapacity
-                    self.downlinkCapacity = downlinkCapacity
-                    self.congestion = congestion
-                    self.readBufferSize = readBufferSize
-                    self.writeBufferSize = writeBufferSize
-                    self.header = header if header is not None else V2rayConfig.OutboundBean.HeaderBean(type="none")
-                    self.seed = seed
-            class WsSettingsBean:
-                def __init__(self, path: str = "", headers: Optional['V2rayConfig.OutboundBean.HeadersBean'] = None, maxEarlyData: Optional[int] = None,
-                            useBrowserForwarding: Optional[bool] = None, acceptProxyProtocol: Optional[bool] = None,host: Optional[str] = None,):
-                    self.path = path
-                    self.headers = headers if headers is not None else V2rayConfig.OutboundBean.HeadersBean(Host_single="")
-                    self.maxEarlyData = maxEarlyData
-                    self.useBrowserForwarding = useBrowserForwarding
-                    self.acceptProxyProtocol = acceptProxyProtocol
-                    self.host = host
-            class HttpupgradeSettingsBean:
-                def __init__(self, path: str = "", host: str = "", acceptProxyProtocol: Optional[bool] = None):
-                    self.path = path
-                    self.host = host
-                    self.acceptProxyProtocol = acceptProxyProtocol
-            class XhttpSettingsBean:
-                def __init__(self,path: Optional[str] = None,host: Optional[str] = None,mode: Optional[str] = None,extra: Optional[Any] = None):
-                    self.path = path
-                    self.host = host
-                    self.mode = mode
-            class SplithttpSettingsBean:
-                def __init__(self, path: str = "", host: str = "", maxUploadSize: Optional[int] = None,
-                            maxConcurrentUploads: Optional[int] = None):
-                    self.path = path
-                    self.host = host
-                    self.maxUploadSize = maxUploadSize
-                    self.maxConcurrentUploads = maxConcurrentUploads
-            class HttpSettingsBean:
-                def __init__(self, host: List[str] = None, path: str = ""):
-                    self.host = host if host is not None else None
-                    self.path = path
-            class SockoptBean:
-                def __init__(self, TcpNoDelay: Optional[bool] = None, tcpKeepAliveIdle: Optional[int] = None,
-                            tcpFastOpen: Optional[bool] = None, tproxy: Optional[str] = None, mark: Optional[int] = None,
-                            dialerProxy: Optional[str] = None):
-                    self.TcpNoDelay = TcpNoDelay
-                    self.tcpKeepAliveIdle = tcpKeepAliveIdle
-                    self.tcpFastOpen = tcpFastOpen
-                    self.tproxy = tproxy
-                    self.mark = mark
-                    self.dialerProxy = dialerProxy
-            class TlsSettingsBean:
-                def __init__(self, allowInsecure: bool = False, serverName: str = "", alpn: Optional[List[str]] = None,
-                            minVersion: Optional[str] = None, maxVersion: Optional[str] = None,
-                            preferServerCipherSuites: Optional[bool] = None, cipherSuites: Optional[str] = None,
-                            fingerprint: Optional[str] = None, certificates: Optional[List[Any]] = None,
-                            disableSystemRoot: Optional[bool] = None, enableSessionResumption: Optional[bool] = None,
-                            show: bool = False, publicKey: Optional[str] = None, shortId: Optional[str] = None,
-                            spiderX: Optional[str] = None):
-                    self.allowInsecure = allowInsecure
-                    self.serverName = serverName
-                    self.alpn = alpn
-                    self.minVersion = minVersion
-                    self.maxVersion = maxVersion
-                    self.preferServerCipherSuites = preferServerCipherSuites
-                    self.cipherSuites = cipherSuites
-                    self.fingerprint = fingerprint
-                    self.certificates = certificates
-                    self.disableSystemRoot = disableSystemRoot
-                    self.enableSessionResumption = enableSessionResumption
-                    self.show = show
-                    self.publicKey = publicKey
-                    self.shortId = shortId
-                    self.spiderX = spiderX
-            class QuicSettingBean:
-                def __init__(self, security: str = "none", key: str = "", header: Optional['V2rayConfig.OutboundBean.HeaderBean'] = None):
-                    self.security = security
-                    self.key = key
-                    self.header = header if header is not None else V2rayConfig.OutboundBean.HeaderBean(type="none")
-            class GrpcSettingsBean:
-                def __init__(self, serviceName: str = "", authority: Optional[str] = None, multiMode: Optional[bool] = None,
-                            idle_timeout: Optional[int] = None, health_check_timeout: Optional[int] = None):
-                    self.serviceName = serviceName
-                    self.authority = authority
-                    self.multiMode = multiMode
-                    self.idle_timeout = idle_timeout
-                    self.health_check_timeout = health_check_timeout
-            class Hy2CongestionBean:
-                def __init__(self, type: Optional[str] = "bbr", up_mbps: Optional[int] = None, down_mbps: Optional[int] = None):
-                    self.type = type
-                    self.up_mbps = up_mbps
-                    self.down_mbps = down_mbps
-            class Hy2steriaSettingsBean:
-                def __init__(self, password: Optional[str] = None, use_udp_extension: Optional[bool] = True,
-                            congestion: Optional['V2rayConfig.OutboundBean.Hy2CongestionBean'] = None):
-                    self.password = password
-                    self.use_udp_extension = use_udp_extension
-                    self.congestion = congestion
-            def split_string_to_list(s: str) -> List[str]:
-                return [item.strip() for item in s.split(',') if item.strip()]
-            def populate_transport_settings(transport: str, headerType: Optional[str], host: Optional[str], path: Optional[str],
-                                            seed: Optional[str], quicSecurity: Optional[str], key: Optional[str],
-                                            mode: Optional[str], serviceName: Optional[str], authority: Optional[str]) -> str:
-                network = transport
-                sni = ""
-                if network == "tcp":
-                    tcpSetting = V2rayConfig.OutboundBean.TcpSettingsBean()
-                    if headerType == HTTP:
-                        tcpSetting.header.type = HTTP
-                        if host or path:
-                            requestObj = V2rayConfig.OutboundBean.RequestBean()
-                            requestObj.headers.Host = V2rayConfig.OutboundBean.split_string_to_list(host or "")
-                            requestObj.path = V2rayConfig.OutboundBean.split_string_to_list(path or "")
-                            tcpSetting.header.request = requestObj
-                            sni = requestObj.headers.Host[0] if requestObj.headers.Host else sni
-                    else:
-                        tcpSetting.header.type = "none"
-                        sni = host or ""
-                    tcpSettings = tcpSetting # Assuming tcpSettings is a global variable
-                elif network == "kcp":
-                    kcpsetting = V2rayConfig.OutboundBean.KcpSettingsBean()
-                    kcpsetting.header.type = headerType or "none"
-                    kcpsetting.seed = seed
-                    kcpSettings = kcpsetting
-                elif network == "ws":
-                    wssetting = V2rayConfig.OutboundBean.WsSettingsBean()
-                    wssetting.headers.Host_single = host or ""
-                    sni = wssetting.headers.Host_single
-                    wssetting.path = path or "/"
-                    wsSettings = wssetting
-                elif network == "httpupgrade":
-                    httpupgradeSetting = V2rayConfig.OutboundBean.HttpupgradeSettingsBean()
-                    httpupgradeSetting.host = host or ""
-                    sni = httpupgradeSetting.host
-                    httpupgradeSetting.path = path or "/"
-                    httpupgradeSettings = httpupgradeSetting
-                elif network == "xhttp":
-                    xhttpSetting = V2rayConfig.OutboundBean.XhttpSettingsBean()
-                    xhttpSetting.host = host or ""
-                    sni = xhttpSetting.host
-                    xhttpSetting.path = path if path else "/"
-                    xhttpSettings = xhttpSetting
-                elif network == "splithttp":
-                    splithttpSetting = V2rayConfig.OutboundBean.SplithttpSettingsBean()
-                    splithttpSetting.host = host or ""
-                    sni = splithttpSetting.host
-                    splithttpSetting.path = path or "/"
-                    splithttpSettings = splithttpSetting # Assuming splithttpSettings is a global variable
-                elif network in ["h2", "http"]:
-                    network = "h2"
-                    h2Setting = V2rayConfig.OutboundBean.HttpSettingsBean()
-                    h2Setting.host = V2rayConfig.OutboundBean.split_string_to_list(host or "")
-                    sni = h2Setting.host[0] if h2Setting.host else sni
-                    h2Setting.path = path or "/"
-                    httpSettings = h2Setting # Assuming httpSettings is a global variable
-                elif network == "quic":
-                    quicsetting =V2rayConfig.OutboundBean.QuicSettingBean()
-                    quicsetting.security = quicSecurity or "none"
-                    quicsetting.key = key or ""
-                    quicsetting.header.type = headerType or "none"
-                    quicSettings = quicsetting # Assuming quicSettings is a global variable
-                elif network == "grpc":
-                    grpcSetting = V2rayConfig.OutboundBean.GrpcSettingsBean()
-                    grpcSetting.multiMode = mode == False
-                    grpcSetting.serviceName = serviceName or ""
-                    grpcSetting.authority = authority or ""
-                    grpcSetting.idle_timeout = 60
-                    grpcSetting.health_check_timeout = 20
-                    sni = authority or ""
-                    grpcSettings = grpcSetting # Assuming grpcSettings is a global variable
-                return sni
-            def populate_tls_settings(streamSecurity: str, allowInsecure: bool, sni: str, fingerprint: Optional[str],
-                                    alpns: Optional[str], publicKey: Optional[str], shortId: Optional[str],
-                                    spiderX: Optional[str]):
-                security = streamSecurity
-                tlsSetting = V2rayConfig.OutboundBean.TlsSettingsBean(
-                    allowInsecure=allowInsecure,
-                    serverName=sni,
-                    fingerprint=fingerprint,
-                    alpn=V2rayConfig.OutboundBean.split_string_to_list(alpns or "") if alpns else None,
-                    publicKey=publicKey,
-                    shortId=shortId,
-                    spiderX=spiderX
-                )
-                if security == TLS:
-                    tlsSettings = tlsSetting
-                    realitySettings = None
-                elif security == REALITY:
-                    tlsSettings = None
-                    realitySettings = tlsSetting
-        class DnsBean:
-            def __init__(self, servers: Optional[List[Any]] = None, hosts: Optional[Dict[str, Any]] = None,
-                        clientIp: Optional[str] = None, disableCache: Optional[bool] = None,
-                        queryStrategy: Optional[str] = None, tag: Optional[str] = None,fakedns:Optional[list]=None):
-                self.servers = servers
-                self.hosts = hosts
-                self.fakedns = fakedns
-                self.clientIp = clientIp
-                self.disableCache = disableCache
-                self.queryStrategy = queryStrategy
-                self.tag = tag
-            class ServersBean:
-                def __init__(self, address: str = "", port: Optional[int] = None, domains: Optional[List[str]] = None,
-                            expectIPs: Optional[List[str]] = None, clientIp: Optional[str] = None):
-                    self.address = address
-                    self.port = port
-                    self.domains = domains
-                    self.expectIPs = expectIPs
-                    self.clientIp = clientIp
-        class RoutingBean:
-            def __init__(self, domainStrategy: str, domainMatcher: Optional[str] = None,
-                        rules: List['V2rayConfig.RoutingBean.RulesBean'] = None, balancers: Optional[List[Any]] = None):
-                self.domainStrategy = domainStrategy
-                self.domainMatcher = domainMatcher
-                self.rules = rules if rules is not None else None
-                self.balancers = balancers
-            class RulesBean:
-                def __init__(self, type: str = "field", ip: Optional[List[str]] = None, domain: Optional[List[str]] = None,
-                            outboundTag: str = "", balancerTag: Optional[str] = None, port: Optional[str] = None,
-                            sourcePort: Optional[str] = None, network: Optional[str] = None, source: Optional[List[str]] = None,
-                            user: Optional[List[str]] = None, inboundTag: Optional[List[str]] = None,
-                            protocol: Optional[List[str]] = None, attrs: Optional[str] = None, domainMatcher: Optional[str] = None, enabled: Optional[bool]=None,id:Optional[str]=None):
-                    self.type = type
-                    self.ip = ip
-                    self.id=id
-                    self.domain = domain
-                    self.outboundTag = outboundTag
-                    self.balancerTag = balancerTag
-                    self.port = port
-                    self.sourcePort = sourcePort
-                    self.network = network
-                    self.source = source
-                    self.user = user
-                    self.inboundTag = inboundTag
-                    self.protocol = protocol
-                    self.attrs = attrs
-                    self.domainMatcher = domainMatcher
-                    self.enabled=enabled
-        class PolicyBean:
-            def __init__(self, levels: Dict[str, 'V2rayConfig.PolicyBean.LevelBean'], system: Optional[Any] = None):
-                self.levels = levels
-                self.system = system
-            class LevelBean:
-                def __init__(self, handshake: Optional[int] = None, connIdle: Optional[int] = None,
-                            uplinkOnly: Optional[int] = None, downlinkOnly: Optional[int] = None,
-                            statsUserUplink: Optional[bool] = None, statsUserDownlink: Optional[bool] = None,
-                            bufferSize: Optional[int] = None):
-                    self.handshake = handshake
-                    self.connIdle = connIdle
-                    self.uplinkOnly = uplinkOnly
-                    self.downlinkOnly = downlinkOnly
-                    self.statsUserUplink = statsUserUplink
-                    self.statsUserDownlink = statsUserDownlink
-                    self.bufferSize = bufferSize
-        class FakednsBean:
-            def __init__(self, ipPool: str = "198.18.0.0/15", poolSize: int = 10000):
-                self.ipPool = ipPool
-                self.poolSize = poolSize
-        outbounds = []
-        class EConfigType:
-            entries = []
-        def getProxyOutbound():
-            for outbound in V2rayConfig.outbounds:
-                for it in V2rayConfig.EConfigType.entries:
-                    if outbound.protocol.lower() == it.name.lower():
-                        return outbound
-        def to_dict(self):
-            result = {}
-            for key, value in self.__dict__.items():
-                if value is not None:
-                    if isinstance(value, list):
-                        result[key] = [item.to_dict() if hasattr(item, 'to_dict') else item for item in value if item is not None]
-                    elif hasattr(value, 'to_dict'):
-                        result[key] = value.to_dict()
-                    else:
-                        result[key] = value
-            return result
-        def toPrettyPrinting(self) -> str:
-            return json.dumps(self.to_dict(), indent=4, cls=MyEncoder)
-        def __str__(self):
-            return self.toPrettyPrinting()
-    class MyEncoder(JSONEncoder):
-        def default(self, o):
-            if hasattr(o, 'to_dict'):
-                return o.to_dict()
-            return o.__dict__
-    class V2rayConfigLogBean:
-        def __init__(self, access: str, error: str, loglevel: Optional[str] = None, dnsLog: Optional[bool] = None):
-            self.access = access
-            self.error = error
-            self.loglevel = loglevel
-            self.dnsLog = dnsLog
-        def to_dict(self):
-            result = {}
-            for key, value in self.__dict__.items():
-                if value is not None:
-                    result[key] = value
-            return result
-    def remove_nulls(data):
-        if isinstance(data, dict):
-            return {k: remove_nulls(v) for k, v in data.items() if v is not None}
-        elif isinstance(data, list):
-            return [remove_nulls(item) for item in data if item is not None]
-        elif hasattr(data, '__dict__'):
-            obj_dict = data.__dict__
-            cleaned_dict = {k: remove_nulls(v) for k, v in obj_dict.items() if v is not None}
-            return cleaned_dict
-        else:
-            return data
-    def replace_accept_encoding(d):
-        if isinstance(d, dict):
-            new_dict = {}
-            for key, value in d.items():
-                if key == 'acceptEncoding':
-                    new_dict['Accept-Encoding'] = value
-                elif key == 'passw':
-                    new_dict['pass'] = value
-                else:
-                    new_dict[key] = replace_accept_encoding(value)
-            return new_dict
-        elif isinstance(d, list):
-            return [replace_accept_encoding(item) for item in d]
-        elif hasattr(d, '__dict__'):
-                obj_dict = d.__dict__
-                cleaned_dict = {itemk: replace_accept_encoding(itemk) for itemk,itemv in obj_dict.items()}
-                return cleaned_dict
-        else:
-            return d
-    ID,ADDRESS,PORT,SECURITY,ALPN,FP,SNI,SPX,HEADER_TYPE,ENCRYPTION,TYPE,MODE,FLOW,ALTERID,R_HOST,PATH,SCY,PASS,SID,METHOD,OBFS_PASSWORD,INSECURE,PORTHOPINGINTERVAL,PINSHA256,OBFS,USER,WNOISE,WNOISECOUNT,WNOISEDELAY,WPAYLOADSIZE,KEEPALIVE,MTU,ENDPOINT,RESERVED,PBK,SECERKEY,REMARKS,protocol_c=(dict_conf.id, dict_conf.address,dict_conf.port,dict_conf.security,dict_conf.alpn,dict_conf.fp,dict_conf.sni,dict_conf.spx,dict_conf.header_type,dict_conf.encryption,dict_conf.type,dict_conf.mode,dict_conf.flow,dict_conf.alter_id,dict_conf.host,dict_conf.path,dict_conf.scy,dict_conf.ss_password,dict_conf.sid,dict_conf.ss_method,dict_conf.hy2_obfs_password,dict_conf.hy2_insecure,dict_conf.hy2_hop_interval,dict_conf.hy2_pinsha256,dict_conf.hy2_obfs,dict_conf.socks_user,dict_conf.wnoise,dict_conf.wnoisecount,dict_conf.wnoisedelay,dict_conf.wpayloadsize,dict_conf.wg_keep_alive,dict_conf.wg_mtu,dict_conf.address,dict_conf.wg_reserved,dict_conf.pbk,dict_conf.wg_secret_key,dict_conf.tag,dict_conf.protocol)
-    # VLESS type=raw is plain TCP (no transport); the stream builder below
-    # has no "raw" branch, so without this the config dies with
-    # UnboundLocalError on outboundBean_Stream_tcp and is never tested.
-    if TYPE == "raw":
-        TYPE = "tcp"
-    if SECURITY=="none":
-            SECURITY=""
-    if INSECURE=="0": INSECURE=False
-    else: INSECURE=True
-    if RESERVED!="":
-        RESERVED = list(map(int, RESERVED.split(",")))
-    if MODE=="gun" and TYPE=="grpc":
-        MODE=False
-    elif MODE=="multi" and TYPE=="grpc":
-        MODE=True
-    if protocol_c=="wireguard":
-        ADDRESS=dict_conf.wg_address.split(",")
-        PBK=dict_conf.wg_public_key
-    if IS_WARP_ON_WARP:
-        warp_conf=parse_configs_by_get(WARPONWARP)
-        WNOISEON,WNOISECOUNTON,WNOISEDELAYON,WPAYLOADSIZEON,KEEPALIVEON,MTUON,SECERKEYON,ENDPOINTON,PORTON,ADDRESSON,RESERVEDON,PBKON=(warp_conf.wnoise,warp_conf.wnoisecount,warp_conf.wnoisedelay,warp_conf.wpayloadsize,warp_conf.wg_keep_alive,warp_conf.wg_mtu,warp_conf.wg_secret_key,warp_conf.address,warp_conf.port,warp_conf.wg_address.split(","),warp_conf.wg_reserved,warp_conf.wg_public_key)
-        if RESERVEDON!="":
-            RESERVEDON = list(map(int, RESERVEDON.split(",")))
-    ##################################################################################################
-    def parse_yaml_hy2():
-        yaml_hy2={
-            'server':ADDRESS+":"+str(PORT),
-            'auth':PASS,
-            'transport':{
-                'type':'udp',
-                'udp':{
-                    'hopInterval':str(PORTHOPINGINTERVAL)+'s'
-            },
-            }
-        }
-        if SECURITY=="tls":
-            tlsin={'tls':{
-                'insecure':INSECURE
-            }
-            }
-            if SNI!="":
-                tlsin.update({'sni':SNI})
-            if PINSHA256!="":
-                tlsin.update({'pinSHA256':PINSHA256})
-            yaml_hy2.update(tlsin)
-        if OBFS=="salamander":
-            obfsin={
-                'obfs':{
-                    'type':'salamander',
-                    'salamander':{
-                        'password':OBFS_PASSWORD
-                    }
-                }
-            }
-            yaml_hy2.update(obfsin)
-        nest_yaml_hy2={
-            'bandwidth':{
-                'up':'20 mbps',
-                'down':'100 mbps'
-            },
-            'quic':{
-                'initStreamReceiveWindow': 8388608,
-                'maxStreamReceiveWindow': 8388608,
-                'initConnReceiveWindow': 20971520,
-                'maxConnReceiveWindow': 20971520,
-                'maxIdleTimeout': '30s',
-                'keepAlivePeriod': '10s',
-                'disablePathMTUDiscovery': False
-            },
-            'fastOpen':True,
-            'lazy':True,
-            'socks5':{
-                'listen':LOCAL_HOST+':'+str(SOCKS5+2),
-            },
-            'http':{
-                'listen':LOCAL_HOST+':'+str(HTTP5+2)
-            }
-        }
-        yaml_hy2.update(nest_yaml_hy2)
-        return yaml_hy2
-    if conifg.startswith("hy2://") or conifg.startswith("hysteria2://"):
-        with open(hy2_path,'w') as f:
-            yaml.dump(parse_yaml_hy2(),f)
-        return parse_configs(conifg=f"socks://Og==@{LOCAL_HOST}:{str(SOCKS5+2)}#hy2",cv=cv,is_hy2=True)
+        with open(CONF_PATH, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception as e:
+        print(f"Warning: failed to read {CONF_PATH}: {e}")
+        return {}
+
+
+def _parse_query(query: str) -> Dict[str, str]:
+    params: Dict[str, str] = {}
+    for pair in (query or "").split("&"):
+        if "=" in pair:
+            key, value = pair.split("=", 1)
+            params[urllib.parse.unquote(key)] = urllib.parse.unquote(value)
+    return params
+
+
+def _split_authority(authority: str):
+    """Split 'host:port' / '[v6]:port' -> (host, port)."""
+    authority = (authority or "").strip().strip("/")
+    if authority.startswith("["):
+        host, _, rest = authority[1:].partition("]")
+        port = rest.lstrip(":")
+        return host, int(port or 0)
+    host, sep, port = authority.rpartition(":")
+    if not sep or not host:
+        raise ValueError(f"invalid host:port '{authority}'")
+    return host, int(port or 0)
+
+
+def _split_userinfo_hostport(rest: str):
+    rest = (rest or "").strip()
+    if "@" in rest:
+        userinfo, _, hostport = rest.rpartition("@")
+    else:
+        userinfo, hostport = "", rest
+    host, port = _split_authority(hostport)
+    return userinfo, host, port
+
+
+def _split_alpn(value) -> Optional[List[str]]:
+    if not value:
+        return None
+    if isinstance(value, (list, tuple)):
+        items = [str(v).strip() for v in value]
+    else:
+        items = [v.strip() for v in str(value).split(",")]
+    items = [v for v in items if v]
+    return items or None
+
+
+def _normalize_fingerprint(fp: str) -> str:
+    fp = (fp or "").strip().lower()
+    if fp in _SINGBOX_TLS_FINGERPRINTS:
+        return fp
+    if fp:
+        logging.warning(f"sing-box: unknown uTLS fingerprint '{fp}', using 'chrome'")
+    return "chrome"
+
+
+def _build_tls(security: str, params: Dict[str, Any], allow_insecure: bool,
+               fragment_enabled: bool,
+               insecure_override: Optional[bool] = None) -> Optional[dict]:
+    security = (security or "").strip().lower()
+    if security not in ("tls", "reality"):
+        return None
+    tls: Dict[str, Any] = {"enabled": True}
+    sni = str(params.get("sni") or "").strip()
+    if sni:
+        tls["server_name"] = sni
+    tls["insecure"] = bool(allow_insecure if insecure_override is None else insecure_override)
+    alpn = _split_alpn(params.get("alpn"))
+    if alpn:
+        tls["alpn"] = alpn
+    fp = str(params.get("fp") or "").strip()
+    if security == "reality":
+        pbk = str(params.get("pbk") or "").strip()
+        if not pbk:
+            raise ValueError("reality config has no public key (pbk)")
+        tls["utls"] = {"enabled": True, "fingerprint": _normalize_fingerprint(fp)}
+        reality: Dict[str, Any] = {"enabled": True, "public_key": pbk}
+        sid = str(params.get("sid") or "").strip()
+        if sid:
+            reality["short_id"] = sid
+        tls["reality"] = reality
+    elif fp:
+        tls["utls"] = {"enabled": True, "fingerprint": _normalize_fingerprint(fp)}
+    if fragment_enabled:
+        tls["fragment"] = True
+    return tls
+
+
+def _build_transport(net: str, host: Optional[str], path: Optional[str],
+                     header_type: Optional[str] = None) -> Optional[dict]:
+    net = (net or "tcp").strip().lower()
+    header_type = (header_type or "").strip().lower()
+    if net in ("tcp", "raw", ""):
+        if header_type == "http":
+            raise UnsupportedConfig("TCP HTTP header obfuscation is not supported by sing-box")
+        return None
+    if net == "ws":
+        t: Dict[str, Any] = {"type": "ws"}
+        if path:
+            t["path"] = path
+        if host:
+            t["headers"] = {"Host": host}
+        return t
+    if net == "httpupgrade":
+        t = {"type": "httpupgrade"}
+        if host:
+            t["host"] = host
+        if path:
+            t["path"] = path
+        return t
+    if net == "h2":
+        t = {"type": "http"}
+        hosts = [h.strip() for h in str(host or "").split(",") if h.strip()]
+        if hosts:
+            t["host"] = hosts
+        if path:
+            t["path"] = path
+        return t
+    if net == "grpc":
+        t = {"type": "grpc"}
+        if path:
+            t["service_name"] = path
+        return t
+    if net == "quic":
+        return {"type": "quic"}
+    if net in ("xhttp", "splithttp", "kcp"):
+        raise UnsupportedConfig(f"transport '{net}' is not supported by sing-box")
+    raise UnsupportedConfig(f"unknown transport '{net}'")
+
+
+def _apply_multiplex(outbound: dict, core: dict):
+    mux = core.get("mux") or {}
+    if not mux.get("enabled"):
+        return
+    if outbound.get("type") not in ("vless", "vmess", "trojan", "shadowsocks"):
+        return
+    if outbound.get("flow") == "xtls-rprx-vision":
+        return
+    concurrency = _parse_int(mux.get("concurrency"), 8)
+    if concurrency <= 0:
+        concurrency = 8
+    multiplex: Dict[str, Any] = {"enabled": True, "protocol": "smux"}
+    multiplex["max_streams"] = concurrency
+    outbound["multiplex"] = multiplex
+
+
+def _parse_bool(value: Any, default: bool = False) -> bool:
+    if value is None:
+        return default
+    if isinstance(value, bool):
+        return value
+    return str(value).strip().lower() in ("1", "true", "yes", "on")
+
+
+def _parse_int(value: Any, default: int = 0) -> int:
     try:
-            ALPN=ALPN.split(",")
+        return int(str(value).strip())
+    except (TypeError, ValueError):
+        return default
+
+
+def _looks_like_ip_or_cidr(value: str) -> bool:
+    try:
+        ipaddress.ip_network(value, strict=False)
+        return True
+    except ValueError:
+        return False
+
+
+def _normalize_cidr(value: str) -> str:
+    try:
+        return str(ipaddress.ip_network(value, strict=False))
+    except ValueError:
+        return value
+
+
+def _build_route_rules(routing_rules: dict) -> List[dict]:
+    """Map config.json routing_rules (Xray-style lists) to sing-box route rules."""
+    rules: List[dict] = []
+    for section in ("proxy", "direct", "block"):
+        entries = [e.strip() for e in str(routing_rules.get(section) or "").split(",") if e.strip()]
+        if not entries:
+            continue
+        domains: List[str] = []
+        suffixes: List[str] = []
+        keywords: List[str] = []
+        regexes: List[str] = []
+        ip_cidrs: List[str] = []
+        for entry in entries:
+            low = entry.lower()
+            if low.startswith(("geosite:", "geoip:", "ext:")):
+                # geosite/geoip databases were removed from sing-box in 1.12.
+                logging.warning(f"sing-box: routing rule '{entry}' is not supported, skipped")
+                continue
+            if low.startswith("domain:"):
+                suffix = entry.split(":", 1)[1].strip()
+                if suffix:
+                    suffixes.append(suffix)
+            elif low.startswith("full:"):
+                domain = entry.split(":", 1)[1].strip()
+                if domain:
+                    domains.append(domain)
+            elif low.startswith("keyword:"):
+                kw = entry.split(":", 1)[1].strip()
+                if kw:
+                    keywords.append(kw)
+            elif low.startswith("regexp:"):
+                rx = entry.split(":", 1)[1].strip()
+                if rx:
+                    regexes.append(rx)
+            elif low.startswith("ip:"):
+                ip_cidrs.append(_normalize_cidr(entry.split(":", 1)[1].strip()))
+            elif _looks_like_ip_or_cidr(entry):
+                ip_cidrs.append(_normalize_cidr(entry))
+            else:
+                suffixes.append(entry)
+        rule: Dict[str, Any] = {}
+        if domains:
+            rule["domain"] = domains
+        if suffixes:
+            rule["domain_suffix"] = suffixes
+        if keywords:
+            rule["domain_keyword"] = keywords
+        if regexes:
+            rule["domain_regex"] = regexes
+        if ip_cidrs:
+            rule["ip_cidr"] = ip_cidrs
+        if rule:
+            rule["outbound"] = section
+            rules.append(rule)
+    return rules
+
+
+def _parse_wireguard_endpoint(url: str, tag: str) -> dict:
+    """Build a sing-box 1.11+ WireGuard endpoint from a wireguard:// link."""
+    s = (url or "").strip()
+    if "://" not in s:
+        raise ValueError("invalid wireguard link")
+    body, _, query = s.split("://", 1)[1].split("#", 1)[0].partition("?")
+    params = _parse_query(query)
+    userinfo, host, port = _split_userinfo_hostport(body)
+    private_key = userinfo.strip()
+    public_key = str(params.get("publickey") or "").strip()
+    local_address = [a.strip() for a in str(params.get("address") or "").split(",") if a.strip()]
+    if not private_key:
+        raise ValueError("wireguard link has no private key")
+    if not public_key:
+        raise ValueError("wireguard link has no publickey")
+    if not local_address:
+        raise ValueError("wireguard link has no address")
+    peer_address, peer_port = host, port
+    endpoint_param = str(params.get("endpoint") or "").strip()
+    if endpoint_param:
+        if endpoint_param.startswith("[") or ":" in endpoint_param:
+            peer_address, peer_port = _split_authority(endpoint_param)
+        else:
+            peer_address = endpoint_param
+    if not peer_address or peer_port <= 0:
+        raise ValueError("wireguard link has no valid peer endpoint")
+    peer: Dict[str, Any] = {
+        "address": peer_address,
+        "port": peer_port,
+        "public_key": public_key,
+        "allowed_ips": ["0.0.0.0/0", "::/0"],
+    }
+    reserved_raw = str(params.get("reserved") or "").strip()
+    if reserved_raw:
+        try:
+            reserved = [int(x) for x in reserved_raw.split(",") if x.strip() != ""]
+            if reserved:
+                peer["reserved"] = reserved
+        except ValueError:
+            logging.warning(f"wireguard: invalid reserved '{reserved_raw}', ignored")
+    keepalive = _parse_int(params.get("keepalive"), 5)
+    if keepalive > 0:
+        peer["persistent_keepalive_interval"] = keepalive
+    endpoint: Dict[str, Any] = {
+        "type": "wireguard",
+        "tag": tag,
+        "address": local_address,
+        "private_key": private_key,
+        "peers": [peer],
+    }
+    mtu = _parse_int(params.get("mtu"), 0)
+    if mtu > 0:
+        endpoint["mtu"] = mtu
+    return endpoint
+
+
+def _decode_ss_userinfo(auth: str):
+    """Decode SIP002 base64 'method:password' (or plain method:password)."""
+    auth = (auth or "").strip()
+    raw = urllib.parse.unquote(auth)
+    if ":" in raw:
+        method, _, password = raw.partition(":")
+        return method.strip(), password
+    decoded = None
+    try:
+        decoded = _b64decode_padded(auth).decode("utf-8")
     except Exception:
-            pass
-    logBean = V2rayConfigLogBean("", "",LOGLEVEL)  # Make sure to adjust the imports for these
-    inboundBean = V2rayConfig.InboundBean(tag="socks", port=SOCKS5, protocol="socks",listen=LOCAL_HOST, sniffing=V2rayConfig.InboundBean.SniffingBean(False, [],routeOnly=False),settings=V2rayConfig.InboundBean.InSettingsBean(auth="noauth",udp=True,allowTransparent=False))
-    inboundBean2=V2rayConfig.InboundBean(tag="http", listen=LOCAL_HOST,port=HTTP5, protocol="http",settings=V2rayConfig.InboundBean.InSettingsBean(userLevel=8))
-    sniff_list=[]
-    sniff_enable=False
-    if SNIFFING:
-        sniff_list+=["http","tls"]
-        sniff_enable=True
-    if ENABLELOCALDNS:
-        if ENABLEFAKEDNS:
-            inboundBean = V2rayConfig.InboundBean(tag="socks", port=SOCKS5, protocol="socks",listen=LOCAL_HOST, sniffing=V2rayConfig.InboundBean.SniffingBean(True, sniff_list+["fakedns"],routeOnly=False),settings=V2rayConfig.InboundBean.InSettingsBean(auth="noauth",udp=True,allowTransparent=False))
-            inboundBean3=V2rayConfig.InboundBean(listen=LOCAL_HOST,port=LOCALDNSPORT,protocol="dokodemo-door",settings=V2rayConfig.InboundBean.InSettingsBean(address="8.8.8.8", network="tcp,udp", port=53), tag="dns-in")
-        else:
-            inboundBean = V2rayConfig.InboundBean(tag="socks", port=SOCKS5, protocol="socks",listen=LOCAL_HOST, sniffing=V2rayConfig.InboundBean.SniffingBean(sniff_enable,sniff_list,routeOnly=False),settings=V2rayConfig.InboundBean.InSettingsBean(auth="noauth",udp=True,allowTransparent=False))
-            inboundBean3=V2rayConfig.InboundBean(listen=LOCAL_HOST,port=LOCALDNSPORT,protocol="dokodemo-door",settings=V2rayConfig.InboundBean.InSettingsBean(address="8.8.8.8", network="tcp,udp", port=53), tag="dns-in")
-    outboundBean=""
-    if IS_WARP_ON_WARP:
-        outboundBeanwow = V2rayConfig.OutboundBean(tag="warp-out", protocol="wireguard",settings=V2rayConfig.OutboundBean.OutSettingsBean(address=ADDRESSON, mtu=MTUON,reserved=RESERVEDON,secretKey=SECERKEYON,wnoise=WNOISEON,wnoisecount=WNOISECOUNTON,wnoisedelay=WNOISEDELAYON,wpayloadsize=WPAYLOADSIZEON,keepAlive=KEEPALIVEON,peers=[V2rayConfig.OutboundBean.OutSettingsBean.WireGuardBean(endpoint=ENDPOINTON+":"+str(PORTON) ,publicKey=PBKON)]),streamSettings=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security="",sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="proxy")))
-    rulesBean=[]
-    domainrule=[]
-    iprule=[]
-    domaindirectdns=[]
-    hostdomains={"domain:googleapis.cn":"googleapis.com"}
-    if CUSTOMRULES_PROXY[0]!="":
-        for i in CUSTOMRULES_PROXY:
-            found_num=any(ch.isdigit() for ch in i)
-            if not found_num and not "geoip" in i:
-                domainrule.append(i)
-            else:
-                iprule.append(i)
-        if domainrule!=[]:
-            rulesBean.append(V2rayConfig.RoutingBean.RulesBean(type="field",domain=domainrule,outboundTag="proxy",enabled=True))
-        if iprule!=[]:
-            rulesBean.append(V2rayConfig.RoutingBean.RulesBean(type="field",ip=iprule,outboundTag="proxy",enabled=True))
-        domainrule=[]
-        iprule=[]
-    if CUSTOMRULES_DIRECT[0]!="":
-        for i in CUSTOMRULES_DIRECT:
-            found_num=any(ch.isdigit() for ch in i)
-            if not found_num and not "geoip" in i:
-                domainrule.append(i)
-            else:
-                iprule.append(i)
-            domaindirectdns.extend(domainrule)
-        if domainrule!=[]:
-            rulesBean.append(V2rayConfig.RoutingBean.RulesBean(type="field",domain=domainrule,outboundTag="direct",enabled=True))
-        if iprule!=[]:
-            rulesBean.append(V2rayConfig.RoutingBean.RulesBean(type="field",ip=iprule,outboundTag="direct",enabled=True))
-        domainrule=[]
-        iprule=[]
-    if CUSTOMRULES_BLOCKED[0]!="":
-        for i in CUSTOMRULES_BLOCKED:
-            found_num=any(ch.isdigit() for ch in i)
-            if not found_num and not "geoip" in i:
-                domainrule.append(i)
-            else:
-                iprule.append(i)
-            if "geosite" in i or  "domain" in i:
-                hostdomains.update({f"{i}":LOCAL_HOST})
-        if domainrule!=[]:
-            rulesBean.append(V2rayConfig.RoutingBean.RulesBean(type="field",domain=domainrule,outboundTag="block",enabled=True))
-        if iprule!=[]:
-            rulesBean.append(V2rayConfig.RoutingBean.RulesBean(type="field",ip=iprule,outboundTag="block",enabled=True))
-    hostdomains.update({
-    "dns.pub": [
-    "1.12.12.12",
-    "120.53.53.53"
-    ],
-    "dns.alidns.com": [
-    "223.5.5.5",
-    "223.6.6.6",
-    "2400:3200::1",
-    "2400:3200:baba::1"
-    ],
-    "one.one.one.one": [
-    "1.1.1.1",
-    "1.0.0.1",
-    "2606:4700:4700::1111",
-    "2606:4700:4700::1001"
-    ],
-    "dns.google": [
-    "8.8.8.8",
-    "8.8.4.4",
-    "2001:4860:4860::8888",
-    "2001:4860:4860::8844"
-    ]})
-    routingBean=V2rayConfig.RoutingBean(domainStrategy=DOMAINSTRATEGY,rules=rulesBean)
-    ######servers
-    if not ENABLELOCALDNS:
-        dnsBeanSERVERS=[REMOTEDNS]
+        decoded = None
+    if decoded and ":" in decoded:
+        method, _, password = decoded.partition(":")
+        return method.strip(), password
+    if decoded:
+        # Old checker behaviour: treat the decoded value as a password
+        # with the default method when no method is present.
+        return "chacha20-ietf-poly1305", decoded
+    raise ValueError("cannot decode shadowsocks credentials")
+
+
+def _parse_shadowsocks(route_payload: str) -> dict:
+    main = (route_payload or "").strip()
+    if "@" in main:
+        auth_part, _, server_part = main.rpartition("@")
+        method, password = _decode_ss_userinfo(auth_part)
+        host, port = _split_authority(server_part)
     else:
-        if not ENABLEFAKEDNS:
-            dnsBeanSERVERS=[V2rayConfig.DnsBean.ServersBean(address=DOMESTICDNS,domains=["geosite:cn"]+domaindirectdns,expectIPs=["geoip:cn"],port=53),REMOTEDNS]
+        try:
+            decoded = _b64decode_padded(main).decode("utf-8")
+        except Exception as e:
+            raise ValueError(f"cannot decode shadowsocks link: {e}")
+        if "@" not in decoded:
+            raise ValueError("malformed shadowsocks link")
+        auth_part, _, server_part = decoded.rpartition("@")
+        if ":" in auth_part:
+            method, _, password = auth_part.partition(":")
         else:
-            dnsBeanSERVERS=[V2rayConfig.DnsBean.ServersBean(address=DOMESTICDNS,domains=["geosite:cn"]+domaindirectdns,expectIPs=["geoip:cn"],port=53),V2rayConfig.DnsBean.ServersBean(address="fakedns",domains=["geosite:cn"]+domaindirectdns),REMOTEDNS]
-    dnsBean=V2rayConfig.DnsBean(hosts=hostdomains,servers=dnsBeanSERVERS,fakedns=V2rayConfig.FakednsBean(ipPool="198.18.0.0/15",poolSize=10000))
-    def check_type():
-        header=V2rayConfig.OutboundBean.HeaderBean()
-        if HEADER_TYPE=="http" and TYPE=="tcp":
-            headers=V2rayConfig.OutboundBean.HeadersBean(Connection=["keep-alive"], Host=[R_HOST],Pragma="no-cache",acceptEncoding=["gzip, deflate"],userAgent=["Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36",
-                "Mozilla/5.0 (iPhone; CPU iPhone OS 10_0_2 like Mac OS X) AppleWebKit/601.1 (KHTML, like Gecko) CriOS/53.0.2785.109 Mobile/14A456 Safari/601.1.46"])
-            requests=V2rayConfig.OutboundBean.RequestBean(headers=headers,method="GET",path=PATH,version="1.1")
-            header=V2rayConfig.OutboundBean.HeaderBean(type="http",request=requests)
-        outboundBean_Stream_tcpsettings=V2rayConfig.OutboundBean.TcpSettingsBean(header=header)
-        if TYPE=="kcp":
-            outboundBean_Stream_kcp_settings=V2rayConfig.OutboundBean.KcpSettingsBean(congestion=False,downlinkCapacity=100,header=V2rayConfig.OutboundBean.HeaderBean(type=HEADER_TYPE),mtu=1350,readBufferSize=1,seed=PATH,tti=50,uplinkCapacity=12,writeBufferSize=1)
-        elif TYPE=="ws":
-            if R_HOST:
-                ws_headers = V2rayConfig.OutboundBean.HeadersBean(Host=R_HOST)
+            method, password = "chacha20-ietf-poly1305", auth_part
+        host, port = _split_authority(server_part)
+    if not host or port <= 0 or not method:
+        raise ValueError("invalid shadowsocks link")
+    method = method.strip()
+    method = _SINGBOX_SS_METHOD_ALIASES.get(method.lower(), method)
+    return {
+        "type": "shadowsocks", "tag": "proxy", "server": host, "server_port": port,
+        "method": method, "password": password,
+    }
+
+
+def _apply_shadowsocks_plugin(outbound: dict, params: Dict[str, str]):
+    """Attach a SIP003 plugin supported by sing-box, or skip the config."""
+    plugin = str(params.get("plugin") or "").strip()
+    if not plugin:
+        return
+    name, _, opts = plugin.partition(";")
+    name = name.strip()
+    if name == "simple-obfs":
+        name = "obfs-local"
+    if name not in ("obfs-local", "v2ray-plugin"):
+        raise UnsupportedConfig(f"shadowsocks plugin '{plugin.split(';', 1)[0]}' is not supported by sing-box")
+    outbound["plugin"] = name
+    opts = opts.strip()
+    if opts:
+        outbound["plugin_opts"] = opts
+
+
+def _parse_hysteria2(route_payload: str, params: Dict[str, str]) -> dict:
+    userinfo, host, port = _split_userinfo_hostport(route_payload)
+    if not host or port <= 0:
+        raise ValueError("invalid hysteria2 link")
+    insecure = _parse_bool(params.get("insecure"), False)
+    sni = str(params.get("sni") or host).strip()
+    tls: Dict[str, Any] = {"enabled": True, "server_name": sni, "insecure": insecure}
+    alpn = _split_alpn(params.get("alpn"))
+    if alpn:
+        tls["alpn"] = alpn
+    outbound: Dict[str, Any] = {
+        "type": "hysteria2", "tag": "proxy", "server": host, "server_port": port,
+        "password": userinfo,
+        "up_mbps": 20, "down_mbps": 100,
+        "tls": tls,
+    }
+    obfs = str(params.get("obfs") or "").strip().lower()
+    if obfs == "salamander":
+        outbound["obfs"] = {"type": "salamander", "password": str(params.get("obfs-password") or "")}
+    elif obfs and obfs != "none":
+        logging.warning(f"hysteria2: unsupported obfs '{obfs}', ignored")
+    if params.get("pinSHA256"):
+        logging.warning("hysteria2: pinSHA256 is not supported by sing-box, ignored")
+    mport = str(params.get("mport") or "").strip()
+    if mport:
+        ports: List[str] = []
+        for chunk in mport.split(","):
+            chunk = chunk.strip()
+            if not chunk:
+                continue
+            chunk = chunk.replace("-", ":").replace("~", ":")
+            if ":" not in chunk:
+                chunk = f"{chunk}:{chunk}"
+            ports.append(chunk)
+        if ports:
+            outbound.pop("server_port", None)
+            outbound["server_ports"] = ports
+            hop = str(params.get("hopInterval") or params.get("hop_interval") or "30").strip()
+            if not hop.endswith("s"):
+                hop += "s"
+            outbound["hop_interval"] = hop
+    return outbound
+
+
+def build_singbox_config(config_str: str, cv: int = 1) -> dict:
+    """Build a complete sing-box client config for one proxy link.
+
+    Raises UnsupportedConfig for links that sing-box cannot dial
+    (xhttp/splithttp/mKCP transports, VLESS encryption, ...). The config
+    has socks/http inbounds on a unique loopback address and route.final
+    pointing at the tested server.
+    """
+    raw = (config_str or "").strip()
+    if not raw:
+        raise ValueError("empty config")
+    s = urllib.parse.unquote(raw)
+    if "://" not in s:
+        raise ValueError("not a URI")
+    scheme = s.split("://", 1)[0].strip().lower()
+    body = s.split("#", 1)[0]
+    route_payload, _, query = body.split("://", 1)[1].partition("?")
+    params = _parse_query(query)
+
+    settings = _load_core_settings()
+    core = settings.get("core") or {}
+    socks_port = _parse_int((core.get("inbound_ports") or {}).get("socks"), 10808)
+    http_port = _parse_int((core.get("inbound_ports") or {}).get("http"), 10809)
+    allow_insecure = bool(core.get("allow_insecure_tls", False))
+    fragment_enabled = bool((core.get("fragment") or {}).get("enabled", False))
+    log_level = _SINGBOX_LOG_LEVELS.get(str(core.get("log_level") or "warn").strip().lower(), "warn")
+    local_host = loopback_ip(cv)
+
+    endpoints: List[dict] = []
+    route_final = "proxy"
+
+    if scheme == "vless":
+        userinfo, host, port = _split_userinfo_hostport(route_payload)
+        uuid = userinfo.strip()
+        if not uuid or not host or port <= 0:
+            raise ValueError("invalid vless link")
+        encryption = str(params.get("encryption") or "none").strip()
+        if encryption.lower() not in ("", "none"):
+            raise UnsupportedConfig(f"VLESS encryption '{encryption}' is not supported by sing-box")
+        flow = str(params.get("flow") or "").strip()
+        if flow and flow != "xtls-rprx-vision":
+            raise UnsupportedConfig(f"VLESS flow '{flow}' is not supported by sing-box")
+        security = str(params.get("security") or "none").strip().lower()
+        if security in ("", "none"):
+            security = "none"
+        if security not in ("none", "tls", "reality"):
+            raise UnsupportedConfig(f"VLESS security '{security}' is not supported by sing-box")
+        net = params.get("type") or "tcp"
+        if str(net).strip().lower() == "grpc":
+            transport = _build_transport(net, params.get("authority"),
+                                         params.get("serviceName") or params.get("path"),
+                                         params.get("headerType"))
+        else:
+            transport = _build_transport(net, params.get("host"), params.get("path"),
+                                         params.get("headerType"))
+        outbound: Dict[str, Any] = {
+            "type": "vless", "tag": "proxy", "server": host, "server_port": port, "uuid": uuid,
+        }
+        if flow:
+            outbound["flow"] = flow
+        tls = _build_tls(security, params, allow_insecure, fragment_enabled)
+        if tls:
+            outbound["tls"] = tls
+        if transport:
+            outbound["transport"] = transport
+
+    elif scheme == "vmess":
+        enc = route_payload.strip()
+        enc += "=" * ((4 - len(enc) % 4) % 4)
+        try:
+            data = json.loads(base64.b64decode(enc).decode("utf-8"))
+        except Exception:
+            data = json.loads(base64.urlsafe_b64decode(enc).decode("utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError("invalid vmess payload")
+        host = str(data.get("add") or "").strip()
+        port = _parse_int(data.get("port"), 0)
+        uuid = str(data.get("id") or "").strip()
+        if not host or port <= 0 or not uuid:
+            raise ValueError("invalid vmess link")
+        cipher = str(data.get("scy") or "auto").strip().lower() or "auto"
+        if cipher not in ("auto", "none", "zero", "aes-128-gcm", "chacha20-poly1305", "aes-128-ctr"):
+            logging.warning(f"vmess: unknown security '{cipher}', using 'auto'")
+            cipher = "auto"
+        alter_id = _parse_int(data.get("aid"), 0)
+        net = str(data.get("net") or "tcp")
+        tls_flag = data.get("tls")
+        if isinstance(tls_flag, bool):
+            tls_value = "tls" if tls_flag else ""
+        else:
+            tls_value = str(tls_flag).strip().lower()
+        if tls_value == "reality":
+            raise UnsupportedConfig("VMess + REALITY is not supported by sing-box")
+        outbound = {
+            "type": "vmess", "tag": "proxy", "server": host, "server_port": port,
+            "uuid": uuid, "security": cipher, "alter_id": alter_id,
+        }
+        transport = _build_transport(net, data.get("host"), data.get("path"), data.get("type"))
+        if tls_value in ("tls", "true", "1"):
+            tls_params = {
+                "sni": data.get("sni") or "",
+                "fp": data.get("fp") or "",
+                "alpn": data.get("alpn") or "",
+            }
+            tls = _build_tls("tls", tls_params, allow_insecure, fragment_enabled)
+            if tls:
+                outbound["tls"] = tls
+        if transport:
+            outbound["transport"] = transport
+
+    elif scheme == "trojan":
+        userinfo, host, port = _split_userinfo_hostport(route_payload)
+        password = userinfo
+        if not password or not host or port <= 0:
+            raise ValueError("invalid trojan link")
+        net = params.get("type") or "tcp"
+        if str(net).strip().lower() == "grpc":
+            transport = _build_transport(net, params.get("authority"),
+                                         params.get("serviceName") or params.get("path"),
+                                         params.get("headerType"))
+        else:
+            transport = _build_transport(net, params.get("host"), params.get("path"),
+                                         params.get("headerType"))
+        tls = _build_tls("tls", params, allow_insecure, fragment_enabled)
+        outbound = {
+            "type": "trojan", "tag": "proxy", "server": host, "server_port": port,
+            "password": password,
+        }
+        if tls:
+            outbound["tls"] = tls
+        if transport:
+            outbound["transport"] = transport
+
+    elif scheme == "ss":
+        outbound = _parse_shadowsocks(route_payload)
+        _apply_shadowsocks_plugin(outbound, params)
+
+    elif scheme == "socks":
+        userinfo, host, port = _split_userinfo_hostport(route_payload)
+        if not host or port <= 0:
+            raise ValueError("invalid socks link")
+        username = password = ""
+        if userinfo:
+            if ":" in userinfo:
+                username, _, password = userinfo.partition(":")
             else:
-                ws_headers=None
-            outboundBean_Stream_ws_settings=V2rayConfig.OutboundBean.WsSettingsBean(headers=ws_headers,path=PATH)
-        elif TYPE=="httpupgrade":
-            outboundBean_Stream_httpupgrade_settings=V2rayConfig.OutboundBean.HttpupgradeSettingsBean(host=R_HOST,path=PATH)
-        elif TYPE=="xhttp":
-            outboundBean_Stream_xhttp_settings=V2rayConfig.OutboundBean.XhttpSettingsBean(host=R_HOST,path=PATH,mode=MODE,)
-        elif TYPE=="splithttp":
-            outboundBean_Stream_splithttp_settings=V2rayConfig.OutboundBean.SplithttpSettingsBean(host=R_HOST,path=PATH)
-        elif TYPE=="h2":
-            outboundBean_Stream_h2_settings=V2rayConfig.OutboundBean.HttpSettingsBean(host=[R_HOST],path=PATH)
-        elif TYPE=="quic":
-            outboundBean_Stream_quic_settings=V2rayConfig.OutboundBean.QuicSettingBean(header=V2rayConfig.OutboundBean.HeaderBean(type=HEADER_TYPE),key=PATH,security=R_HOST)
-        elif TYPE=="grpc":
-            outboundBean_Stream_grpc_settings=V2rayConfig.OutboundBean.GrpcSettingsBean(authority=R_HOST,serviceName=PATH,multiMode=MODE,)
-        if SECURITY!="reality":
-            outboundBean_Stream_tlssettings=V2rayConfig.OutboundBean.TlsSettingsBean(allowInsecure=ALLOWINCREASE,alpn=ALPN,fingerprint=FP,serverName=SNI,show=False)
-        else:
-            outboundBean_Stream_tlssettings=V2rayConfig.OutboundBean.TlsSettingsBean(allowInsecure=ALLOWINCREASE,alpn=ALPN,fingerprint=FP,publicKey=PBK,serverName=SNI,shortId=SID,spiderX=SPX,show=False)
-        if FRAGMENT:
-            if  SECURITY=="reality" :
-                if TYPE=="tcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security=SECURITY,tcpSettings=outboundBean_Stream_tcpsettings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="kcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="kcp",security=SECURITY,kcpSettings=outboundBean_Stream_kcp_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="ws":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="ws",security=SECURITY,wsSettings=outboundBean_Stream_ws_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="httpupgrade":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="httpupgrade",security=SECURITY,httpupgradeSettings=outboundBean_Stream_httpupgrade_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="xhttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="xhttp",security=SECURITY,xhttpSettings=outboundBean_Stream_xhttp_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="splithttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="splithttp",security=SECURITY,splithttpSettings=outboundBean_Stream_splithttp_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="h2":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="h2",security=SECURITY,httpSettings=outboundBean_Stream_h2_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="quic":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="quic",security=SECURITY,quicSettings=outboundBean_Stream_quic_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="grpc":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="grpc",security=SECURITY,grpcSettings=outboundBean_Stream_grpc_settings,realitySettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-            else:
-                if TYPE=="tcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security=SECURITY,tcpSettings=outboundBean_Stream_tcpsettings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="kcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="kcp",security=SECURITY,kcpSettings=outboundBean_Stream_kcp_settings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="ws":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="ws",security=SECURITY,wsSettings=outboundBean_Stream_ws_settings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="httpupgrade":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="httpupgrade",security=SECURITY,httpupgradeSettings=outboundBean_Stream_httpupgrade_settings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="xhttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="xhttp",security=SECURITY,xhttpSettings=outboundBean_Stream_xhttp_settings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="splithttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="splithttp",security=SECURITY,splithttpSettings=outboundBean_Stream_splithttp_settings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="h2":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="h2",security=SECURITY,httpSettings=outboundBean_Stream_h2_settings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="quic":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="quic",security=SECURITY,quicSettings=outboundBean_Stream_quic_settings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-                elif TYPE=="grpc":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="grpc",security=SECURITY,grpcSettings=outboundBean_Stream_grpc_settings,tlsSettings=outboundBean_Stream_tlssettings,sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255))
-        else:
-            if  SECURITY=="reality" :
-                if TYPE=="tcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security=SECURITY,tcpSettings=outboundBean_Stream_tcpsettings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="kcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="kcp",security=SECURITY,kcpSettings=outboundBean_Stream_kcp_settings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="ws":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="ws",security=SECURITY,wsSettings=outboundBean_Stream_ws_settings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="httpupgrade":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="httpupgrade",security=SECURITY,httpupgradeSettings=outboundBean_Stream_httpupgrade_settings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="xhttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="xhttp",security=SECURITY,xhttpSettings=outboundBean_Stream_xhttp_settings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="splithttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="splithttp",security=SECURITY,splithttpSettings=outboundBean_Stream_splithttp_settings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="h2":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="h2",security=SECURITY,httpSettings=outboundBean_Stream_h2_settings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="quic":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="quic",security=SECURITY,quicSettings=outboundBean_Stream_quic_settings,realitySettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="grpc":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="grpc",security=SECURITY,grpcSettings=outboundBean_Stream_grpc_settings,realitySettings=outboundBean_Stream_tlssettings)
-            else:
-                if TYPE=="tcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security=SECURITY,tcpSettings=outboundBean_Stream_tcpsettings,tlsSettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="kcp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="kcp",security=SECURITY,kcpSettings=outboundBean_Stream_kcp_settings,tlsSettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="ws":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="ws",security=SECURITY,wsSettings=outboundBean_Stream_ws_settings,tlsSettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="httpupgrade":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="httpupgrade",security=SECURITY,httpupgradeSettings=outboundBean_Stream_httpupgrade_settings,tlsSettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="xhttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="xhttp",security=SECURITY,xhttpSettings=outboundBean_Stream_xhttp_settings)
-                elif TYPE=="splithttp":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="splithttp",security=SECURITY,splithttpSettings=outboundBean_Stream_splithttp_settings,tlsSettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="h2":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="h2",security=SECURITY,httpSettings=outboundBean_Stream_h2_settings,tlsSettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="quic":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="quic",security=SECURITY,quicSettings=outboundBean_Stream_quic_settings,tlsSettings=outboundBean_Stream_tlssettings)
-                elif TYPE=="grpc":
-                    outboundBean_Stream_tcp=V2rayConfig.OutboundBean.StreamSettingsBean(network="grpc",security=SECURITY,grpcSettings=outboundBean_Stream_grpc_settings,tlsSettings=outboundBean_Stream_tlssettings)
-        return outboundBean_Stream_tcp
-    if conifg.startswith("vless://"):
-        outboundBean_Stream_tcp=check_type()
-        outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="vless", settings=V2rayConfig.OutboundBean.OutSettingsBean(vnext=[V2rayConfig.OutboundBean.OutSettingsBean.VnextBean (address=ADDRESS, port=PORT, users=[V2rayConfig.OutboundBean.OutSettingsBean.VnextBean.UsersBean(id=ID,security="auto",level=8,encryption=ENCRYPTION,flow=FLOW,alterId=0)])]),mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),streamSettings=outboundBean_Stream_tcp)
-    elif conifg.startswith("vmess://"):
-        outboundBean_Stream_tcp=check_type()
-        outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="vmess", settings=V2rayConfig.OutboundBean.OutSettingsBean(vnext=[V2rayConfig.OutboundBean.OutSettingsBean.VnextBean (address=ADDRESS, port=PORT, users=[V2rayConfig.OutboundBean.OutSettingsBean.VnextBean.UsersBean(id=ID,security=SCY,level=8,encryption="",flow="",alterId=ALTERID)])]),mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),streamSettings=outboundBean_Stream_tcp)
-    elif conifg.startswith("trojan://"):
-        outboundBean_Stream_tcp=check_type()
-        outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="trojan" ,mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),streamSettings=outboundBean_Stream_tcp,settings=V2rayConfig.OutboundBean.OutSettingsBean(servers=[V2rayConfig.OutboundBean.OutSettingsBean.ServersBean (address=ADDRESS, port=PORT,method= "chacha20-poly1305", ota=False,level=8,password=PASS)] ))
-    elif conifg.startswith("ss://"):
-        sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255)
-        if FRAGMENT:
-            outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="shadowsocks",streamSettings=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security="",sockopt=sockopt) ,mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),settings=V2rayConfig.OutboundBean.OutSettingsBean(servers=[V2rayConfig.OutboundBean.OutSettingsBean.ServersBean (address=ADDRESS,method=METHOD, port=PORT, ota=False,level=8,password=PASS)] ))
-        else:
-            outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="shadowsocks",streamSettings=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security="") ,mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),settings=V2rayConfig.OutboundBean.OutSettingsBean(servers=[V2rayConfig.OutboundBean.OutSettingsBean.ServersBean ( address=ADDRESS, port=PORT,method=METHOD, ota=False,level=8,password=PASS)] ))
-    elif conifg.startswith("socks://"):
-        if is_hy2:
-            FRAGMENT=False
-            IS_WARP_ON_WARP=False
-            MUX_ENABLE=False
-        print(FRAGMENT, is_hy2)
-        sockopt=V2rayConfig.OutboundBean.SockoptBean(dialerProxy="fragment",tcpKeepAliveIdle=100,mark=255)
-        if FRAGMENT==False:
-            if PASS=="" and USER=="":
-                outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="socks",streamSettings=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security="") ,mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),settings=V2rayConfig.OutboundBean.OutSettingsBean(servers=[V2rayConfig.OutboundBean.OutSettingsBean.ServersBean (address=ADDRESS,method=METHOD, port=PORT, ota=False,level=8,password="")] ))
-            else:
-                outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="socks",streamSettings=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security="") ,mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),settings=V2rayConfig.OutboundBean.OutSettingsBean(servers=[V2rayConfig.OutboundBean.OutSettingsBean.ServersBean (address=ADDRESS,method=METHOD, port=PORT, ota=False,level=8,password="",users=V2rayConfig.OutboundBean.OutSettingsBean.ServersBean.SocksUsersBean(level=8,passw=PASS,user=USER))] ))
-        else:
-            if PASS=="" and USER=="":
-                outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="socks",streamSettings=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security="",sockopt=sockopt) ,mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),settings=V2rayConfig.OutboundBean.OutSettingsBean(servers=[V2rayConfig.OutboundBean.OutSettingsBean.ServersBean (address=ADDRESS,method=METHOD, port=PORT, ota=False,level=8,password="")] ))
-            else:
-                outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="socks",streamSettings=V2rayConfig.OutboundBean.StreamSettingsBean(network="tcp",security="",sockopt=sockopt) ,mux=V2rayConfig.OutboundBean.MuxBean(enabled=MUX_ENABLE,concurrency=CONCURRENCY,xudpConcurrency=CONCURRENCY,xudpProxyUDP443=""),settings=V2rayConfig.OutboundBean.OutSettingsBean(servers=[V2rayConfig.OutboundBean.OutSettingsBean.ServersBean (address=ADDRESS,method=METHOD, port=PORT, ota=False,level=8,password="",users=V2rayConfig.OutboundBean.OutSettingsBean.ServersBean.SocksUsersBean(level=8,passw=PASS,user=USER))] ))
-    elif conifg.startswith("wireguard://"):
-        FRAGMENT=False
-        is_warp=True
-        outboundBean = V2rayConfig.OutboundBean(tag="proxy", protocol="wireguard",settings=V2rayConfig.OutboundBean.OutSettingsBean(address=ADDRESS, mtu=MTU,reserved=RESERVED,secretKey=SECERKEY,wnoise=WNOISE,wnoisecount=WNOISECOUNT,wnoisedelay=WNOISEDELAY,wpayloadsize=WPAYLOADSIZE,keepAlive=KEEPALIVE,peers=[V2rayConfig.OutboundBean.OutSettingsBean.WireGuardBean(endpoint=ENDPOINT+":"+str(PORT) ,publicKey=PBK)]))
-    end_outbound_bf_frg_set=V2rayConfig.OutboundBean.BeforeFrgSettings(tag="direct",protocol="freedom",settings={})
-    end_outbound_bf_frg_set2=V2rayConfig.OutboundBean.BeforeFrgSettings(tag="block",protocol="blackhole",settings={"response":{"type":"http"}})
-    if FRAGMENT:
-        if FAKEHOST_ENABLE:
-            frg=V2rayConfig.OutboundBean.OutSettingsBean.FragmentBean(packets=PACKETS,length=LENGTH,interval=INTERVAL,host1_domain=HOST1_DOMAIN,host2_domain=HOST2_DOMAIN)
-        else:
-            frg=V2rayConfig.OutboundBean.OutSettingsBean.FragmentBean(packets=PACKETS,length=LENGTH,interval=INTERVAL)
-        frg_stream=V2rayConfig.OutboundBean.StreamSettingsBean(network=None,security=None,sockopt=V2rayConfig.OutboundBean.SockoptBean(TcpNoDelay=True,tcpKeepAliveIdle=100,mark=255))
-        bf_frg_set=V2rayConfig.OutboundBean.BeforeFrgSettings(tag="fragment",protocol="freedom",settings=frg,streamSettings=frg_stream)
-        if ENABLELOCALDNS:
-            config = V2rayConfig(log=logBean,dns=dnsBean,  inbounds=[inboundBean,inboundBean2,inboundBean3], outbounds=[outboundBean,bf_frg_set,end_outbound_bf_frg_set,end_outbound_bf_frg_set2],remarks=REMARKS,routing=routingBean)
-        else:
-            config = V2rayConfig(log=logBean,dns=dnsBean,  inbounds=[inboundBean,inboundBean2], outbounds=[outboundBean,bf_frg_set,end_outbound_bf_frg_set,end_outbound_bf_frg_set2],remarks=REMARKS,routing=routingBean)
+                try:
+                    decoded = _b64decode_padded(userinfo).decode("utf-8")
+                except Exception:
+                    decoded = userinfo
+                if ":" in decoded:
+                    username, _, password = decoded.partition(":")
+                else:
+                    username = decoded
+        outbound = {
+            "type": "socks", "tag": "proxy", "server": host, "server_port": port, "version": "5",
+        }
+        if username:
+            outbound["username"] = username
+        if password:
+            outbound["password"] = password
+
+    elif scheme in ("hy2", "hysteria2"):
+        outbound = _parse_hysteria2(route_payload, params)
+
+    elif scheme == "wireguard":
+        outbound = _parse_wireguard_endpoint(s, tag="proxy")
+
     else:
-        if is_warp==False:
-            if IS_WARP_ON_WARP:
-                if ENABLELOCALDNS:
-                    config = V2rayConfig(log=logBean,dns=dnsBean, inbounds=[inboundBean,inboundBean2,inboundBean3], outbounds=[outboundBeanwow,outboundBean,end_outbound_bf_frg_set,end_outbound_bf_frg_set2],remarks=REMARKS,routing=routingBean)
-                else:
-                    config = V2rayConfig(log=logBean,dns=dnsBean, inbounds=[inboundBean,inboundBean2], outbounds=[outboundBeanwow,outboundBean,end_outbound_bf_frg_set,end_outbound_bf_frg_set2],remarks=REMARKS,routing=routingBean)
-            else:
-                config = V2rayConfig(log=logBean,dns=dnsBean, inbounds=[inboundBean,inboundBean2], outbounds=[outboundBean,end_outbound_bf_frg_set,end_outbound_bf_frg_set2],remarks=REMARKS,routing=routingBean)
-        else:
-            bf_after_warp_set=V2rayConfig.OutboundBean.BeforeFrgSettings(protocol="freedom",settings={"domainStrategy": "UseIP"},tag="direct")
-            after_warp_set=V2rayConfig.OutboundBean.BeforeFrgSettings(protocol="blackhole",settings={"response":{"type": "http"}},tag="block")
-            after_warp_set2=V2rayConfig.OutboundBean.BeforeFrgSettings(protocol="dns",tag="dns-out")
-            if IS_WARP_ON_WARP:
-                if ENABLELOCALDNS:
-                    config = V2rayConfig(log=logBean,stats={},dns=dnsBean, inbounds=[inboundBean,inboundBean2,inboundBean3], outbounds=[outboundBeanwow,outboundBean,bf_after_warp_set,after_warp_set,after_warp_set2],remarks=REMARKS,routing=routingBean)
-                else:
-                    config = V2rayConfig(log=logBean,stats={},dns=dnsBean, inbounds=[inboundBean,inboundBean2], outbounds=[outboundBeanwow,outboundBean,bf_after_warp_set,after_warp_set,after_warp_set2],remarks=REMARKS,routing=routingBean)
-            else:
-                if ENABLELOCALDNS:
-                    config = V2rayConfig(log=logBean,stats={},dns=dnsBean, inbounds=[inboundBean,inboundBean2,inboundBean3], outbounds=[outboundBean,bf_after_warp_set,after_warp_set,after_warp_set2],remarks=REMARKS,routing=routingBean)
-                else:
-                    config = V2rayConfig(log=logBean,stats={},dns=dnsBean, inbounds=[inboundBean,inboundBean2], outbounds=[outboundBean,bf_after_warp_set,after_warp_set,after_warp_set2],remarks=REMARKS,routing=routingBean)
-    data_conf=remove_nulls(config)
-    data_conf=replace_accept_encoding(data_conf)
-    data_conf=json.dumps(data_conf, indent=4, cls=MyEncoder)
-    return data_conf
+        raise UnsupportedConfig(f"protocol '{scheme}' is not supported by sing-box")
+
+    outbounds: List[dict] = []
+    if outbound.get("type") == "wireguard":
+        endpoints.append(outbound)
+    else:
+        _apply_multiplex(outbound, core)
+        outbounds.append(outbound)
+    outbounds.append({"type": "direct", "tag": "direct"})
+    outbounds.append({"type": "block", "tag": "block"})
+
+    warp = settings.get("warp_on_warp") or {}
+    if warp.get("enabled"):
+        warp_url = str(warp.get("config_url") or "").strip()
+        if not warp_url:
+            raise ValueError("warp_on_warp is enabled but config_url is empty")
+        warp_endpoint = _parse_wireguard_endpoint(urllib.parse.unquote(warp_url), tag="warp-out")
+        warp_endpoint["detour"] = "proxy"
+        endpoints.append(warp_endpoint)
+        route_final = "warp-out"
+
+    route_rules = _build_route_rules(core.get("routing_rules") or {})
+
+    config: Dict[str, Any] = {
+        "log": {"level": log_level},
+        "dns": {"servers": [{"type": "local", "tag": "local"}], "final": "local"},
+        "inbounds": [
+            {"type": "socks", "tag": "socks-in", "listen": local_host, "listen_port": socks_port},
+            {"type": "http", "tag": "http-in", "listen": local_host, "listen_port": http_port},
+        ],
+        "outbounds": outbounds,
+        "route": {
+            "final": route_final,
+            "rules": route_rules,
+            "default_domain_resolver": "local",
+        },
+    }
+    if endpoints:
+        config["endpoints"] = endpoints
+    return config
+
 def is_ip_accessible_from_iran_via_check_host(ip_to_check_on_checkhost: str,
                                                proxies_to_use: Optional[dict],
                                                timeout_seconds: int = 35) -> Optional[bool]:
@@ -1797,9 +1139,64 @@ def _ru_fetch_json(url, headers, timeout):
     return None, False
 
 
+# --- local-network RU check ---
+# When the checker runs on a Russian network, the tunnel test itself already
+# dials the server from that network. Asking check-host.net in that case
+# produces false "blocked" verdicts: its datacenter nodes time out for
+# servers that accept the operator's ISP while rejecting check-host ranges.
+# Detect the local country once: in RU, verify reachability directly from
+# this machine; elsewhere (GitHub Actions) keep using check-host.net.
+_local_country_code = None
+_local_country_checked = False
+_local_country_lock = threading.Lock()
+
+
+def _detect_local_country_code():
+    global _local_country_code, _local_country_checked
+    with _local_country_lock:
+        if _local_country_checked:
+            return _local_country_code
+        _local_country_checked = True
+        session = requests.Session()
+        session.trust_env = False  # direct request, ignore HTTP(S)_PROXY env
+        probes = [
+            ("http://ip-api.com/json/?fields=status,countryCode,query", ("countryCode",)),
+            ("https://get.geojs.io/v1/ip/country.json", ("country_code", "country")),
+            ("https://ipwho.is/", ("country_code",)),
+        ]
+        for url, keys in probes:
+            hostname = url.split("/")[2]
+            try:
+                r = session.get(url, timeout=6, headers={"User-Agent": "Mozilla/5.0"})
+                data = r.json()
+                for key in keys:
+                    code = data.get(key)
+                    if isinstance(code, str) and len(code) == 2 and code.isalpha():
+                        _local_country_code = code.upper()
+                        if _local_country_code == "RU":
+                            print(f"Local network: country {_local_country_code} (via {hostname}); "
+                                  "RU reachability is checked directly from this machine.")
+                        else:
+                            print(f"Local network: country {_local_country_code} (via {hostname}); "
+                                  "using check-host.net for RU reachability.")
+                        return _local_country_code
+            except Exception as e:
+                print(f"Local country probe failed ({hostname}): {str(e)[:80]}")
+        _local_country_code = "XX"
+        print("Local network: country unknown; using check-host.net for RU reachability.")
+        return _local_country_code
+
+
+def _local_network_is_ru() -> bool:
+    return _detect_local_country_code() == "RU"
+
+
 def is_host_port_accessible_from_ru(host: str, port: int):
-    """TCP-connect check of host:port from Russian check-host.net nodes.
-    Returns True (reachable), False (blocked on every tried node),
+    """Reachability check of host:port from Russia.
+    On a Russian local network: direct TCP connect from this machine (the
+    same network the checker and Hiddify run on). Elsewhere: TCP-connect
+    via check-host.net nodes (Moscow, Saint Petersburg).
+    Returns True (reachable), False (blocked/unreachable),
     None (inconclusive / rate limited - caller must keep the config)."""
     global _ru_check_cache_dirty, _ru_check_rate_limited
     if _ru_check_rate_limited:
@@ -1813,6 +1210,15 @@ def is_host_port_accessible_from_ru(host: str, port: int):
         if time.time() - float(entry.get("ts", 0)) < RU_CHECK_CACHE_TTL:
             print(f"  RU check cache hit {key}: {'OK' if entry['ok'] else 'BLOCKED'}")
             return entry["ok"]
+    if _local_network_is_ru():
+        # This check only runs for configs that just passed the real tunnel
+        # test from this machine, so the server is proven reachable from the
+        # local Russian network. A TCP probe would be wrong for UDP-based
+        # protocols (hysteria2/wireguard) and redundant for the rest.
+        print(f"  RU check: {key} REACHABLE from local RU network (tunnel test).")
+        cache[key] = {"ok": True, "ts": time.time()}
+        _ru_check_cache_dirty = True
+        return True
     headers = {"Accept": "application/json",
                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
     checked_any_node = False
@@ -2256,81 +1662,215 @@ def get_ip_details(ip_address: Optional[str], original_config_str: str,proxies_t
         
         FIN_CONF.append(final_config_string)
 
-def s_xray(conf_path, t):
-    """Starts an Xray process."""
-    xray_bin = "xray/xray.exe" if os.name == "nt" else "xray/xray"
-    xray_abs = os.path.abspath(xray_bin)
-    proc = subprocess.Popen([xray_abs, 'run', '-c', conf_path], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    process_manager.add_process(f"xray_{t}", proc.pid)
+def _find_singbox_binary() -> Optional[str]:
+    env_path = os.environ.get("SING_BOX_BIN", "").strip()
+    candidates = []
+    if env_path:
+        candidates.append(env_path)
+    if os.name == "nt":
+        candidates += ["sing-box/sing-box.exe", "sing-box/sing-box"]
+    else:
+        candidates += ["sing-box/sing-box", "sing-box/sing-box.exe"]
+    for candidate in candidates:
+        if candidate and os.path.isfile(candidate):
+            return os.path.abspath(candidate)
+    return shutil.which("sing-box")
 
-def s_hy2(path_file, t):
-    """Starts a Hysteria2 process."""
-    hy = subprocess.Popen(['hy2/hysteria', 'client', '-c', path_file], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    process_manager.add_process(f"hysteria_{t}", hy.pid)
+
+def _read_log_tail(path: str, limit: int = 400) -> str:
+    try:
+        with open(path, "r", encoding="utf-8", errors="replace") as f:
+            text = f.read().strip()
+    except Exception:
+        return "no log"
+    text = re.sub(r"\x1b\[[0-9;]*m", "", text)
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    if not lines:
+        return "no output"
+    return " | ".join(lines[-4:])[:limit]
+
+
+TMP_DIR = tempfile.mkdtemp(prefix="subchecker_singbox_")
+atexit.register(shutil.rmtree, TMP_DIR, ignore_errors=True)
+
+
+def s_singbox(conf_path: str, t: int, log_path: str):
+    """Starts a sing-box process for one test config."""
+    sb_bin = _find_singbox_binary()
+    if not sb_bin:
+        raise FileNotFoundError(
+            "sing-box binary not found (expected sing-box/sing-box or "
+            "sing-box/sing-box.exe, or set SING_BOX_BIN)")
+    log_f = open(log_path, "wb")
+    try:
+        proc = subprocess.Popen([sb_bin, "run", "-c", conf_path],
+                                stdin=subprocess.DEVNULL, stdout=log_f, stderr=log_f)
+    finally:
+        log_f.close()
+    process_manager.add_process(f"singbox_{t}", proc)
+    return proc
+
+
+def _wait_for_inbound(host: str, port: int, proc, timeout: float = 10.0) -> bool:
+    """Wait until sing-box listens on the local HTTP inbound or exits early."""
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        if proc.poll() is not None:
+            return False
+        try:
+            with socket.create_connection((host, port), timeout=0.3):
+                return True
+        except OSError:
+            time.sleep(0.05)
+    return False
+
+
+def _measure_download_kbps(proxies: dict, url: str):
+    """Download up to 1 MiB through the proxy; return (kbps, bytes, seconds).
+    Speed counts from response headers, so high RTT/handshake latency does
+    not make a fast tunnel look slow. Raises on network/HTTP errors."""
+    t0 = time.time()
+    total = 0
+    with requests.get(url, proxies=proxies, timeout=(SPEED_TIMEOUT, SPEED_TIMEOUT),
+                      stream=True, headers={"Connection": "close"}) as r:
+        r.raise_for_status()
+        read_start = time.time()
+        for chunk in r.iter_content(chunk_size=16384):
+            if not chunk:
+                continue
+            total += len(chunk)
+            if time.time() - read_start >= SPEED_MAX_SECONDS:
+                break
+    read_elapsed = max(time.time() - read_start, 0.001)
+    return (total / 1024.0) / read_elapsed, total, time.time() - t0
+
+
+def _should_retry_ping(exc):
+    """Retry fast failures (502, reset, wrong body) once, but do not retry
+    a full PING_TIMEOUT wait: dead servers would double the run time."""
+    return not isinstance(exc, requests.exceptions.Timeout)
+
+
+def _measure_warm_ping(proxies: dict):
+    """Return (ms, source) for Hiddify-style warm latency, or (None, reason).
+    Each endpoint gets a fresh session: the first request warms up the proxy
+    tunnel and TLS connection, the second one is timed on the kept-alive
+    connection (Hiddify's Unified Delay)."""
+    started = time.time()
+    last_reason = "no endpoints tried"
+    for name, url in WARM_PING_URLS:
+        remaining = WARM_PING_BUDGET - (time.time() - started)
+        if remaining <= 0:
+            last_reason = "warm ping budget exhausted"
+            break
+        timeout = min(WARM_PING_TIMEOUT, remaining)
+        session = requests.Session()
+        session.trust_env = False
+        session.proxies.update(proxies)
+        try:
+            warm = session.get(url, timeout=timeout)
+            warm.raise_for_status()
+            _ = warm.content
+            t0 = time.time()
+            measured = session.get(url, timeout=timeout)
+            elapsed_ms = int(round((time.time() - t0) * 1000))
+            measured.raise_for_status()
+            _ = measured.content
+            if name == "apple" and "Success" not in measured.text:
+                raise IOError("unexpected Apple probe body")
+            return max(elapsed_ms, 1), name
+        except Exception as e:
+            last_reason = f"{name}: {str(e)[:100]}"
+            print(f"Warm ping [{name}] failed: {str(e)[:120]}")
+        finally:
+            session.close()
+    return None, last_reason
+
 
 def process_ping(i: str, t: int, is_dict: bool, counter=2):
-    """Processes a single configuration: starts proxy, tests connection, and gathers details."""
+    """Processes a single configuration: starts sing-box, tests connection, and gathers details."""
     global FIN_CONF
-    print(f"Testing config #{t}: {i.strip()[:60]}...") # لاگ بهتر برای دنبال کردن
-    
-    path_test_file = f"xray/config_test_ping{t}.json"
-    hy2_path_test_file = f"hy2/config{t}.yaml"
-    
-    is_wrong = False
-    with open(path_test_file, "w") as f:
-        try:
-            # is_dict همیشه False خواهد بود طبق منطق جدید
-            f.write(parse_configs(i, cv=t + 2, hy2_path=hy2_path_test_file))
-        except Exception as E:
-            is_wrong = True
-            print(f"Error parsing config #{t}: {E}")
+    print(f"Testing config #{t}: {i.strip()[:60]}...")
 
-    if not is_wrong:
-        with open(path_test_file, "r") as f:
-            temp3 = json.load(f)
-        port = temp3["inbounds"][1]["port"]
-        
-        if i.startswith("hy2://") or i.startswith("hysteria2://"):
-            s_hy2(hy2_path_test_file, t)
-            
-        s_xray(path_test_file, t)
-        time.sleep(3) # زمان کافی برای بالا آمدن سرویس‌ها
+    _rk0 = result_key(i)
 
-        if os.path.exists(path_test_file):
-            os.remove(path_test_file)
-        if os.path.exists(hy2_path_test_file):
-            os.remove(hy2_path_test_file)
-
-        proxies = {
-            "http": f"http://{loopback_ip(t + 2)}:{port}",
-            "https": f"http://{loopback_ip(t + 2)}:{port}"
-        }
-
-        @retry(stop_max_attempt_number=3, wait_fixed=500, retry_on_exception=lambda x: isinstance(x, Exception))
-        def pingg():
-            try:
-                url = PING_URL
-                headers = {"Connection": "close"}
-                start = time.time()
-                response = requests.get(url, proxies=proxies, timeout=PING_TIMEOUT, headers=headers)
-                elapsed = (time.time() - start) * 1000
-                # Full page counts: 200 with a body is the expected success
-                # for a Google homepage roundtrip (204 is kept for safety).
-                if response.status_code in (200, 204):
-                    return f"{int(elapsed)}"
-                else:
-                    raise IOError(f"Connection test error, status code: {response.status_code}")
-            except RequestException as e:
-                print(f"Ping failed for config #{t}: {e}")
-                raise  # let @retry retry instead of giving up on the first transient failure
-
-        # Mark this server as ping-tested this run (pass or fail) so the
-        # incremental publisher can tell "not yet tested" (keep the old
-        # entry) from "tested and dead" (drop it).
-        _rk0 = result_key(i)
+    def _mark_tested():
+        # Mark this server as ping-tested this run (pass, fail or skipped)
+        # so the incremental publisher can tell "not yet re-tested" from
+        # "tested and dead".
         if _rk0 is not None:
             with PING_TESTED_LOCK:
                 PING_TESTED.add(_rk0)
+
+    try:
+        config = build_singbox_config(i, cv=t + 2)
+    except UnsupportedConfig as e:
+        print(f"SKIP config #{t} (unsupported by sing-box): {e}")
+        _mark_tested()
+        return
+    except Exception as e:
+        print(f"Error parsing config #{t}: {e}")
+        _mark_tested()
+        return
+
+    http_inbound = next((inb for inb in config.get("inbounds", []) if inb.get("tag") == "http-in"), None)
+    if not http_inbound:
+        print(f"Error: no HTTP inbound generated for config #{t}")
+        _mark_tested()
+        return
+    local_host = http_inbound["listen"]
+    port = http_inbound["listen_port"]
+
+    conf_path = os.path.join(TMP_DIR, f"config_{t}.json")
+    log_path = os.path.join(TMP_DIR, f"singbox_{t}.log")
+    try:
+        with open(conf_path, "w", encoding="utf-8") as f:
+            json.dump(config, f, ensure_ascii=False, indent=2)
+    except Exception as e:
+        print(f"Error writing sing-box config #{t}: {e}")
+        _mark_tested()
+        return
+
+    proc = None
+    try:
+        try:
+            proc = s_singbox(conf_path, t, log_path)
+        except Exception as e:
+            print(f"Error starting sing-box for config #{t}: {e}")
+            _mark_tested()
+            return
+
+        if not _wait_for_inbound(local_host, port, proc):
+            reason = _read_log_tail(log_path)
+            print(f"sing-box failed for config #{t}: {reason}")
+            _mark_tested()
+            return
+
+        _mark_tested()
+
+        proxies = {
+            "http": f"http://{local_host}:{port}",
+            "https": f"http://{local_host}:{port}",
+        }
+
+        @retry(stop_max_attempt_number=PING_ATTEMPTS, wait_fixed=300, retry_on_exception=_should_retry_ping)
+        def pingg():
+            try:
+                headers = {"Connection": "close"}
+                start = time.time()
+                response = requests.get(PING_URL, proxies=proxies, timeout=PING_TIMEOUT, headers=headers)
+                elapsed = (time.time() - start) * 1000
+                # Apple's captive-portal probe returns 200 with a tiny page
+                # containing "Success". A captive portal / block page does not
+                # contain it, so a live server must return the expected body.
+                if response.status_code == 200 and "Success" in response.text:
+                    return f"{int(elapsed)}"
+                else:
+                    raise IOError(
+                        f"Connection test error, status code: {response.status_code}")
+            except RequestException as e:
+                print(f"Ping failed for config #{t}: {e}")
+                raise  # let @retry retry instead of giving up on the first transient failure
 
         result = "-1"
         try:
@@ -2340,20 +1880,48 @@ def process_ping(i: str, t: int, is_dict: bool, counter=2):
             result = "-1"
 
         if result != "-1":
+            cold_ms = int(result)
+            warm_ms, warm_info = _measure_warm_ping(proxies)
+            if warm_ms is not None:
+                result = str(warm_ms)
             print(f"SUCCESS: Config #{t} is alive with ping {result}ms.")
-            # Speed test: one empty 204 does not prove the server can carry traffic.
+            if warm_ms is None:
+                print(f"  Ping source: cold Apple HTTP {cold_ms}ms; warm ping failed: {warm_info}")
+            else:
+                print(f"  Ping source: {warm_info} warm (cold Apple HTTP {cold_ms}ms).")
+            # Speed test: one probe does not prove the server can carry traffic.
+            # Try several HTTPS CDNs; accept the first one that reaches
+            # SPEED_MIN_KBPS, otherwise keep the best measurement.
             try:
-                _t0 = time.time()
-                _r = requests.get(SPEED_URL, proxies=proxies, timeout=SPEED_TIMEOUT, stream=True, headers={"Connection": "close"})
-                _total = 0
-                for _chunk in _r.iter_content(chunk_size=65536):
-                    _total += len(_chunk)
-                _dt = time.time() - _t0
-                _kbps = (_total / 1024) / _dt if _dt > 0 else 0
-                print(f"Speed for config #{t}: {_kbps:.0f} KB/s ({_total} bytes in {_dt:.1f}s).")
-                if _kbps < SPEED_MIN_KBPS:
-                    print(f"TOO SLOW: Config #{t} is below {SPEED_MIN_KBPS} KB/s, dropping.")
+                _speed_started = time.time()
+                _best_kbps = None
+                _best_desc = ""
+                _last_err = None
+                for _sname, _surl in SPEED_URLS:
+                    if time.time() - _speed_started >= SPEED_TOTAL_BUDGET:
+                        _last_err = "speed test budget exhausted"
+                        break
+                    try:
+                        _try_kbps, _try_bytes, _try_secs = _measure_download_kbps(proxies, _surl)
+                        print(f"Speed for config #{t} [{_sname}]: {_try_kbps:.0f} KB/s "
+                              f"({_try_bytes} bytes, {_try_secs:.1f}s total).")
+                        if _best_kbps is None or _try_kbps > _best_kbps:
+                            _best_kbps = _try_kbps
+                            _best_desc = f"{_sname}: {_try_bytes} bytes in {_try_secs:.1f}s"
+                        if _best_kbps >= SPEED_MIN_KBPS:
+                            break
+                    except Exception as _try_e:
+                        _last_err = _try_e
+                        print(f"Speed test [{_sname}] failed for config #{t}: {_try_e}")
+                if _best_kbps is None:
+                    print(f"Speed test failed for config #{t}: {_last_err}, dropping.")
                     result = "-1"
+                else:
+                    _kbps = _best_kbps
+                    print(f"Speed for config #{t}: {_kbps:.0f} KB/s ({_best_desc}).")
+                    if _kbps < SPEED_MIN_KBPS:
+                        print(f"TOO SLOW: Config #{t} is below {SPEED_MIN_KBPS} KB/s, dropping.")
+                        result = "-1"
             except Exception as _e:
                 print(f"Speed test failed for config #{t}: {_e}, dropping.")
                 result = "-1"
@@ -2382,11 +1950,14 @@ def process_ping(i: str, t: int, is_dict: bool, counter=2):
                     get_ip_details(public_ip, i, proxies)
             else: # اگر چک کردن لوکیشن غیرفعال باشد
                 FIN_CONF.append(i)
-        
-        # توقف پردازش‌ها
-        if i.startswith("hy2://") or i.startswith("hysteria2://"):
-            process_manager.stop_process(f"hysteria_{t}")
-        process_manager.stop_process(f"xray_{t}")
+    finally:
+        if proc is not None:
+            process_manager.stop_process(f"singbox_{t}")
+        for path in (conf_path, log_path):
+            try:
+                os.remove(path)
+            except OSError:
+                pass
 
 
 def load_config():
@@ -2428,9 +1999,220 @@ def ping_all():
         # تابع process_ping که قبلاً به سطح جهانی منتقل کردیم، اینجا فراخوانی می‌شود
         futures = [executor.submit(process_ping, i, t, is_dict) for t, i in enumerate(sun_nms)]
 
+
+
 # ==============================================================================
 # بخش جدید برای پیش‌پردازش، تست و ذخیره‌سازی فایل‌ها
+
+
 # ==============================================================================
+# Chain pass: on a Russian network the DPI (TSPU) blocks the Shadowsocks
+# protocol itself (and some plain VMess), so servers that are perfectly alive
+# fail the direct probe with timeouts/502. Hiddify works around this by
+# chaining through WARP; here we instead retry failed configs through a
+# working front proxy taken from final_all.txt / final.txt of the previous
+# run (self-maintained pool of unblocked VLESS REALITY / hysteria2 servers,
+# no user-owned server required) using sing-box's outbound "detour".
+# Servers that come alive only through the chain are written to
+# final_chain.txt - they are real, but from Russia a client must chain.
+# Runs only on a RU network (on GitHub Actions nothing is protocol-blocked,
+# so the direct pass already covers everything).
+# ==============================================================================
+CHAIN_DEFAULTS = {"enabled": True, "timeout": 10, "max_fronts": 3, "front_configs": []}
+
+
+def _load_chain_settings() -> dict:
+    st = dict(CHAIN_DEFAULTS)
+    try:
+        st.update(_load_core_settings().get("chain_test") or {})
+    except Exception:
+        pass
+    return st
+
+
+def _collect_chain_fronts(st: dict, max_fronts: int) -> list:
+    """Front proxy URIs: explicit config.json list first, then the checker's
+    own previous survivors from final_all.txt / final.txt."""
+    uris = []
+    for u in (st.get("front_configs") or []):
+        if isinstance(u, str) and "://" in u and u.strip() not in uris:
+            uris.append(u.strip())
+    for path in ("final_all.txt", "final.txt"):
+        if len(uris) >= max_fronts:
+            break
+        if not os.path.exists(path):
+            continue
+        try:
+            with open(path, encoding="utf-8", errors="replace") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line or line.startswith("//") or "://" not in line:
+                        continue
+                    if line not in uris:
+                        uris.append(line)
+                    if len(uris) >= max_fronts:
+                        break
+        except OSError:
+            continue
+    return uris[:max_fronts]
+
+
+def _build_chain_config(target_uri: str, front_uri: str, cv: int) -> dict:
+    """sing-box config where the target outbound is dialed through the front
+    outbound (outbound "detour" chaining, like Hiddify's WARP chain)."""
+    target_cfg = build_singbox_config(target_uri, cv=cv)
+    front_cfg = build_singbox_config(front_uri, cv=cv + 1)
+    target_ob = dict(target_cfg["outbounds"][0])
+    front_ob = dict(front_cfg["outbounds"][0])
+    if target_ob.get("type") in ("direct", "block", "wireguard"):
+        raise UnsupportedConfig(f"chain pass: unsupported target type {target_ob.get('type')}")
+    if front_ob.get("type") in ("direct", "block", "wireguard"):
+        raise UnsupportedConfig(f"chain pass: unsupported front type {front_ob.get('type')}")
+    front_ob["tag"] = "chain-front"
+    target_ob["detour"] = "chain-front"
+    endpoints = [e for e in target_cfg.get("endpoints", []) if e.get("tag") == "proxy"]
+    endpoints += [e for e in front_cfg.get("endpoints", []) if e.get("tag") == "proxy"]
+    config = {
+        "log": target_cfg.get("log", {"level": "warning"}),
+        "dns": target_cfg.get("dns") or {"servers": [{"type": "local", "tag": "local"}], "final": "local"},
+        "inbounds": target_cfg["inbounds"],
+        "outbounds": [target_ob, front_ob,
+                      {"type": "direct", "tag": "direct"},
+                      {"type": "block", "tag": "block"}],
+        "route": {"final": "proxy",
+                  "rules": (target_cfg.get("route") or {}).get("rules", []),
+                  "default_domain_resolver": "local"},
+    }
+    if endpoints:
+        config["endpoints"] = endpoints
+    return config
+
+
+def _chain_probe(target_uri: str, t: int, fronts: list, st: dict):
+    """Try each front until the target passes the Apple gate through the
+    chain. On success also measures warm ping and speed in the same session.
+    Returns a result dict or None."""
+    timeout = int(st.get("timeout") or 10)
+    for fi, front_uri in enumerate(fronts):
+        fk, tk = result_key(front_uri), result_key(target_uri)
+        if fk and tk and fk == tk:
+            continue  # do not chain a server through itself
+        cv = 40000 + t * 8 + fi
+        try:
+            cfg = _build_chain_config(target_uri, front_uri, cv)
+        except Exception:
+            return None
+        hi = next(x for x in cfg["inbounds"] if x.get("tag") == "http-in")
+        host, port = hi["listen"], hi["listen_port"]
+        conf_path = os.path.join(TMP_DIR, f"chain_{t}.json")
+        log_path = os.path.join(TMP_DIR, f"chain_{t}.log")
+        try:
+            with open(conf_path, "w", encoding="utf-8") as f:
+                json.dump(cfg, f, ensure_ascii=False)
+        except OSError:
+            return None
+        proc = None
+        try:
+            proc = s_singbox(conf_path, t, log_path)
+            if not _wait_for_inbound(host, port, proc, 10):
+                continue
+            proxies = {"http": f"http://{host}:{port}", "https": f"http://{host}:{port}"}
+            try:
+                r = requests.get(PING_URL, proxies=proxies, timeout=timeout,
+                                 headers={"Connection": "close"})
+                if not (r.status_code == 200 and "Success" in r.text):
+                    continue
+            except Exception:
+                continue
+            warm_ms, _src = _measure_warm_ping(proxies)
+            speed = None
+            started = time.time()
+            for _sname, _surl in SPEED_URLS:
+                if time.time() - started >= SPEED_TOTAL_BUDGET:
+                    break
+                try:
+                    kbps, _nb, _secs = _measure_download_kbps(proxies, _surl)
+                    speed = kbps if speed is None else max(speed, kbps)
+                    if speed >= SPEED_MIN_KBPS:
+                        break
+                except Exception:
+                    continue
+            return {"front": front_uri, "front_index": fi,
+                    "ping_ms": warm_ms, "speed_kbps": speed}
+        finally:
+            if proc is not None:
+                process_manager.stop_process(f"singbox_{t}")
+            for p in (conf_path, log_path):
+                try:
+                    os.remove(p)
+                except OSError:
+                    pass
+    return None
+
+
+def chain_pass():
+    """Second pass: retry configs that failed the direct probe through a
+    front proxy chain. Only runs on a Russian network (see module header)."""
+    st = _load_chain_settings()
+    if not st.get("enabled"):
+        print("Chain test: disabled in config.json, skipping.")
+        return
+    try:
+        country = _detect_local_country_code()
+    except Exception:
+        country = None
+    force = os.environ.get("CHAIN_TEST_FORCE", "").strip() not in ("", "0")
+    if country != "RU" and not force:
+        print(f"Chain test: local network is {country or 'unknown'} (not RU); "
+              f"nothing is protocol-blocked here, skipping.")
+        return
+    fronts = _collect_chain_fronts(st, int(st.get("max_fronts") or 3))
+    if not fronts:
+        print("Chain test: no front proxies available (no final_all.txt / final.txt "
+              "and no chain_test.front_configs in config.json), skipping.")
+        return
+    sun_nms, _ = load_config()
+    if not sun_nms:
+        return
+    ok_keys = {k for k in (result_key(c) for c in FIN_CONF) if k}
+    targets = [(t, c) for t, c in enumerate(sun_nms)
+               if (result_key(c) or ("x", t)) not in ok_keys]
+    print(f"Chain test: retrying {len(targets)} configs that failed the direct probe "
+          f"through {len(fronts)} front proxy(ies)...")
+    if not targets:
+        return
+    chain_results = {}
+    chain_lock = threading.Lock()
+
+    def _work(item):
+        t, c = item
+        try:
+            res = _chain_probe(c, t, fronts, st)
+        except Exception as e:
+            print(f"Chain test error for config #{t}: {e}")
+            return
+        if not res:
+            return
+        with chain_lock:
+            chain_results[c] = res
+        speed_txt = f", speed {res['speed_kbps']:.0f} KB/s" if res.get("speed_kbps") else ""
+        print(f"CHAIN SUCCESS: config #{t} alive through front "
+              f"{res['front'][:70]}: warm ping {res['ping_ms']}ms{speed_txt}")
+
+    with ThreadPoolExecutor(max_workers=TH_MAX_WORKER) as executor:
+        list(executor.map(_work, targets))
+    if not chain_results:
+        print("Chain test: no additional servers came alive through the front chain.")
+        return
+    with open("final_chain.txt", "w", encoding="utf-8") as f:
+        for c in sort_by_transport(list(chain_results.keys())):
+            f.write(c.strip() + "\n")
+    print(f"Chain test: {len(chain_results)} more servers are ALIVE but protocol-blocked "
+          f"from Russia; written to final_chain.txt (use through a chained front proxy, "
+          f"like WARP in Hiddify).")
+
+# ==============================================================================
+# больше не используем# ==============================================================================
 import base64
 import json
 import re
@@ -2910,6 +2692,9 @@ def main():
     # RU verdicts were already collected by the RU worker during ping_all():
     # wait for the queue to drain and apply the verdicts.
     _ru_worker_drain_and_stop()
+    # Chain pass: on a RU network, retry configs the DPI blocked (Shadowsocks,
+    # some plain VMess) through front proxies from final_all.txt / final.txt.
+    chain_pass()
     # Останавливаем фоновую публикацию: дальше - финальная запись
     # в одном потоке, чтобы не было гонок за results.json.
     _pub_stop.set()

@@ -1,0 +1,6 @@
+# Core binaries are downloaded locally or by CI, never committed.
+/sing-box/
+/xray/
+/hy2/
+__pycache__/
+*.pyc

@@ -12,6 +12,9 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  SING_BOX_VERSION: "1.14.10"
+
 jobs:
   build-and-commit:
     runs-on: ubuntu-latest
@@ -26,7 +29,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install Python dependencies
-        run: pip install requests psutil retrying PyYAML
+        run: pip install requests psutil retrying
 
       - name: Clean up old results before run
         run: |
@@ -35,23 +38,18 @@ jobs:
             hy2*.txt wireguard*.txt socks*.txt tuic*.txt ssr*.txt
           rm -rf loc/
 
-      - name: Update Xray core to latest
+      - name: Install sing-box
         run: |
           set -euo pipefail
 
-          curl -fSL \
-            https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip \
-            -o /tmp/xray.zip
-
-          unzip -t /tmp/xray.zip
-          mkdir -p /tmp/xraydir
-          unzip -o /tmp/xray.zip -d /tmp/xraydir
-          install -m 755 /tmp/xraydir/xray xray/xray
-
-      - name: Set execute permissions for binaries
-        run: |
-          chmod +x xray/xray
-          chmod +x hy2/hysteria
+          SB_DIR="sing-box-${SING_BOX_VERSION}-linux-amd64"
+          SB_URL="https://github.com/SagerNet/sing-box/releases/download/v${SING_BOX_VERSION}/${SB_DIR}.tar.gz"
+          curl -fSL "$SB_URL" -o /tmp/sing-box.tar.gz
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp
+          mkdir -p sing-box
+          cp -a "/tmp/${SB_DIR}/." sing-box/
+          chmod +x sing-box/sing-box
+          sing-box/sing-box version
 
       - name: Run the checker script
         run: python cl.py
