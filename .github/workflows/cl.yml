@@ -6,8 +6,8 @@ on:
     types: [external_cron_trigger]
 
 concurrency:
-  group: ${{ github.workflow }}
-  cancel-in-progress: true
+  group: results-publisher
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -73,7 +73,7 @@ jobs:
                 break
               fi
               echo "Push rejected (attempt $i), trying pull --rebase --autostash..."
-              if ! git pull --rebase --autostash; then
+              if ! git pull --rebase --autostash -X theirs; then
                 git rebase --abort || true
               fi
               sleep 5

@@ -11,8 +11,8 @@ on:
   # بخش schedule حذف شد
 
 concurrency:
-  group: without-timer
-  cancel-in-progress: true
+  group: results-publisher
+  cancel-in-progress: false
 
 permissions:
   contents: write # مجوز نوشتن برای پوش کردن لازم است
@@ -92,7 +92,7 @@ jobs:
                 break
               fi
               echo "Push rejected (attempt $i), trying pull --rebase --autostash..."
-              if ! git pull --rebase --autostash origin main; then
+              if ! git pull --rebase --autostash -X theirs origin main; then
                 git rebase --abort || true
               fi
               sleep 5
