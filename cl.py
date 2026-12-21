@@ -2449,7 +2449,7 @@ def _publish_incremental(force=False):
         ok, out = _run_git(["push"])
         if not ok:
             print(f"Incremental publish: push failed, trying pull --rebase: {out[:200]}")
-            ok2, out2 = _run_git(["pull", "--rebase"])
+            ok2, out2 = _run_git(["pull", "--rebase", "--autostash"])
             if not ok2:
                 _run_git(["rebase", "--abort"])
                 print(f"Incremental publish: rebase failed, will retry later: {out2[:200]}")

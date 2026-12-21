@@ -84,7 +84,19 @@ jobs:
             # -------------------------------
             # پیام کامیت را کمی عمومی‌تر کنید
             git commit -m "chore: Update results ($FILE1) [skip ci]"
-            git push origin HEAD:main
+            # Another workflow may push to main while this run is in flight;
+            # rebase (autostash handles unstaged files) and retry the push.
+            for i in 1 2 3 4 5; do
+              if git push origin HEAD:main; then
+                echo "Push succeeded on attempt $i"
+                break
+              fi
+              echo "Push rejected (attempt $i), trying pull --rebase --autostash..."
+              if ! git pull --rebase --autostash origin main; then
+                git rebase --abort || true
+              fi
+              sleep 5
+            done
           else
             echo "No changes detected in $FILE1. Nothing to commit."
           fi

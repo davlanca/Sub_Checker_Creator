@@ -65,7 +65,19 @@ jobs:
           if ! git diff --cached --quiet; then
             echo "Changes detected. Committing and pushing..."
             git commit -m "chore: Update subscription results [skip ci]"
-            git push
+            # Another workflow may have pushed while we ran: rebase (stashing
+            # any unstaged worktree files) and retry the push a few times.
+            for i in 1 2 3 4 5; do
+              if git push; then
+                echo "Push succeeded on attempt $i"
+                break
+              fi
+              echo "Push rejected (attempt $i), trying pull --rebase --autostash..."
+              if ! git pull --rebase --autostash; then
+                git rebase --abort || true
+              fi
+              sleep 5
+            done
           else
             echo "No changes detected to commit."
           fi
