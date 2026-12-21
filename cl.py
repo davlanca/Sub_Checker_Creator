@@ -2352,18 +2352,9 @@ def _write_incremental_files(configs):
             alive_keys.add(rk)
     # final_all.txt - все живые через прокси (пинг+скорость прошли), без
     # фильтра по России: то же, что в results.json, но конфигами в строки.
-    # Пишется на каждой публикации, без привязки к RU-вердиктам.
-    # Постепенно: старые серверы, которые в этом прогоне еще не
-    # перепроверялись, остаются в файле; убирается только тот, кого
-    # прогон уже проверил и он не прошел.
+    # Файл ВСЕГДА перезаписывается результатом текущего прогона: сервер,
+    # исчезнувший из подписки, исчезает и из списка - файл не растёт.
     merged_all = list(configs)
-    for old_c in _read_old_configs("final_all.txt"):
-        rk = result_key(old_c)
-        if rk is None or rk in alive_keys:
-            continue  # fresh config wins, or already in the list
-        if rk in tested:
-            continue  # tested this run and failed -> drop
-        merged_all.append(old_c)
     merged_all = sort_by_transport(merged_all)
     with open("final_all.txt", "w", encoding="utf-8") as f:
         for c in merged_all:
@@ -2374,30 +2365,9 @@ def _write_incremental_files(configs):
     if not has_verdicts:
         return False
     # final.txt: живые + доступные из России (True) И непроверенные (None).
-    # Выкидываются только подтвержденно заблокированные (False): если сам
-    # check-host.net не ответил, это не вина сервера - его решает телефон.
-    strict = [c for c in configs
-              if RESULTS.get(result_key(c), {}).get("ru_ok") is not False]
-    strict_keys = set()
-    for c in strict:
-        rk = result_key(c)
-        if rk is not None:
-            strict_keys.add(rk)
-    with _RU_LOCK:
-        ru_verdicts = dict(RU_VERDICTS)
-    # final.txt - строгий набор. Старый сервер остается, пока прогон его
-    # полностью не перепроверил (пинг + RU-вердикт); убирается, как только
-    # проверка показала, что он мертв или недоступен из России.
+    # Выкидываются только подтвержденно заблокированные (False).
+    # Файл ВСЕГДА перезаписывается результатом текущего прогона.
     merged_strict = list(strict)
-    for old_c in _read_old_configs(FIN_PATH):
-        rk = result_key(old_c)
-        if rk is None or rk in strict_keys:
-            continue  # fresh config wins, or already in the list
-        if rk in tested and rk not in alive_keys:
-            continue  # ping-tested this run and failed -> drop
-        if rk in alive_keys and ru_verdicts.get((rk[1], rk[2])) is False:
-            continue  # RU verdict is False (blocked) -> drop
-        merged_strict.append(old_c)
     merged_strict = sort_by_transport(merged_strict)
     with open(FIN_PATH, "w", encoding="utf-8") as f:
         f.write(FILE_HEADER_TEXT)
