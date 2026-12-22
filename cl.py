@@ -183,6 +183,100 @@ def sort_by_transport(configs):
     return sorted(configs, key=transport_rank)
 
 
+# ---- RU-validated output: front_pool.txt + final_best.txt -------------------
+# The app (Android/TV/PC) needs two lists (see PLAN.md):
+#   * front_pool.txt - small set of stealth relays really reachable from RU;
+#     used as the "bypass front" (WARP-like) before chaining to a target.
+#   * final_best.txt - top-N targets, direct-from-RU first, chain-only last.
+# Both are rebuilt every run from this run's measurements (no stale merging),
+# so a server that stops passing is dropped automatically.
+FRONT_POOL_SIZE = 20
+FINAL_BEST_SIZE = 150
+# Transports that are usable as a relay from RU (TSPU mostly tolerates these
+# as "normal HTTPS/QUIC"); SS and plain-TCP are DPI-recognized and never make
+# good fronts.
+_FRONT_TRANSPORTS = {"ws+tls", "grpc+tls", "h2+tls", "http+tls", "tls",
+                     "hysteria2", "tuic", "quic", "reality"}
+# Transports that Russian DPI (TSPU) blocks BY PROTOCOL, not by port reach:
+# even if the port answers a TCP probe from RU, a real client cannot tunnel.
+# These are always chain-only (need the bypass front), never direct-from-RU.
+_CHAIN_TRANSPORTS = {"ss", "kcp", "ws", "grpc", "http", "h2", "tcp"}
+
+
+def _front_ok(config_str: str, meta: dict) -> bool:
+    """A config is a usable front if it is stealth-transport and not proven
+    blocked from RU (ru_ok True or unverified - None; False -> no)."""
+    if meta.get("ru_ok") is False:
+        return False
+    return config_transport(config_str) in _FRONT_TRANSPORTS
+
+
+def _quality_key(config_str: str, meta: dict, chain_category=False):
+    """Sort key for final_best: category first (direct before chain-only),
+    then lower warm ping, then higher speed, then stealth."""
+    ping = meta.get("ping_ms") or float("inf")
+    speed = meta.get("speed_kbps") or 0
+    cat = 1 if chain_category else 0
+    rank = transport_rank(config_str)
+    return (cat, 0 if ping == float("inf") else ping, -speed, rank)
+
+
+def _write_sub_file(path, configs, header=FILE_HEADER_TEXT):
+    """Write a de-duplicated, blank-line-free subscription file, preserving
+    the given order (callers pre-sort by quality / transport as needed)."""
+    lines = dedup_configs(configs)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(header)
+        for c in lines:
+            f.write(c + "\n")
+    return len(lines)
+
+
+def build_ru_validated_files(configs, results):
+    """Write front_pool.txt and final_best.txt from this run's survivors.
+
+    configs: alive-after-proxy config strings (FIN_CONF).
+    results: RESULTS dict keyed by result_key -> {"ping_ms","speed_kbps","ru_ok"}.
+    Returns (pool_count, best_count)."""
+    # 1) Front pool: stealth transports, reachable from RU (not False), cap.
+    fronts = []
+    seen = set()
+    for c in sort_by_transport(configs):
+        rk = result_key(c)
+        if rk is None or rk in seen:
+            continue
+        seen.add(rk)
+        if not _front_ok(c, results.get(rk, {})):
+            continue
+        fronts.append(c)
+        if len(fronts) >= FRONT_POOL_SIZE:
+            break
+    pool_count = _write_sub_file("front_pool.txt", fronts)
+
+    # 2) final_best: top-N targets. Direct-from-RU (not False ru_ok AND stealth
+    #    transport) first, chain-only after. A "chain" category means the client
+    #    needs the bypass front (SS / DPI-blocked protocols, or TCP-blocked).
+    direct, chain = [], []
+    for c in sort_by_transport(configs):
+        rk = result_key(c)
+        if rk is None:
+            continue
+        m = results.get(rk, {})
+        if m.get("ru_ok") is False or config_transport(c) in _CHAIN_TRANSPORTS:
+            chain.append(c)  # needs bypass front from RU
+        else:
+            direct.append(c)
+    direct = sorted(direct, key=lambda c: _quality_key(c, results.get(result_key(c), {}), False))
+    chain = sorted(chain, key=lambda c: _quality_key(c, results.get(result_key(c), {}), True))
+    best = (direct + chain)[:FINAL_BEST_SIZE]
+    best_count = _write_sub_file("final_best.txt", best)
+
+    print(f"front_pool.txt: {pool_count} stealth RU-reachable fronts; "
+          f"final_best.txt: {best_count} targets "
+          f"(direct {min(len(direct), FINAL_BEST_SIZE)} + chain-only).")
+    return pool_count, best_count
+
+
 def dedup_configs(configs):
     """Drop duplicate configs: same (protocol, host, port) and identical full
     strings are kept only once, preserving first occurrence order. Final
@@ -2077,7 +2171,7 @@ def _collect_chain_fronts(st: dict, max_fronts: int) -> list:
     for u in (st.get("front_configs") or []):
         if isinstance(u, str) and "://" in u and u.strip() not in uris:
             uris.append(u.strip())
-    for path in ("final_all.txt", "final.txt"):
+    for path in ("front_pool.txt", "final_all.txt", "final.txt"):
         if len(uris) >= max_fronts:
             break
         if not os.path.exists(path):
@@ -2725,6 +2819,13 @@ def main():
         for _c in sort_by_transport(dedup_configs(FIN_CONF)):
             _f.write(_c + "\n")
     print(f"final_all.txt: kept {len(FIN_CONF)} servers alive via proxy (all, regardless of Russia).")
+
+    # RU-validated outputs for the app: front_pool.txt (stealth relays really
+    # reachable from RU, for the "bypass" toggle) and final_best.txt (top-N
+    # targets, direct-from-RU first, chain-only after). Built from the FULL
+    # survivor list (before the strict RU trim) so chain-only servers (SS and
+    # other TCP-blocked ones) are still offerable via the front.
+    build_ru_validated_files(FIN_CONF, RESULTS)
 
     # final.txt: живые + доступные из России (True) И непроверенные (None).
     # Выкидываются только подтвержденно заблокированные (False).
