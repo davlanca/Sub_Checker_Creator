@@ -249,3 +249,30 @@ tun-режим. Приложение уже сильно продвинутое:
   работающий у пользователя). Плюс сам «alive»-тест живёт на US/EU CI-раннере —
   сервер должен дорабатывать и из RU-датацентра, и из US/EU. WARP/AmneziaWG
   fallback по-прежнему отложен.
+- 2026-12-22 ПРОБЛЕМА на прогоне: `without-timer` упал с `UnboundLocalError:
+  cannot access local variable '_ru_check_rate_limited'` — в
+  `_ru_check_publish_candidates` присваивалась переменная без `global` → Python
+  считает её локальной. ФИКС: `global _ru_time_deadline, _ru_check_rate_limited`
+  (+ сброс флага в начале прохода). Запушено `b0bc2a29f`. Прогон перезапущен
+  автоматически (push → without-timer).
+- 2026-12-22 Прогон 50962296437 (without-timer, коммит `b0bc2a29f`) завершился
+  успешно за 30м12с. Скрипт отработал через точечный RU-проход:
+  `RU targeted: done (135 hosts, 109 reachable)` → собрал `front_pool.txt: 20
+  stealth RU-reachable fronts`, `final_best.txt: 109 targets (direct 109 + chain-only)`
+  — т.е. НОВАЯ логика работает: в файлы попадают только `ru_ok True`-серверы.
+  ВАЖНО: **эти файлы НЕ были закоммичены** — воркфлоу `just-for-collector.yml`
+  коммитил только `$FILE1="final.txt"` (`git add $FILE1`), поэтому новые
+  front_pool/final_best выброшены, а в репозитории так и остались файлы от
+  `f2350bdbe` (01:59, ДО фикса, старая fail-open логика). Пользователь проверил в
+  Hiddify именно эти СТАРЫЕ файлы → front 16/16 и best 134/134 «мёртвые» — это НЕ
+  оценка фикса.
+  ФИКС (workflow): `just-for-collector.yml` теперь коммитит
+  `FILES="final.txt final_all.txt front_pool.txt final_best.txt results.json"`
+  (как cl.yml, который делает `git add -A`).
+  ОТКРЫТЫЙ ВОПРОС: проверять ли пользователю обновлённые файлы после следующего
+  прогона — и если снова «все мёртвые», то check-host TCP из RU-датацентров не
+  коррелирует с residential-ISP пользователя (ru_ok=True в основном у Cloudflare-
+  hosted vless — TCP-connect к CDN всегда успешен, но это не значит, что конфиг
+  туннелирует с сети пользователя). Тогда авторитетный путь — ЛОКАЛЬНЫЙ RU-прогон
+  с выключенным VPN (`is_host_port_accessible_from_ru` при `_local_network_is_ru()`
+  помечает как `ru_ok=True` всё, что прошло туннель-тест С ЭТОЙ сети = Hiddify-эквивалент).

@@ -72,18 +72,17 @@ jobs:
       # ----- مراحل کامیت و پوش کردن نتایج -----
       - name: Commit and Push changes
         run: |
-          # نام فایل‌های خروجی که می‌خواهید کامیت شوند
-          FILE1="final.txt"
+          # Файлы-результаты, которые должны попасть в репозиторий.
+          # Приложение читает front_pool.txt / final_best.txt как source URL —
+          # без коммита этих файлов пользователи получают устаревшие списки.
+          FILES="final.txt final_all.txt front_pool.txt final_best.txt results.json"
 
           # بررسی اینکه آیا در *هر کدام* از فایل‌ها تغییری وجود دارد
           # git status --porcelain بدون آرگومان همه تغییرات را لیست می‌کند
-          if [[ -n $(git status --porcelain $FILE1) ]]; then
-            echo "Changes detected in $FILE1. Committing..."
-            # --- هر دو فایل را اضافه کنید ---
-            git add $FILE1
-            # -------------------------------
-            # پیام کامیت را کمی عمومی‌تر کنید
-            git commit -m "chore: Update results ($FILE1) [skip ci]"
+          if [[ -n $(git status --porcelain $FILES) ]]; then
+            echo "Changes detected in: $FILES. Committing..."
+            git add $FILES
+            git commit -m "chore: Update results (checker outputs) [skip ci]"
             # Another workflow may push to main while this run is in flight;
             # rebase (autostash handles unstaged files) and retry the push.
             for i in 1 2 3 4 5; do
@@ -98,5 +97,5 @@ jobs:
               sleep 5
             done
           else
-            echo "No changes detected in $FILE1. Nothing to commit."
+            echo "No changes detected in $FILES. Nothing to commit."
           fi
