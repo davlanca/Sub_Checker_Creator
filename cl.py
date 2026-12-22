@@ -1569,7 +1569,8 @@ def _ru_check_publish_candidates(configs: list, results: dict):
         return
     print(f"RU targeted: verifying {len(keys)} publish candidates from Russia "
           f"(check-host, cc {_detect_local_country_code()})...")
-    global _ru_time_deadline
+    global _ru_time_deadline, _ru_check_rate_limited
+    _ru_check_rate_limited = False
     _ru_time_deadline = time.time() + TARGETED_RU_BUDGET
     checked = 0
     for k in keys:
