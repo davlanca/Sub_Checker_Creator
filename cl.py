@@ -204,9 +204,10 @@ _CHAIN_TRANSPORTS = {"ss", "kcp", "ws", "grpc", "http", "h2", "tcp"}
 
 
 def _front_ok(config_str: str, meta: dict) -> bool:
-    """A config is a usable front if it is stealth-transport and not proven
-    blocked from RU (ru_ok True or unverified - None; False -> no)."""
-    if meta.get("ru_ok") is False:
+    """A config is a usable front only if it is stealth-transport AND proven
+    reachable from RU (ru_ok True). Unverified (None) or blocked (False)
+    servers are never published as fronts: a dead relay is worse than none."""
+    if meta.get("ru_ok") is not True:
         return False
     return config_transport(config_str) in _FRONT_TRANSPORTS
 
@@ -238,7 +239,7 @@ def build_ru_validated_files(configs, results):
     configs: alive-after-proxy config strings (FIN_CONF).
     results: RESULTS dict keyed by result_key -> {"ping_ms","speed_kbps","ru_ok"}.
     Returns (pool_count, best_count)."""
-    # 1) Front pool: stealth transports, reachable from RU (not False), cap.
+    # 1) Front pool: stealth transports PROVEN reachable from RU (ru_ok True), cap.
     fronts = []
     seen = set()
     for c in sort_by_transport(configs):
@@ -253,17 +254,22 @@ def build_ru_validated_files(configs, results):
             break
     pool_count = _write_sub_file("front_pool.txt", fronts)
 
-    # 2) final_best: top-N targets. Direct-from-RU (not False ru_ok AND stealth
-    #    transport) first, chain-only after. A "chain" category means the client
-    #    needs the bypass front (SS / DPI-blocked protocols, or TCP-blocked).
+    # 2) final_best: top-N targets. "RU-validated" now means PROVEN reachable
+    #    from RU: only ru_ok True servers are published (None/False never).
+    #    Direct-from-RU = stealth transport; chain-only = DPI-blocked protocol
+    #    (SS/kcp/ws/grpc/http/h2/tcp) that needs the bypass front even though
+    #    its TCP is reachable from RU. Recorded order: direct first (best-first
+    #    quality), then chain-only.
     direct, chain = [], []
     for c in sort_by_transport(configs):
         rk = result_key(c)
         if rk is None:
             continue
         m = results.get(rk, {})
-        if m.get("ru_ok") is False or config_transport(c) in _CHAIN_TRANSPORTS:
-            chain.append(c)  # needs bypass front from RU
+        if m.get("ru_ok") is not True:
+            continue  # unverified or blocked: never publish as RU-validated
+        if config_transport(c) in _CHAIN_TRANSPORTS:
+            chain.append(c)  # needs bypass front from RU (protocol-blocked)
         else:
             direct.append(c)
     direct = sorted(direct, key=lambda c: _quality_key(c, results.get(result_key(c), {}), False))
@@ -332,6 +338,13 @@ RU_CHECK_MAX_NODES = 2  # try nodes in order, stop at the first success
 # the RU worker starts, remaining hosts stay unverified (None -> kept), so the
 # run stays bounded and final.txt is never emptied.
 RU_CHECK_TIME_BUDGET = 300
+# Targeted RU pass (publish candidates). The streaming RU worker's deadline
+# only ever covers a few hundred hosts, so the rest would stay ru_ok=None and
+# previously still got published (fail-open) -> front_pool/final_best filled
+# with unverified, dead-from-RU servers. Instead we RU-check exactly the
+# candidates that CAN be published (bounded pool) with a fresh budget.
+TARGETED_RU_POOL_MARGIN = 3  # check up to 3x the quota so enough survive as True
+TARGETED_RU_BUDGET = 1500    # sec for the targeted pool (only a few hundred hosts)
 _ru_check_cache = None
 _ru_check_cache_dirty = False
 _ru_check_rate_limited = False
@@ -1522,6 +1535,63 @@ def _ru_worker_drain_and_stop():
             if _v is not None:
                 _entry["ru_ok"] = _v
     _ru_cache_save()
+
+
+def _ru_check_publish_candidates(configs: list, results: dict):
+    """Guarantee a real True/False RU verdict for every server that CAN be
+    published in front_pool.txt / final_best.txt.
+
+    The streaming RU worker is bounded by RU_CHECK_TIME_BUDGET and checks each
+    (host, port) only as its config passes the ping test; with >1000 survivors
+    most verdicts stay None (unverified). build_ru_validated_files() requires
+    ru_ok True to publish, so BEFORE building the files we RU-check exactly the
+    candidate pool (fronts + top-quality targets, deduplicated, bounded) with a
+    fresh wall-clock budget and per-host retry on transient rate limits.
+    Fails safe: a host that still has no verdict is simply not published.
+    """
+    if not CHECK_RU:
+        return
+    # -- Candidate pool -------------------------------------------------------
+    need = {}  # result_key -> config line
+    stealth = [c for c in configs if config_transport(c) in _FRONT_TRANSPORTS]
+    for c in sort_by_transport(stealth)[:FRONT_POOL_SIZE * TARGETED_RU_POOL_MARGIN]:
+        rk = result_key(c)
+        if rk is not None:
+            need.setdefault(rk, c)
+    ranked = sorted(configs, key=lambda c: _quality_key(c, results.get(result_key(c), {})))
+    for c in ranked[:FINAL_BEST_SIZE * TARGETED_RU_POOL_MARGIN]:
+        rk = result_key(c)
+        if rk is not None:
+            need.setdefault(rk, c)
+    keys = [k for k in need if (results.get(k) or {}).get("ru_ok") is None]
+    if not keys:
+        print("RU targeted: all publish candidates already verified.")
+        return
+    print(f"RU targeted: verifying {len(keys)} publish candidates from Russia "
+          f"(check-host, cc {_detect_local_country_code()})...")
+    global _ru_time_deadline
+    _ru_time_deadline = time.time() + TARGETED_RU_BUDGET
+    checked = 0
+    for k in keys:
+        if _ru_time_deadline and time.time() > _ru_time_deadline:
+            print(f"RU targeted: budget ({TARGETED_RU_BUDGET}s) exhausted; "
+                  f"the rest stay unverified and won't be published.")
+            break
+        host, port = k[1], k[2]
+        verdict = is_host_port_accessible_from_ru(host, port)
+        if verdict is None and _ru_check_rate_limited:
+            # check-host 429 cooldown: give it a pause and try this host once
+            # more before treating it as a real "no verdict".
+            _ru_check_rate_limited = False
+            time.sleep(20)
+            verdict = is_host_port_accessible_from_ru(host, port)
+        _ru_apply_verdict(host, port, verdict)
+        checked += 1
+        _publish_incremental()
+        time.sleep(2)
+    _ru_cache_save()
+    print(f"RU targeted: done ({checked} hosts, "
+          f"{sum(1 for k in keys if (results.get(k) or {}).get('ru_ok') is True)} reachable).")
 
 
 def filter_configs_by_ru_check(configs: list, drop_blocked=True) -> list:
@@ -2825,6 +2895,9 @@ def main():
     # targets, direct-from-RU first, chain-only after). Built from the FULL
     # survivor list (before the strict RU trim) so chain-only servers (SS and
     # other TCP-blocked ones) are still offerable via the front.
+    # First make sure every publish candidate has a real RU verdict, so
+    # unverified (ru_ok None) servers NEVER end up in the RU-validated files.
+    _ru_check_publish_candidates(FIN_CONF, RESULTS)
     build_ru_validated_files(FIN_CONF, RESULTS)
 
     # final.txt: живые + доступные из России (True) И непроверенные (None).
