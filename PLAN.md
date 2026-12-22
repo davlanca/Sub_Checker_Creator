@@ -114,6 +114,57 @@
 - [P] **Время прогона**: цель ≤ 30 мин; сейчас ~8–10 мин основной + RU-фаза
       (бюджет 300 с). Наблюдать за реальным временем после доработки.
 
+## Итоги исследования приложения (путь: `C:\Users\GOD\AndroidStudioProjects\GoldVPN1_6`)
+
+Стек: Kotlin Android, пакет `com.goldvpn.app`, ядро — форк **hiddify-sing-box** (`io.nekohasekai.libbox`),
+tun-режим. Приложение уже сильно продвинутое:
+
+- `SubscriptionParser.buildParsed()` собирает конфиг sing-box: outbound'ы `srv-N` (lazy,
+  каждый валидируется `Libbox.checkConfig`), **balancer `lowest`** (strategy lowest-delay,
+  tolerance 30/0.2) и **selector `proxy`** (default=lowest). Route final=proxy,
+  DNS 1.1.1.1, `experimental.monitoring` — ядро само urlTest-ит все outbound'ы при
+  старте + каждые 10 минут (keep_top answering=true), UrlTest таймаут ~5с, 10 воркеров.
+- `SubscriptionRepository.refresh()`: тянет **одну** подписку (URL из Firebase RTDB
+  `servers/source_url`, оверрайд `BuildConfig.SOURCE_URL_OVERRIDE`/local.properties
+  `goldvpn.sourceUrl`), парсит, кэширует в `AppPrefs.rawSubscription`.
+- `VpnController`: CommandClient (writeGroups) → пинги/страны/стратегия lowest live,
+  автовыбор + автопереключение при смерти (balancer сам), ручной выбор, ping-кэш между
+  запусками, `ServerStatus.alive = tested && delay in (0..2000)`.
+- `MainActivity`: кнопка питания (VpnService.prepare → connect), кнопка «Обновить»
+  (`refreshServers`), split tunneling, Settings. Список строк `item_server_row`,
+  авто-строка `__auto__`, сортировка по пингу.
+- **Чего НЕТ** (нужно для этапа 2): загрузка второго файла `front_pool.txt`; тумблер
+  «Обход блокировок»; цепочка детур-фронт (detour в sing-box) в конфиге; скрытие
+  chain-only (SS) при выключенном тумблере.
+
+## План реализации этапа 2 (приложение)
+
+Слои:
+1. **Данные `Models`**: `ServerInfo.chainOnly` (bool: SS/DPI-блок → нужен обход);
+   `ServerStatus` уже есть alive/delay. `ParsedSubscription` дополнительно несёт
+   метаданные фронтов (или отдельный `FrontPool`).
+2. **`SubscriptionParser`**: вход = текст `final_best.txt` + текст `front_pool.txt`.
+   Строит конфиг с флагом `bypass: bool`:
+   - outbound'ы фронтов `front-0..N` (валидация), группа **balancer `front-lowest`**
+     (или `urltest`; выбранная живая фронта);
+   - цели: при `bypass=true` каждый таргет `srv-N` получает `detour: "front-lowest"`
+     (через best front), при `false` — как сейчас (direct);
+   - selector `proxy` / balancer `lowest` ссылаются только на активный набор
+     (только direct или только chain), чтобы monitoring НЕ тестировал вдвое больше.
+   - `srv-N` (chain) маркер в ServerInfo.chainOnly по протоколу: ss/kcp/ws/grpc/http/h2/tcp.
+3. **`SubscriptionRepository`**: два URL — `final_best.txt` (основной) и `front_pool.txt`;
+   фронт-URL выводится из основного (подмена имени файла) либо отдельное поле
+   Firebase/оверрайд. Оба кэшируются. Пустой/бедный пул → bypass-функция отключается
+   (или WARP-fallback, которого пока нет).
+4. **`VpnController`**: хранит флаг bypass; переключение тумблера → пересборка конфига
+   из закэшированных текстов + рестарт ядра; `applySubscription` учитывает chainOnly
+   при скрытии (тумблер выкл → SS скрыты из списка и из пинга).
+5. **UI**: тумблер «Обход блокировок» (activity_main.xml или settings), строка списка
+   показывает «через обход» бейдж у chainOnly. Кнопка «Обновить» тянет оба файла,
+   показывает «загружено N».
+- [ ] **WARP/AmneziaWG fallback — ОТЛОЖЕНО** (в приложении нет WARP-движка; это
+      отдельный крупный блок; фиксируем как открытый вопрос).
+
 ## Журнал (последние события)
 - 2026-12-22: Согласована схема (фронт-пул + final_best с метками + логика
   приложения). Создан PLAN.md. Начата переделка чекера.
@@ -122,4 +173,47 @@
   SS/DPI-протоколы всегда chain). `_collect_chain_fronts` предпочитает front_pool.
   Интегрировано в main(). Локальные синтетические тесты + py_compile OK. Запушено
   `713b41a38`. Запущен прогон для энд-ту-энд проверки (id — в след. записи).
-- (заполняется по ходу)
+- [x] 2026-12-22 Этап 1 (чекер) подтверждён: прогон 50942576219 success,
+  `front_pool.txt`=20, `final_best.txt`=150, best-first.
+- 2026-12-22 Этап 2 (приложение GoldVPN1_6) ИМПЛЕМЕНТИРОВАН, `assembleDebug` — OK
+  (device offline, только сборка; smoke-тест на эмуляторе/девайсе НЕ проводился):
+  * Models.kt — `ServerInfo.chainOnly`, `ParsedSubscription.frontCount/bypassApplied`,
+    `VpnUiState.bypassEnabled/frontCount`; тумблер в state переживает connect/ping
+    (все прочие апдейты через `.copy()`).
+  * AppPrefs.kt — `bypassEnabled`, `rawFrontSubscription` (кэш front_pool.txt).
+  * SubscriptionParser — `parseBypass(targetRaw, frontRaw, bypass)`: фронты
+    `front-0..N` (валидируются, битые пропускаются), balancer `front-lowest`
+    (lowest-delay) в псевдо-селектор + selector `proxy`; при bypass=true каждый
+    таргет получает `detour:"front-lowest"`; `isChainOnly` повторяет правило
+    чекера (_CHAIN_TRANSPORTS: ss/kcp/ws/grpc/http/h2/tcp БЕЗ TLS ⇒ chain;
+    *+tls/reality/trojan/hy2/tuic ⇒ direct). Пустой пул ⇒ `effectiveBypass=false`
+    ⇒ chain-серверы исключаются (прямой режим, не мёртвые SS в списке).
+  * SubscriptionRepository — `refresh()` качает цели + `front_pool.txt`
+    (URL выводится из sourceUrl подменой имени файла; override `goldvpn.frontUrl`
+    → BuildConfig.FRONT_URL_OVERRIDE); `buildFromCache(context, bypass)` — пересборка
+    без сети при переключении тумблера; `loadCached` учитывает тумблер.
+  * VpnController — init/applySubscription пишут `bypassEnabled/frontCount` в state;
+    переключение при подключенном VPN ⇒ рестарт ядра с новым конфигом.
+  * MainActivity — карточка-тумблер «Обход блокировок» (SwitchCompat) под
+    Split tunneling; toggle → `buildFromCache` + `applySubscription(resetManual=true)`;
+    подпись: выкл/вкл/пул пуст («прямой режим»); бейдж «через обход» у chainOnly
+    строк; toast после «Обновить»: «Загружено: N серверов · фронтов: M».
+  * res — activity_main.xml (btnBypass/switchBypass/tvBypassSub), строки
+    ru/en/RU (bypass_toggle_*, bypass_no_cache, bypass_empty_pool, main_row_via_front,
+    main_loaded_summary).
+  * local.properties (gitignored, dev) — sourceUrl → `final_best.txt`.
+  * Проблемы/решения: org.json JSONArray нет `isEmpty()` → `length()>0`;
+    isChainOnly сначала брал transport.tls — исправлено на outbound.tls
+    (vless/vmess кладут TLS-обёртку туда), правило сверено с cl.py.
+- Открытые вопросы этапа 2 (для пользователя):
+  1. **Firebase RTDB `servers/source_url`** в проде всё ещё указывает на старую
+     подписку? В dev-оверрайде теперь `final_best.txt`. Решить, куда указать
+     прод (final_best.txt будет достаточно для двух файлов: фронт выводится
+     автоматически). Нужен доступ к Firebase/очередная правка.
+  2. **WARP/AmneziaWG fallback при мёртвом пуле фронтов — отложен** (нет WARP-движка
+     в приложении; отдельный крупный блок). Сейчас мёртвый пул ⇒ «прямой режим».
+  3. Smoke-тест на устройстве/эмуляторе не проведён (нет подключённых девайсов);
+     проверить: тумблер → рестарт ядра, detour-цепочка реально качает через фронт.
+  4. Бейдж «через обход» — по протоколу; точную метку каждого сервера из чекера
+     приложение не получает (нет копии meta в final_best.txt). Это ок, т.к. правило
+     songbox повторяет cl.py (_CHAIN_TRANSPORTS).
