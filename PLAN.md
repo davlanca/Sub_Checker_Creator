@@ -276,3 +276,84 @@ tun-режим. Приложение уже сильно продвинутое:
   туннелирует с сети пользователя). Тогда авторитетный путь — ЛОКАЛЬНЫЙ RU-прогон
   с выключенным VPN (`is_host_port_accessible_from_ru` при `_local_network_is_ru()`
   помечает как `ru_ok=True` всё, что прошло туннель-тест С ЭТОЙ сети = Hiddify-эквивалент).
+
+- 2026-12-23 ЛОКАЛЬНОЕ РАССЛЕДОВАНИЕ (RU-сеть, Beeline Москва, VPN выкл):
+  * Скан всех 1099 конфигов опубликованного `final.txt` через `process_ping`:
+    cold-пинг прошли 7, полный тест (пинг+скорость >=50 КБ/с) прошёл **1** —
+    `vless REALITY us.videotools.media:443` (223 мс warm, 545 КБ/с).
+    Остальные 6 (vmess CF, ss 178.93.x) падали на warm-пинге/скорости.
+    `ru_ok True` из check-host (31 Cloudflare ws+tls) — все мертвы, подтверждено.
+  * Через этот REALITY-сервер как фронт проверил `_chain_probe` 5 SS-конфигов
+    из `final.txt` — **все 5 живые** (265–337 мс, 430–760 КБ/с). Схема
+    «фронт из front_pool + SS через detour» работает, если фронт реальный.
+  * Проблемы в `cl.py`:
+    1) `chain_pass()` писал только `final_chain.txt`; цепочка не попадала
+       в `RESULTS`/`final_best.txt` (а именно SS-таргеты нужны приложению в
+       режиме «Обход блокировок»).
+    2) `chain_pass()` брал фронты из старого `front_pool.txt` (мёртвые
+       Cloudflare) вместо свежих direct-alive серверов этого прогона.
+    3) CI (US/EU) перезаписывал `front_pool.txt`/`final_best.txt` по check-host
+       TCP (ложные True на Cloudflare), затирая RU-результаты.
+  * ФИКСЫ в `cl.py`:
+    - `build_ru_validated_files(configs, results, chain_results=None)`: в
+      `final_best` после direct-серверов добавляются chain-only таргеты
+      (`config_transport in _CHAIN_TRANSPORTS`), прошедшие `chain_pass` через
+      живой фронт (с warm ping/speed из chain-результата); direct — только
+      `ru_ok True`.
+    - `chain_pass()` возвращает `{config: res}`; фронты — сначала текущие
+      direct-alive stealth (`_FRONT_TRANSPORTS`, ru_ok True), затем
+      `chain_test.front_configs`; файлы на диске только если нет свежих.
+      В результатах только таргеты со скоростью >= `SPEED_MIN_KBPS`.
+    - `main()`: `_ru_check_publish_candidates` + `build_ru_validated_files`
+      выполняются ТОЛЬКО при `_local_network_is_ru()`; на не-RU (CI) файлы
+      `front_pool.txt`/`final_best.txt` не перезаписываются (остаются версии
+      последнего локального RU-прогона). check-host-проход в CI больше не
+      тратит 25 минут.
+  * ЗАПУЩЕН полный локальный прогон `cl.py` (свежий fetch подписок → 1288
+    уникальных конфигов, `INCREMENTAL_PUBLISH=0`, VPN выкл) для получения
+    авторитетных `front_pool.txt`/`final_best.txt`/`final_chain.txt`.
+  * ДОП. ФИКС по ходу локального прогона: на RU-сети `_ru_worker_start()` и
+    `_ru_check_publish_candidates()` ставят `_ru_time_deadline = 0` (бюджет 300s
+    не нужен: локальный вердикт мгновенный; иначе direct-alive сервера,
+    найденные после 5-й минуты ping_all, оставались с ru_ok=None);
+    `chain_pass()` для `cur_fronts` больше не требует ru_ok=True — берёт все
+    direct-alive stealth из FIN_CONF этого прогона (они уже доказаны туннель-
+    тестом). В текущем (уже запущенном) прогоне оба фронта успели получить
+    ru_ok=True: 132.243.212.54:443 (CY) и 147.90.236.170:8443 (CH); FIN_CONF=2.
+
+--------------------------------------------------------------------------------
+- 2026-12-23 ПРОГОН №2 (20:00–20:22, RU Beeline, VPN выкл, INCREMENTAL_PUBLISH=0)
+  Результаты:
+  * FIN_CONF (direct из RU): 4 = vless reality 132.243.212.54:443,
+    31.77.219.0:8443, 74.117.196.16:443 (eef-зеркало us.videotools.media)
+    + ss 178.93.212.153:19999 (прошёл direct); `results.json` count=4, ru_ok=True.
+  * front_pool.txt = 3 живых стелс-фронта (132/31/74), final_best.txt = 7
+    таргетов (3 direct + 4 chain-only), final_chain.txt = 3.
+  * Chain-pass нашёл ТОЛЬКО 3 успеха из 542 таргетов — ошибка методики:
+    скорость мерилась при 40 параллельных sing-box (общий аплинк фронта +
+    CPU) → почти все таргеты набирали <50 КБ/с и фильтровались
+    SPEED_MIN_KBPS. Проверено отдельно: gate проходит 40/40 и 24/24, но при
+    40-кратной конкурентности скорости 4–41 КБ/с; последовательно 91–288 КБ/с.
+  * ФИКС в `cl.py`: chain-pass в 2 этапа —
+    1) gate-проба всеми фронтами при полном конкурентности (быстрый Apple
+       probe, скорость не мешается): какие таргеты живы через какой фронт;
+    2) verify-проба прошедших gate через тот же фронт при CHAIN_VERIFY_WORKERS=8
+       (справедливая скорость, порог CHAIN_SPEED_MIN_KBPS=30 вместо 50 —
+       полоса фронта делится между verify-сессиями). `chain_results` по-прежнему
+       {config: res} с front/front_index.
+  * Фронты флапают пакетно (132/31 то OK то timeout; 74 живёт стабильнее);
+    без повторных проб в main pass хорошие фронты теряются. Фронт-резерв
+    (front_rescue_pass, 16 воркеров, прежние публикованные фронты + все
+    failed stealth при <4 фронтах) в прогоне №2 поймал 132 и 74 — оставляем.
+  * REBUILD файлов (focused, 20:2x): standalone `rebuild_ru_validated.py`
+    восстановил FIN_CONF+RESULTS из results.json, прогнал НОВЫЙ 2-ступенчатый
+    chain-pass по всем 542 chain-only таргетам через живые фронты и пересобрал
+    front_pool/final_best/final_chain. Тем самым опубликованный список
+    перепроверен на момент публикации (а не 40-минутной давности).
+- TODO после публикации: пользователь обновляет подписку в приложении/Hiddify,
+  проверяет direct (4 сервера из RU) и bypass «Обход блокировок»
+  (SS/ws таргеты через front_pool).
+  Результат REBUILD: 496 chain-only (ss 487, tcp 5, ws 4) через живые фронты
+  (скорости 36–831 КБ/с при 8 воркерах), final_best = 150 (3 direct + 147 ss),
+  front_pool = 3. Независимая перепроверка перед публикацией: direct probe 3/3
+  фронтов OK, chain verify 6/6 случайных ss-таргетов OK (134–612 КБ/с через 132).

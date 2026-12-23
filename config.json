@@ -42,7 +42,7 @@
     },
     "chain_test": {
       "enabled": true,
-      "timeout": 10,
+      "timeout": 15,
       "max_fronts": 3,
       "front_configs": []
     }

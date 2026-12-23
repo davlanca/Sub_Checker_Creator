@@ -233,16 +233,32 @@ def _write_sub_file(path, configs, header=FILE_HEADER_TEXT):
     return len(lines)
 
 
-def build_ru_validated_files(configs, results):
+def _front_sort_key(config_str, results):
+    """Order front candidates: alive/reachable with lowest warm ping first,
+    then highest speed. Fronts are all in _FRONT_TRANSPORTS and ru_ok True,
+    so the key is purely about how good a relay the server is."""
+    rk = result_key(config_str)
+    m = results.get(rk, {}) if rk is not None else {}
+    ping = m.get("ping_ms")
+    speed = m.get("speed_kbps") or 0
+    return (0 if ping is not None else 1,
+            ping if ping is not None else float("inf"),
+            -speed, transport_rank(config_str))
+
+
+def build_ru_validated_files(configs, results, chain_results=None):
     """Write front_pool.txt and final_best.txt from this run's survivors.
 
     configs: alive-after-proxy config strings (FIN_CONF).
     results: RESULTS dict keyed by result_key -> {"ping_ms","speed_kbps","ru_ok"}.
+    chain_results: optional {config: {"ping_ms","speed_kbps",...}} for targets
+    that failed the direct probe but passed chain_pass() through a working front.
     Returns (pool_count, best_count)."""
     # 1) Front pool: stealth transports PROVEN reachable from RU (ru_ok True), cap.
+    #    Best-quality relay first (lower warm ping / higher speed).
     fronts = []
     seen = set()
-    for c in sort_by_transport(configs):
+    for c in sorted(configs, key=lambda c: _front_sort_key(c, results)):
         rk = result_key(c)
         if rk is None or rk in seen:
             continue
@@ -252,34 +268,89 @@ def build_ru_validated_files(configs, results):
         fronts.append(c)
         if len(fronts) >= FRONT_POOL_SIZE:
             break
+    direct_front_count = len(fronts)
+    # Fronts that carried at least one successful chain probe this run are
+    # also proven working relays from RU, even if their own direct test was
+    # flaky (the network drops these free relays intermittently). Add them
+    # after the direct survivors while the pool has room.
+    if chain_results:
+        front_keys = {result_key(c) for c in fronts}
+        use_count = {}
+        for _c, res in chain_results.items():
+            f_uri = (res or {}).get("front")
+            if not isinstance(f_uri, str) or "://" not in f_uri:
+                continue
+            fk = result_key(f_uri)
+            if fk is None or fk in front_keys:
+                continue
+            rec = use_count.setdefault(fk, [0, f_uri.strip()])
+            rec[0] += 1
+        for fk, (_n, f_uri) in sorted(
+                use_count.items(),
+                key=lambda kv: (-kv[1][0], transport_rank(kv[1][1]), kv[1][1])):
+            if len(fronts) >= FRONT_POOL_SIZE:
+                break
+            if config_transport(f_uri) not in _FRONT_TRANSPORTS:
+                continue
+            front_keys.add(fk)
+            fronts.append(f_uri)
+    chain_front_count = len(fronts) - direct_front_count
     pool_count = _write_sub_file("front_pool.txt", fronts)
 
-    # 2) final_best: top-N targets. "RU-validated" now means PROVEN reachable
-    #    from RU: only ru_ok True servers are published (None/False never).
-    #    Direct-from-RU = stealth transport; chain-only = DPI-blocked protocol
-    #    (SS/kcp/ws/grpc/http/h2/tcp) that needs the bypass front even though
-    #    its TCP is reachable from RU. Recorded order: direct first (best-first
-    #    quality), then chain-only.
+    # 2) final_best: top-N targets. "RU-validated" now means PROVEN usable
+    #    from RU: direct-from-RU = stealth transport that passed the direct
+    #    tunnel test (ru_ok True); chain-only = DPI-blocked transport
+    #    (SS/kcp/ws/grpc/http/h2/tcp) that is dead directly but came alive
+    #    through a front this run (chain_results) - the app chains those
+    #    through front_pool.txt when the bypass toggle is on.
+    #    Recorded order: direct first (best-first quality), then chain-only.
     direct, chain = [], []
+    seen_direct = set()
     for c in sort_by_transport(configs):
         rk = result_key(c)
-        if rk is None:
+        if rk is None or rk in seen_direct:
             continue
         m = results.get(rk, {})
         if m.get("ru_ok") is not True:
             continue  # unverified or blocked: never publish as RU-validated
+        seen_direct.add(rk)
         if config_transport(c) in _CHAIN_TRANSPORTS:
             chain.append(c)  # needs bypass front from RU (protocol-blocked)
         else:
             direct.append(c)
     direct = sorted(direct, key=lambda c: _quality_key(c, results.get(result_key(c), {}), False))
-    chain = sorted(chain, key=lambda c: _quality_key(c, results.get(result_key(c), {}), True))
+    chain_meta = {}
+    chain_via_front = 0
+    if chain_results:
+        for c, res in chain_results.items():
+            rk = result_key(c)
+            if rk is None or rk in seen_direct:
+                continue
+            if config_transport(c) not in _CHAIN_TRANSPORTS:
+                continue  # app shows non-chain transports in direct mode, where it is dead
+            seen_direct.add(rk)
+            chain.append(c)
+            chain_meta[c] = {"ping_ms": (res or {}).get("ping_ms"),
+                             "speed_kbps": (res or {}).get("speed_kbps")}
+            chain_via_front += 1
+
+    def _chain_sort_key(c):
+        rk = result_key(c)
+        m = results.get(rk, {}) if rk is not None else {}
+        if m.get("ru_ok") is not True:
+            m = chain_meta.get(c, {})
+        return _quality_key(c, m, True)
+
+    chain = sorted(chain, key=_chain_sort_key)
     best = (direct + chain)[:FINAL_BEST_SIZE]
     best_count = _write_sub_file("final_best.txt", best)
 
-    print(f"front_pool.txt: {pool_count} stealth RU-reachable fronts; "
+    print(f"front_pool.txt: {pool_count} stealth RU-reachable fronts "
+          f"(direct {direct_front_count}"
+          + (f" + chain-proven {chain_front_count}" if chain_front_count else "") + "); "
           f"final_best.txt: {best_count} targets "
-          f"(direct {min(len(direct), FINAL_BEST_SIZE)} + chain-only).")
+          f"(direct {len(direct)} + chain-only {len(chain)}, "
+          f"{chain_via_front} verified via front chain this run).")
     return pool_count, best_count
 
 
@@ -1500,7 +1571,10 @@ def _ru_worker_loop():
 def _ru_worker_start():
     """Start the RU worker threads (idempotent)."""
     global _ru_worker_threads, _ru_time_deadline
-    _ru_time_deadline = time.time() + RU_CHECK_TIME_BUDGET
+    # On a Russian local network the verdict is instant (the tunnel test is
+    # the proof), so no wall-clock budget applies; elsewhere (CI +
+    # check-host.net) keep the budget bounded.
+    _ru_time_deadline = 0 if _local_network_is_ru() else time.time() + RU_CHECK_TIME_BUDGET
     _ru_worker_threads = [t for t in _ru_worker_threads if t.is_alive()]
     if _ru_worker_threads:
         return
@@ -1571,7 +1645,7 @@ def _ru_check_publish_candidates(configs: list, results: dict):
           f"(check-host, cc {_detect_local_country_code()})...")
     global _ru_time_deadline, _ru_check_rate_limited
     _ru_check_rate_limited = False
-    _ru_time_deadline = time.time() + TARGETED_RU_BUDGET
+    _ru_time_deadline = 0 if _local_network_is_ru() else time.time() + TARGETED_RU_BUDGET
     checked = 0
     for k in keys:
         if _ru_time_deadline and time.time() > _ru_time_deadline:
@@ -2223,7 +2297,17 @@ def ping_all():
 # Runs only on a RU network (on GitHub Actions nothing is protocol-blocked,
 # so the direct pass already covers everything).
 # ==============================================================================
-CHAIN_DEFAULTS = {"enabled": True, "timeout": 10, "max_fronts": 3, "front_configs": []}
+CHAIN_DEFAULTS = {"enabled": True, "timeout": 15, "max_fronts": 3, "front_configs": []}
+# Chain-only servers are validated in two stages so the speed bar is fair:
+# the gate pass runs at full concurrency (only a fast Apple probe, so CPU/IO
+# contention is fine) and the verify pass re-measures warm ping + speed with
+# CHAIN_VERIFY_WORKERS parallel sessions. The front relay's bandwidth is
+# shared across those sessions, so the per-stream bar must be lower than the
+# standalone-direct SPEED_MIN_KBPS=50: a stream that proves >= this KB/s
+# under 8-way sharing is comfortably faster than this for a single client
+# (our sequential probes through the same fronts score 90-420 KB/s).
+CHAIN_VERIFY_WORKERS = 8
+CHAIN_SPEED_MIN_KBPS = 30
 
 
 def _load_chain_settings() -> dict:
@@ -2235,31 +2319,148 @@ def _load_chain_settings() -> dict:
     return st
 
 
-def _collect_chain_fronts(st: dict, max_fronts: int) -> list:
-    """Front proxy URIs: explicit config.json list first, then the checker's
-    own previous survivors from final_all.txt / final.txt."""
+def _collect_chain_fronts(st: dict, max_fronts: int, extra_fronts=None) -> list:
+    """Front proxy URIs: fronts proven alive directly in THIS run first, then
+    explicit config.json list, then the checker's own previous survivors from
+    front_pool.txt / final_all.txt / final.txt. Deduplicated by server
+    (protocol, host, port) so the same relay is not probed twice with
+    different query strings."""
     uris = []
-    for u in (st.get("front_configs") or []):
-        if isinstance(u, str) and "://" in u and u.strip() not in uris:
-            uris.append(u.strip())
-    for path in ("front_pool.txt", "final_all.txt", "final.txt"):
+    seen_keys = set()
+
+    def _add(u):
+        if not isinstance(u, str) or "://" not in u:
+            return
+        u = u.strip()
+        if not u or u in uris:
+            return
+        rk = result_key(u)
+        if rk is not None:
+            if rk in seen_keys:
+                return
+            seen_keys.add(rk)
+        uris.append(u)
+
+    for u in (extra_fronts or []):
         if len(uris) >= max_fronts:
             break
+        _add(u)
+    for u in (st.get("front_configs") or []):
+        if len(uris) >= max_fronts:
+            break
+        _add(u)
+    # Files on disk are last run's survivors: only use them when there is no
+    # fresher information (otherwise stale dead fronts would burn chain probes).
+    if not uris:
+        for path in ("front_pool.txt", "final_all.txt", "final.txt"):
+            if len(uris) >= max_fronts:
+                break
+            if not os.path.exists(path):
+                continue
+            try:
+                with open(path, encoding="utf-8", errors="replace") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line or line.startswith("//") or "://" not in line:
+                            continue
+                        _add(line)
+                        if len(uris) >= max_fronts:
+                            break
+            except OSError:
+                continue
+    return uris[:max_fronts]
+
+
+# Front rescue: stealth relays are the scarce resource for the bypass mode,
+# and they are also the flakiest part of the network. During the full-load
+# ping pass (40 parallel sing-box instances) a working-but-slow relay often
+# times out once and disappears for the whole run. Before the chain pass we
+# therefore retry (a) last run's published fronts (they are still in
+# normal.txt, or reused if the subscription dropped them) and (b) when this
+# run found fewer than FRONT_RESCUE_MIN_FRONTS working fronts, all stealth
+# configs that failed the direct pass - at lower concurrency, where slow
+# relays get a fair second chance.
+FRONT_RESCUE_MIN_FRONTS = 4
+FRONT_RESCUE_WORKERS = 16
+
+
+def _previous_front_candidates(sun_nms):
+    """Front URIs from the last published front_pool.txt / final_best.txt,
+    mapped to the freshest link for the same server (protocol, host, port)
+    from this run's subscription when available."""
+    fresh = {}
+    for c in sun_nms:
+        rk = result_key(c)
+        if rk is not None and rk not in fresh:
+            fresh[rk] = c.strip()
+    out, seen = [], set()
+    for path in ("front_pool.txt", "final_best.txt"):
         if not os.path.exists(path):
             continue
         try:
             with open(path, encoding="utf-8", errors="replace") as f:
                 for line in f:
-                    line = line.strip()
-                    if not line or line.startswith("//") or "://" not in line:
+                    c = line.strip()
+                    if not c or c.startswith("//") or "://" not in c:
                         continue
-                    if line not in uris:
-                        uris.append(line)
-                    if len(uris) >= max_fronts:
-                        break
+                    if config_transport(c) not in _FRONT_TRANSPORTS:
+                        continue
+                    rk = result_key(c)
+                    if rk is None or rk in seen:
+                        continue
+                    seen.add(rk)
+                    out.append(fresh.get(rk, c))
         except OSError:
             continue
-    return uris[:max_fronts]
+    return out
+
+
+def front_rescue_pass():
+    """Second chance for stealth configs that flaked during the full-load
+    ping pass. Only runs on a Russian local network. New survivors go through
+    the normal process_ping() path (tunnel test + speed + FIN_CONF + RU
+    verdict), so they become ordinary front candidates for this run."""
+    if not _local_network_is_ru():
+        return
+    sun_nms, _ = load_config()
+    if not sun_nms:
+        return
+    ok_keys = {k for k in (result_key(c) for c in FIN_CONF) if k}
+    ok_front_keys = {result_key(c) for c in FIN_CONF
+                     if config_transport(c) in _FRONT_TRANSPORTS and result_key(c)}
+    candidates, seen = [], set()
+    for c in _previous_front_candidates(sun_nms):
+        rk = result_key(c)
+        if rk is None or rk in ok_keys or rk in seen:
+            continue
+        seen.add(rk)
+        candidates.append(c)
+    if len(ok_front_keys) < FRONT_RESCUE_MIN_FRONTS:
+        for c in sun_nms:
+            if config_transport(c) not in _FRONT_TRANSPORTS:
+                continue
+            rk = result_key(c)
+            if rk is None or rk in ok_keys or rk in seen:
+                continue
+            seen.add(rk)
+            candidates.append(c.strip())
+    if not candidates:
+        return
+    print(f"Front rescue: retrying {len(candidates)} stealth configs with "
+          f"{FRONT_RESCUE_WORKERS} workers (slow/flaky relays get a second chance)...")
+    base_t = len(sun_nms) + 50
+
+    def _one(item):
+        idx, c = item
+        try:
+            process_ping(c, base_t + idx, False)
+        except Exception as e:
+            print(f"Front rescue error for #{idx}: {e}")
+
+    before = len(FIN_CONF)
+    with ThreadPoolExecutor(max_workers=FRONT_RESCUE_WORKERS) as executor:
+        list(executor.map(_one, list(enumerate(candidates))))
+    print(f"Front rescue: done, {len(FIN_CONF) - before} more direct-alive server(s).")
 
 
 def _build_chain_config(target_uri: str, front_uri: str, cv: int) -> dict:
@@ -2293,10 +2494,10 @@ def _build_chain_config(target_uri: str, front_uri: str, cv: int) -> dict:
     return config
 
 
-def _chain_probe(target_uri: str, t: int, fronts: list, st: dict):
+def _chain_probe(target_uri: str, t: int, fronts: list, st: dict, gate_only: bool = False):
     """Try each front until the target passes the Apple gate through the
-    chain. On success also measures warm ping and speed in the same session.
-    Returns a result dict or None."""
+    chain. On success also measures warm ping and speed in the same session,
+    unless gate_only (the fast stage-1 probe). Returns a result dict or None."""
     timeout = int(st.get("timeout") or 10)
     for fi, front_uri in enumerate(fronts):
         fk, tk = result_key(front_uri), result_key(target_uri)
@@ -2306,7 +2507,7 @@ def _chain_probe(target_uri: str, t: int, fronts: list, st: dict):
         try:
             cfg = _build_chain_config(target_uri, front_uri, cv)
         except Exception:
-            return None
+            continue  # unsupported front/target combination; try another front
         hi = next(x for x in cfg["inbounds"] if x.get("tag") == "http-in")
         host, port = hi["listen"], hi["listen_port"]
         conf_path = os.path.join(TMP_DIR, f"chain_{t}.json")
@@ -2329,6 +2530,8 @@ def _chain_probe(target_uri: str, t: int, fronts: list, st: dict):
                     continue
             except Exception:
                 continue
+            if gate_only:
+                return {"front": front_uri, "front_index": fi}
             warm_ms, _src = _measure_warm_ping(proxies)
             speed = None
             started = time.time()
@@ -2361,7 +2564,7 @@ def chain_pass():
     st = _load_chain_settings()
     if not st.get("enabled"):
         print("Chain test: disabled in config.json, skipping.")
-        return
+        return {}
     try:
         country = _detect_local_country_code()
     except Exception:
@@ -2370,51 +2573,112 @@ def chain_pass():
     if country != "RU" and not force:
         print(f"Chain test: local network is {country or 'unknown'} (not RU); "
               f"nothing is protocol-blocked here, skipping.")
-        return
-    fronts = _collect_chain_fronts(st, int(st.get("max_fronts") or 3))
+        return {}
+    max_fronts = int(st.get("max_fronts") or 3)
+    # Fronts proven alive directly on this network in THIS run come first
+    # (best relay quality first): the files on disk may still hold the
+    # previous run's fronts (e.g. dead Cloudflare ws+tls configs that
+    # check-host wrongly marked reachable).
+    cur_fronts = []
+    seen_front_keys = set()
+    for c in sorted(FIN_CONF, key=lambda c: _front_sort_key(c, RESULTS)):
+        rk = result_key(c)
+        if rk is None or rk in seen_front_keys:
+            continue
+        # FIN_CONF = configs that just passed the direct tunnel test from
+        # THIS network in THIS run, so they are proven-alive fronts already
+        # (even if the RU verdict worker has not caught up yet).
+        if config_transport(c) not in _FRONT_TRANSPORTS:
+            continue
+        seen_front_keys.add(rk)
+        cur_fronts.append(c)
+        if len(cur_fronts) >= max_fronts:
+            break
+    fronts = _collect_chain_fronts(st, max_fronts, cur_fronts)
     if not fronts:
-        print("Chain test: no front proxies available (no final_all.txt / final.txt "
-              "and no chain_test.front_configs in config.json), skipping.")
-        return
+        print("Chain test: no front proxies available (no direct RU-alive stealth "
+              "fronts, no final_all.txt / final.txt and no chain_test.front_configs "
+              "in config.json), skipping.")
+        return {}
     sun_nms, _ = load_config()
     if not sun_nms:
-        return
+        return {}
     ok_keys = {k for k in (result_key(c) for c in FIN_CONF) if k}
+    # Only chain-only transports (SS, plain ws/grpc/http/h2/tcp/kcp) are
+    # worth chaining: those are the configs the app hides in direct mode and
+    # routes through the front when the bypass toggle is on. A REALITY/TLS
+    # config that failed directly is not published in final_best (the app
+    # shows it as a direct server, where it does not work from RU), so
+    # probing it through the chain would only waste time.
     targets = [(t, c) for t, c in enumerate(sun_nms)
-               if (result_key(c) or ("x", t)) not in ok_keys]
-    print(f"Chain test: retrying {len(targets)} configs that failed the direct probe "
-          f"through {len(fronts)} front proxy(ies)...")
+               if (result_key(c) or ("x", t)) not in ok_keys
+               and config_transport(c) in _CHAIN_TRANSPORTS]
+    print(f"Chain test: retrying {len(targets)} chain-only configs that failed the "
+          f"direct probe through {len(fronts)} front proxy(ies)...")
     if not targets:
-        return
+        return {}
+    # Stage 1 (gate): at full concurrency find which front actually carries
+    # each target. Only a fast Apple probe, so parallel sing-box sessions do
+    # not skew the measurement.
+    gate_fronts = {}
+    gate_lock = threading.Lock()
+
+    def _work_gate(item):
+        t, c = item
+        c = c.strip()
+        try:
+            r = _chain_probe(c, t, fronts, st, gate_only=True)
+        except Exception as e:
+            print(f"Chain test error for config #{t}: {e}")
+            return
+        if r:
+            with gate_lock:
+                gate_fronts[c] = (t, r["front"])
+
+    with ThreadPoolExecutor(max_workers=TH_MAX_WORKER) as executor:
+        list(executor.map(_work_gate, targets))
+    if not gate_fronts:
+        print("Chain test: no servers pass the front gate; nothing to verify.")
+        return {}
+    # Stage 2 (verify): re-probe the gate-passed targets through exactly the
+    # front that carried them, at low concurrency, so warm ping and speed are
+    # measured the way a single client would see them (not 40-way shared).
     chain_results = {}
     chain_lock = threading.Lock()
+    print(f"Chain test: {len(gate_fronts)}/{len(targets)} passed the gate; "
+          f"verifying with {CHAIN_VERIFY_WORKERS} workers "
+          f"(speed bar {CHAIN_SPEED_MIN_KBPS} KB/s shared across them)...")
 
-    def _work(item):
-        t, c = item
+    def _work_verify(item):
+        c, (t, front) = item
         try:
-            res = _chain_probe(c, t, fronts, st)
+            res = _chain_probe(c, t, [front], st)
         except Exception as e:
             print(f"Chain test error for config #{t}: {e}")
             return
         if not res:
             return
+        spd = res.get("speed_kbps")
+        if spd is None or spd < CHAIN_SPEED_MIN_KBPS:
+            return  # gate passed but the chain is too slow to be usable
         with chain_lock:
             chain_results[c] = res
         speed_txt = f", speed {res['speed_kbps']:.0f} KB/s" if res.get("speed_kbps") else ""
         print(f"CHAIN SUCCESS: config #{t} alive through front "
               f"{res['front'][:70]}: warm ping {res['ping_ms']}ms{speed_txt}")
 
-    with ThreadPoolExecutor(max_workers=TH_MAX_WORKER) as executor:
-        list(executor.map(_work, targets))
+    with ThreadPoolExecutor(max_workers=CHAIN_VERIFY_WORKERS) as executor:
+        list(executor.map(_work_verify, gate_fronts.items()))
     if not chain_results:
         print("Chain test: no additional servers came alive through the front chain.")
-        return
+        return {}
     with open("final_chain.txt", "w", encoding="utf-8") as f:
         for c in sort_by_transport(list(chain_results.keys())):
             f.write(c.strip() + "\n")
     print(f"Chain test: {len(chain_results)} more servers are ALIVE but protocol-blocked "
           f"from Russia; written to final_chain.txt (use through a chained front proxy, "
           f"like WARP in Hiddify).")
+    return chain_results
 
 # ==============================================================================
 # больше не используем# ==============================================================================
@@ -2866,14 +3130,19 @@ def main():
         print("Custom check finished successfully.")
         sys.exit()
 
+    # Front rescue (RU local runs only): give stealth relays that flaked
+    # during the full-load ping pass a quiet second chance before the chain
+    # pass needs them as front proxies.
+    front_rescue_pass()
+
     # مرحله ۲.۵: RU-вердикты записываем, но ничего не выбрасываем:
     # results.json - полный аудит выживших после прокси+скорость, с вердиктами.
     # RU verdicts were already collected by the RU worker during ping_all():
     # wait for the queue to drain and apply the verdicts.
     _ru_worker_drain_and_stop()
     # Chain pass: on a RU network, retry configs the DPI blocked (Shadowsocks,
-    # some plain VMess) through front proxies from final_all.txt / final.txt.
-    chain_pass()
+    # some plain VMess) through front proxies from this run's direct survivors.
+    chain_results = chain_pass() or {}
     # Останавливаем фоновую публикацию: дальше - финальная запись
     # в одном потоке, чтобы не было гонок за results.json.
     _pub_stop.set()
@@ -2893,13 +3162,19 @@ def main():
 
     # RU-validated outputs for the app: front_pool.txt (stealth relays really
     # reachable from RU, for the "bypass" toggle) and final_best.txt (top-N
-    # targets, direct-from-RU first, chain-only after). Built from the FULL
-    # survivor list (before the strict RU trim) so chain-only servers (SS and
-    # other TCP-blocked ones) are still offerable via the front.
-    # First make sure every publish candidate has a real RU verdict, so
-    # unverified (ru_ok None) servers NEVER end up in the RU-validated files.
-    _ru_check_publish_candidates(FIN_CONF, RESULTS)
-    build_ru_validated_files(FIN_CONF, RESULTS)
+    # targets: direct-from-RU first, then chain-only targets verified through
+    # a front this run; built from the FULL survivor list before the strict
+    # RU trim). Only a checker running ON a Russian network can prove that a
+    # server really tunnels from RU (direct tunnel test / chain probe); on
+    # GitHub Actions (US/EU) check-host TCP is not proof (Cloudflare edges
+    # answer TCP from RU while the tunnel itself is DPI-blocked), so there we
+    # NEVER rewrite these files - the last RU-run versions stay in the repo.
+    if _local_network_is_ru():
+        _ru_check_publish_candidates(FIN_CONF, RESULTS)
+        build_ru_validated_files(FIN_CONF, RESULTS, chain_results)
+    else:
+        print("RU-validated files: local network is not Russian; keeping "
+              "front_pool.txt/final_best.txt from the last RU run unchanged.")
 
     # final.txt: живые + доступные из России (True) И непроверенные (None).
     # Выкидываются только подтвержденно заблокированные (False).
