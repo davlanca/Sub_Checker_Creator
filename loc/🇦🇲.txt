@@ -1,4 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@83.141.81.138:443?flow=xtls-rprx-vision&security=reality&sni=at-224-ugmf.tunel-to-russia.site&fp=firefox&pbk=x4JCydfKdmVPzhtCp6fZGt3gzyZ9L-N4_U5H4JUtRQE&sid=3e731cb8f739379f&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B2
+vless://14288ba3-e8e7-4287-bd29-992eb1c40958@ws.holograms.media:443?security=tls&type=ws&path=%2Fws&host=ws.holograms.media&packetEncoding=xudp&sni=ws.holograms.media&fp=chrome&encryption=none#%F0%9F%87%A6%F0%9F%87%B2
+vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?type=ws&security=tls&sni=ws.holograms.media&path=%2Fws&host=ws.holograms.media#%F0%9F%87%A6%F0%9F%87%B2
+vless://14288ba3-e8e7-4287-bd29-992eb1c40958@unpkg.com:443?type=ws&security=tls&sni=ws.holograms.media&fp=chrome&host=ws.holograms.media&path=%2Fws#%F0%9F%87%A6%F0%9F%87%B2

@@ -1,9 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?encryption=none&fp=firefox&host=germanyhetz.onlineblog.ir&security=tls&sni=germanyhetz.onlineblog.ir&type=httpupgrade#%F0%9F%87%AA%F0%9F%87%AA
-vless://8f3e293d-4462-46c5-b5f4-c263ca889d93@141.0.187.32:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=git.wetkiss.ru&pbk=NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA&sid=d27809ab7c93561d&fp=firefox&spx=/#%F0%9F%87%AA%F0%9F%87%AA
-vless://8f3e293d-4462-46c5-b5f4-c263ca889d93@141.0.187.66:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=grafana.wetkiss.ru&pbk=NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA&sid=d27809ab7c93561d&fp=firefox&spx=/#%F0%9F%87%AA%F0%9F%87%AA
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%AA%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.197.9:19999#%F0%9F%87%AA%F0%9F%87%AA
-vless://05b8bddf-ff28-4504-b12a-33df21f52319@germanyhetz.onlineblog.ir:443?encryption=none&security=tls&sni=germanyhetz.onlineblog.ir&fp=chrome&type=httpupgrade&host=germanyhetz.onlineblog.ir&packetEncoding=xudp#%F0%9F%87%AA%F0%9F%87%AA
+vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?type=httpupgrade&security=tls&fp=firefox&sni=germanyhetz.onlineblog.ir&path=%2F&encryption=none#%F0%9F%87%AA%F0%9F%87%AA
+vless://2b0dc17b-3558-433e-98b3-2782ef5bffec@64.188.82.144:443?flow=xtls-rprx-vision&security=reality&sni=ee1774.maxleshax.icu&fp=firefox&pbk=7oPnia729NPAaYRQ8fLurBrprd9JM9hzg3QqTuhMrTk&sid=e033df8cbb573cc3&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%AA
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%AA%F0%9F%87%AA
