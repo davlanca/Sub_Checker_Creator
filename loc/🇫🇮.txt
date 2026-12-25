@@ -1,7 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&host=%2F%3FTELEGRAM---ICV2RAY---ICV2RAY---ICV2RAY---ICV2RAY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#%F0%9F%87%AB%F0%9F%87%AE
-vless://d21b34d9-59af-42c1-87ed-1086c8f15678@217.60.134.38:443?security=reality&encryption=none&pbk=S9UjQV00niR9YCdXIN-R7u2hwNES-NDvHScQ-N8aWxI&fp=firefox&type=grpc&serviceName=anycast&sni=nordic-edge.deep-link.cloud&sid=9f24b7c183a6de50#%F0%9F%87%AB%F0%9F%87%AE
-vmess://eyJ2IjoiMiIsInBzIjoi8J+Hq/Cfh64iLCJhZGQiOiIxMDcuMTQ5LjM1LjE1IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiMCIsInZjbiI6IiIsInBjcyI6IiJ9
-vless://43af3730-a906-4937-8c78-058dafe6260a@de1.song69.fun:2119?security=reality&flow=xtls-rprx-vision&sni=de1.song69.fun&fp=firefox&pbk=pvgNn1v3EzCHgrPLKSqxQzPQIdLfvLhhRnubL0jRJTI#%F0%9F%87%AB%F0%9F%87%AE
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fi1.s812331.shop&fp=firefox&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE
+vless://d21b34d9-59af-42c1-87ed-1086c8f15678@217.60.134.38:443?type=grpc&security=reality&sni=nordic-edge.deep-link.cloud&pbk=S9UjQV00niR9YCdXIN-R7u2hwNES-NDvHScQ-N8aWxI&sid=9f24b7c183a6de50&fp=firefox&serviceName=anycast#%F0%9F%87%AB%F0%9F%87%AE
+vless://62941da9-4641-436b-8f50-44f62dae4077@217.60.134.9:443?flow=xtls-rprx-vision&security=tls&sni=assets.cloud-kmt.com&alpn=http%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE
