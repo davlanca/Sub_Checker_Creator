@@ -1,4 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-trojan://xhl549341@104.18.42.98:443?security=tls&sni=tro.baiyi.cloudns.org&alpn=h3&type=ws&host=tro.baiyi.cloudns.org&path=/?ed=2560#%F0%9F%87%B2%F0%9F%87%BE
+vless://65d3f9b3-d289-4a8e-9c87-90bba156de30@104.21.1.78:443?security=tls&type=ws&path=%2F&host=ld.235231.xyz&packetEncoding=xudp&sni=ld.235231.xyz&fp=chrome#%F0%9F%87%B2%F0%9F%87%BE
+vless://ba4236db-a072-40ce-b72f-bdd5a226bc5a@saas.sin.fan:443?encryption=none&security=tls&sni=747c4c2c.vwcc.ccwu.cc&fp=chrome&type=ws&host=747c4c2c.vwcc.ccwu.cc&path=%2F#%F0%9F%87%B2%F0%9F%87%BE
+vless://5f11c240-89df-494c-9c81-8b619023bb58@789156.xyz:443?host=789156.xyz&path=%2Ffp%3Dchromefp%3Dchromesecurity%3Dtls&security=tls&sni=789156.xyz&type=ws#%F0%9F%87%B2%F0%9F%87%BE
