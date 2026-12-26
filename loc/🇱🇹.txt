@@ -2,9 +2,11 @@
 //profile-update-interval: 1
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@87.86.208.18:19999#%F0%9F%87%B1%F0%9F%87%B9
+vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&fp=firefox&type=tcp#%F0%9F%87%B1%F0%9F%87%B9
 vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@155.212.185.162:19466?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc&sid=c39ac10c96e3f8e2&fp=chrome&spx=%2F#%F0%9F%87%B1%F0%9F%87%B9
 vmess://eyJhZGQiOiI4Ny44Ni4yMDguOCIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7Hwn4e5Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.112.70.144:51812?encryption=none&type=grpc&serviceName=a011cbbf93c9&mode=gun&security=reality&sni=lt.jetstoreapp.ru&fp=firefox&pbk=aCv8AWKo4IHBI5MfpIhcE-13v6UA2fZrlqtVb0Ye4gw&sid=979bdae065ce88f5#%F0%9F%87%B1%F0%9F%87%B9
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?encryption=none&security=reality&sni=bdc5a0t.lt4.h1clayd.click&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none&fp=ios#%F0%9F%87%B1%F0%9F%87%B9
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@84.75.64.61:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&fp=chrome&type=tcp&sni=bdc5a0t.lt3.h1clayd.click&sid=0b7a02ad3ef5b4e3#%F0%9F%87%B1%F0%9F%87%B9
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.88.183.55:443?&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=chrome&packet-encoding=xudp&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&headerType=none&path=%2F#%F0%9F%87%B1%F0%9F%87%B9
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt3.h1clayd.click:443?security=reality&type=tcp&packetEncoding=none&sni=bdc5a0t.lt3.h1clayd.click&fp=firefox&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo#%F0%9F%87%B1%F0%9F%87%B9
