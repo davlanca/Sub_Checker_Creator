@@ -2,6 +2,6 @@
 //profile-update-interval: 1
 
 vmess://eyJhZGQiOiIxNTguMTczLjE4LjIwOCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4em8J+HuiIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.214.132:443?encryption=none&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F#%F0%9F%87%A6%F0%9F%87%BA
-vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.hk:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F#%F0%9F%87%A6%F0%9F%87%BA
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.37.154:443?security=tls&sni=xx.jimobenpao.com&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#%F0%9F%87%A6%F0%9F%87%BA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.185.207:443?allowInsecure=0&alpn=http/1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%87%A6%F0%9F%87%BA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.99.69:443?fp=chrome&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%87%A6%F0%9F%87%BA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.64.145.58:443?security=tls&sni=xx.jimobenpao.com&alpn=http/1.1&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#%F0%9F%87%A6%F0%9F%87%BA
