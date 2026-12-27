@@ -1,7 +1,7 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.94.107:443?encryption=none&security=tls&sni=xx.jimobenpao.com&type=ws&path=%2F&host=xx.jimobenpao.com#%F0%9F%87%A6%F0%9F%87%BA
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.16.180.112:443?type=ws&encryption=none&flow=&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&allowInsecure=0&fp=chrome&packetEncoding=xudp#%F0%9F%87%A6%F0%9F%87%BA
-vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.152.53:443?security=tls&sni=xx.jimobenpao.com&alpn=http/1.1&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#%F0%9F%87%A6%F0%9F%87%BA
-vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.153.209:443?type=ws&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&path=%2F&host=xx.jimobenpao.com#%F0%9F%87%A6%F0%9F%87%BA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.25.240.209:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%87%A6%F0%9F%87%BA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@cu.877774.xyz:443?security=tls&sni=xx.jimobenpao.com&alpn=http/1.1&fp=&type=ws&path=/&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#%F0%9F%87%A6%F0%9F%87%BA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.193.56:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%87%A6%F0%9F%87%BA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.136.107:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F#%F0%9F%87%A6%F0%9F%87%BA
