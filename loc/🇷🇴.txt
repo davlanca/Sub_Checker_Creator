@@ -1,7 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B7%F0%9F%87%B4
-vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&security=reality&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e#%F0%9F%87%B7%F0%9F%87%B4
 vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=01312a10bde874ca&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&encryption=none#%F0%9F%87%B7%F0%9F%87%B4
-vless://0802bcf8-96ff-46fd-8fc8-4b089dbfd184@193.178.170.128:443?flow=xtls-rprx-vision&security=reality&sni=ru-06.cxdx.ru&fp=firefox&pbk=4jPvxuuDru829ZhAH9-ePUGfeYONttHJpI9XJims-1g&sid=038e38477e7f37ea#%F0%9F%87%B7%F0%9F%87%B4
+vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=tcp&fp=safari#%F0%9F%87%B7%F0%9F%87%B4
+vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&security=reality&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e#%F0%9F%87%B7%F0%9F%87%B4
