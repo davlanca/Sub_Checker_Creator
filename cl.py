@@ -3168,8 +3168,13 @@ def main():
     # server really tunnels from RU (direct tunnel test / chain probe); on
     # GitHub Actions (US/EU) check-host TCP is not proof (Cloudflare edges
     # answer TCP from RU while the tunnel itself is DPI-blocked), so there we
-    # NEVER rewrite these files - the last RU-run versions stay in the repo.
-    if _local_network_is_ru():
+    # normally NEVER rewrite these files - the last RU-run versions stay in
+    # the repo. FORCE_RU_LOCAL=1 (set in .github/workflows/cl.yml) opts the
+    # CI into rewriting them anyway, using check-host.net's RU nodes as the
+    # RU reachability proxy (weaker than a real RU tunnel, but keeps the
+    # files fresh on the schedule). The publish budget stays bounded because
+    # _local_network_is_ru() still sees the runner's real (non-RU) country.
+    if _local_network_is_ru() or os.environ.get("FORCE_RU_LOCAL") == "1":
         _ru_check_publish_candidates(FIN_CONF, RESULTS)
         build_ru_validated_files(FIN_CONF, RESULTS, chain_results)
     else:

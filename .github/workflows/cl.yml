@@ -14,6 +14,11 @@ permissions:
 
 env:
   SING_BOX_VERSION: "1.14.10"
+  # Rewrite front_pool.txt / final_best.txt on every run even though the
+  # runner is not in Russia: RU reachability is proxied via check-host.net
+  # Moscow/Petersburg nodes instead of a direct tunnel from RU (see the
+  # FORCE_RU_LOCAL branch in cl.py; budgets stay bounded).
+  FORCE_RU_LOCAL: "1"
 
 jobs:
   build-and-commit:
