@@ -1,5 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
+
 vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@claude.prem-ai.shop:443?type=ws&security=tls&path=%2Fgateway%2Fv1%2Fws%2F0b9a45f442be0384dc7d896585f0f588&sni=claude.prem-ai.shop&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7
 vless://04c16649-bbf3-41fc-99eb-7507668221d2@77.221.154.152:8444?security=tls&type=ws&path=%2F%40Marisa_kristi&host=jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev&packetEncoding=xudp&sni=jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev&fp=chrome&encryption=none#%F0%9F%87%AF%F0%9F%87%B5
 vless://e7678bcb-be0c-4275-aa1d-6298324a003e@185.18.250.2:443?security=tls&type=ws&path=%2FZSwEHuFy9lC7zgDp&host=worker3.cidayo573832.workers.dev&packetEncoding=xudp&sni=worker3.cidayo573832.workers.dev&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA
