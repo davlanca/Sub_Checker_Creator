@@ -2,4 +2,6 @@
 //profile-update-interval: 1
 
 vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%B4
+vless://be47fdf5-4dc8-494d-9448-ff468ee985aa@88.218.42.56:443?security=tls&sni=fr.wartywarthog.cc#%F0%9F%87%B7%F0%9F%87%B4
 vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&security=reality&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e#%F0%9F%87%B7%F0%9F%87%B4
+vless://cf80585e-6146-474b-b857-c44ebbb993fd@65.38.121.4:443?type=tcp&security=reality&sni=yastatic.net&pbk=xa0XRHQ0-i2tAtVK_bPH7PCL9RQR4SvYc9C_bX20yiY&sid=2e78105805ac17e0&encryption=none&fp=chrome#%F0%9F%87%B7%F0%9F%87%B4
