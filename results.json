@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:45:44.358582+00:00",
+  "generated_at": "2026-12-28T21:56:10.908266+00:00",
   "count": 1626,
   "results": [
     {
@@ -241,7 +241,7 @@
       "tag": "🇮🇪",
       "ping_ms": 120,
       "speed_kbps": 1555,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&alpn=http%2F1.1&sni=aws95-03d6.ir-learn.com&fp=chrome#%F0%9F%87%AE%F0%9F%87%AA"
     },
     {
@@ -252,7 +252,7 @@
       "tag": "🇮🇪",
       "ping_ms": 118,
       "speed_kbps": 1589,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@34.255.236.200:443?security=tls&encryption=none&fp=chrome&type=ws&sni=aws23-5f99.ir-learn.com&host=aws23-5f99.ir-learn.com&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&alpn=http%2F1.1#%F0%9F%87%AE%F0%9F%87%AA"
     },
     {
@@ -263,7 +263,7 @@
       "tag": "🇺🇸",
       "ping_ms": 47,
       "speed_kbps": 4287,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://61d7b154-0477-475c-9a3c-bb5947ffad55@aws26-31bb.ir-learn.com:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dliodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g&packetEncoding=xudp&alpn=http%2F1.1&sni=aws26-31bb.ir-learn.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -274,7 +274,7 @@
       "tag": "🇺🇸",
       "ping_ms": 79,
       "speed_kbps": 5158,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://d2285863-72f2-4ba5-8046-21f5066877ab@199.232.153.242:443?path=%2Fws&security=tls&host=anecdotal-part.video-streams.org&fp=chrome&type=ws&sni=anecdotal-part.video-streams.org#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -285,7 +285,7 @@
       "tag": "",
       "ping_ms": 88,
       "speed_kbps": 5549,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7gg5py65Zy65o6o6I2QOmRhZmVpLmRlIOe+juWbvSA4OV9JUFY0IiwiYWRkIjoiMTg4LjExNC45OS4xMzciLCJwb3J0IjoiNDQzIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OCIsImhvc3QiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJmcCI6ImNocm9tZSJ9#%20t.me%2Frjsxrd"
     },
     {
@@ -296,7 +296,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 73,
       "speed_kbps": 3693,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJhZGQiOiJndWFud2FuZy5hd3Nuby5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hscy9jY3R2NXBoZC5tM3U4IiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoi8J+PtOKAjeKYoO+4jyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0"
     },
     {
@@ -307,7 +307,7 @@
       "tag": "🇩🇪",
       "ping_ms": 307,
       "speed_kbps": 1091,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://7105fc6b-928b-4526-936b-1ee8eb154796@leviko-de2771.shopingggg.ir:443?alpn=http/1.1&encryption=none&fp=chrome&path=/Cpanel/Api/Logs/key%3Dm2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8&security=tls&sni=aws28-0cb6.ir-learn.com&type=ws#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -318,7 +318,7 @@
       "tag": "🇺🇸",
       "ping_ms": 27,
       "speed_kbps": 14146,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://429f67ae-ae34-4126-84c7-edfec0612cab@nameless.autologous.workers.dev:443?encryption=none&security=tls&sni=nameless.autologous.workers.dev&fp=chrome&type=ws&host=nameless.autologous.workers.dev&path=%2FSVNET#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -329,7 +329,7 @@
       "tag": "",
       "ping_ms": 57,
       "speed_kbps": 5262,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7gg5py65Zy65o6o6I2QOmRhZmVpLmRlIOe+juWbvSAxNV9JUFY0IiwiYWRkIjoiMTcyLjY3LjE5MC4xNjQiLCJwb3J0IjoiNDQzIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OCIsImhvc3QiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJmcCI6ImNocm9tZSJ9#%20t.me%2Frjsxrd"
     },
     {
@@ -340,7 +340,7 @@
       "tag": "🇸🇮",
       "ping_ms": 165,
       "speed_kbps": 1229,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://fc66f21f-419c-41ff-8753-2c4c96a29dfd@157.90.163.56:443?path=%2F&security=tls&encryption=none&insecure=0&host=nam.node-37.ir&fp=chrome&type=ws&allowInsecure=0&sni=nam.node-37.ir#%F0%9F%87%B8%F0%9F%87%AE"
     },
     {
@@ -351,7 +351,7 @@
       "tag": "🇺🇸",
       "ping_ms": 53,
       "speed_kbps": 4268,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://1439cc9b-8906-45fc-aff0-205df9826cdf@44.227.253.200:443?security=tls&sni=aws99-11a7.ir-learn.com&fp=chrome&type=ws&path=/Cpanel/Api/Logs/key%3Dlnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -362,7 +362,7 @@
       "tag": "🇺🇸",
       "ping_ms": 589,
       "speed_kbps": 539,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiJvcGVuYWkuY29tIiwicG9ydCI6IjQ0MyIsImlkIjoiZTZiMzliYWUtZWUzNy00NTY1LWI4YWYtOGJiMzUxODkwMTNiIiwiYWlkIjoiMCIsInNjeSI6ImFlcy0xMjgtZ2NtIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiJyYWlzaW5nLWJydW5ldHRlLXBvaW50aW5nLW9yYml0LnRyeWNsb3VkZmxhcmUuY29tIiwicGF0aCI6Ii9lNmIzOWJhZS1lZTM3LTQ1NjUtYjhhZi04YmIzNTE4OTAxM2Itdm1lc3MiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJyYWlzaW5nLWJydW5ldHRlLXBvaW50aW5nLW9yYml0LnRyeWNsb3VkZmxhcmUuY29tIiwidGVzdF9uYW1lIjoiVVM1MyJ9"
     },
     {
@@ -373,7 +373,7 @@
       "tag": "🇬🇧",
       "ping_ms": 735,
       "speed_kbps": 1008,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?security=tls&type=ws&path=/cdn-cgi/ws&packetEncoding=xudp&sni=uk1.connectsuite.org&fp=chrome#%F0%9F%87%AC%F0%9F%87%A7"
     },
     {
@@ -384,7 +384,7 @@
       "tag": "🇯🇵",
       "ping_ms": 262,
       "speed_kbps": 1005,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.228:443?security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -395,7 +395,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 691,
       "speed_kbps": 1448,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&security=tls&sni=uk1.connectsuite.org&type=ws#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     },
     {
@@ -406,7 +406,7 @@
       "tag": "🇺🇸",
       "ping_ms": 93,
       "speed_kbps": 5642,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.149.242:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -417,7 +417,7 @@
       "tag": "🇯🇵",
       "ping_ms": 644,
       "speed_kbps": 864,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?security=tls&sni=jp3.yohototo.top&fp=edge&type=ws&path=tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -428,7 +428,7 @@
       "tag": "🇺🇸",
       "ping_ms": 97,
       "speed_kbps": 4813,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?host=cf.meiqiu816.top&path=%2Fcfws&security=tls&sni=cf.meiqiu816.top&type=ws#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -439,7 +439,7 @@
       "tag": "🇯🇵",
       "ping_ms": 165,
       "speed_kbps": 287,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.98.0:443?security=tls&sni=jp3.yohototo.top&alpn=http/1.1&fp=chrome&type=ws&path=tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -450,7 +450,7 @@
       "tag": "🇯🇵",
       "ping_ms": 190,
       "speed_kbps": 1193,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.33.59:443?security=tls&sni=jp3.yohototo.top&fp=&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -461,7 +461,7 @@
       "tag": "🇯🇵",
       "ping_ms": 669,
       "speed_kbps": 1017,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.217.240:443?security=tls&sni=jp3.yohototo.top&fp=ios&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -472,7 +472,7 @@
       "tag": "🇺🇸",
       "ping_ms": 64,
       "speed_kbps": 9490,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -483,7 +483,7 @@
       "tag": "🇺🇸",
       "ping_ms": 321,
       "speed_kbps": 642,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJhZGQiOiIxMDQuMTcuMjE1LjE0OCIsImFpZCI6IjAiLCJob3N0IjoicmFpc2luZy1icnVuZXR0ZS1wb2ludGluZy1vcmJpdC50cnljbG91ZGZsYXJlLmNvbSIsImlkIjoiZTZiMzliYWUtZWUzNy00NTY1LWI4YWYtOGJiMzUxODkwMTNiIiwibmV0Ijoid3MiLCJwYXRoIjoiL2U2YjM5YmFlLWVlMzctNDU2NS1iOGFmLThiYjM1MTg5MDEzYi12bWVzcyIsInBvcnQiOiI0NDMiLCJwcyI6IvCfh7rwn4e4Iiwic2N5IjoiYXV0byIsInNuaSI6InJhaXNpbmctYnJ1bmV0dGUtcG9pbnRpbmctb3JiaXQudHJ5Y2xvdWRmbGFyZS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwiYWxwbiI6IiIsImZwIjoiIn0"
     },
     {
@@ -494,7 +494,7 @@
       "tag": "🇺🇸",
       "ping_ms": 117,
       "speed_kbps": 547,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://cf9b375b-0eff-4762-b312-1ed73c051940@172.67.136.139:2083?security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&path=/cfws&host=cf.meiqiu816.top&packetEncoding=xudp&encryption=none#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -505,7 +505,7 @@
       "tag": "🇸🇬",
       "ping_ms": 396,
       "speed_kbps": 189,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://54b0b6d1-c378-47ae-b4f7-b1755bd6c63a@104.19.0.1:443?&security=tls&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#%F0%9F%87%B8%F0%9F%87%AC"
     },
     {
@@ -516,7 +516,7 @@
       "tag": "🇩🇪",
       "ping_ms": 633,
       "speed_kbps": 408,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://7105fc6b-928b-4526-936b-1ee8eb154796@63.180.94.47:443?security=tls&sni=aws28-0cb6.ir-learn.com&alpn=http/1.1&fp=chrome&type=ws&path=/Cpanel/Api/Logs/key%3Dm2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -527,7 +527,7 @@
       "tag": "🇺🇸",
       "ping_ms": 118,
       "speed_kbps": 3253,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.73.242:443?encryption=none&security=tls&sni=guessable-turnpikes.cdn-content.com&fp=chrome&type=ws&host=guessable-turnpikes.cdn-content.com&path=%2Fws#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -538,7 +538,7 @@
       "tag": "🇯🇵",
       "ping_ms": 363,
       "speed_kbps": 678,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.3:443?security=tls&sni=jp3.yohototo.top&alpn=http/1.1&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -549,7 +549,7 @@
       "tag": "🇯🇵",
       "ping_ms": 166,
       "speed_kbps": 609,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -560,7 +560,7 @@
       "tag": "🇺🇸",
       "ping_ms": 113,
       "speed_kbps": 4999,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://cf9b375b-0eff-4762-b312-1ed73c051940@104.21.94.139:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&host=cf.meiqiu816.top&path=/cfws#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -571,7 +571,7 @@
       "tag": "🇯🇵",
       "ping_ms": 575,
       "speed_kbps": 681,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.96.3:443?security=tls&sni=jp3.yohototo.top&fp=&type=ws&path=/tyxyws&host=jp3.yohototo.top&packetEncoding=xudp&encryption=none#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -582,7 +582,7 @@
       "tag": "🇯🇵",
       "ping_ms": 592,
       "speed_kbps": 725,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?alpn=http%2F1.1&fp=android&host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -593,7 +593,7 @@
       "tag": "🇯🇵",
       "ping_ms": 525,
       "speed_kbps": 441,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?&security=tls&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=%2Ftyxyws#%F0%9F%87%AF%F0%9F%87%B5"
     },
     {
@@ -604,7 +604,7 @@
       "tag": "🇩🇪",
       "ping_ms": 216,
       "speed_kbps": 1104,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://2f7ae7bf-7374-4840-b53a-66131e5b6f87@34.3.0.101:443?type=ws&security=tls&sni=connectivitycheck.gstatic.com&fp=chrome&alpn=http%2F1.1&host=relay-de-953114532203.europe-west2.run.app&path=%2F#%F0%9F%87%A9%F0%9F%87%AA"
     },
     {
@@ -615,7 +615,7 @@
       "tag": "🇺🇸",
       "ping_ms": 477,
       "speed_kbps": 266,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7giLCJhZGQiOiIxODguMTE0Ljk5LjEzNyIsInBvcnQiOiI4NDQzIiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsInBhdGgiOiIvbE1uc1pVTjQvIiwidGxzIjoidGxzIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0ZXN0X25hbWUiOiJVUzM3In0"
     },
     {
@@ -626,7 +626,7 @@
       "tag": "",
       "ping_ms": 171,
       "speed_kbps": 207,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vmess://eyJ2IjoiMiIsInBzIjoi5pyq55+lMTI5IiwiYWRkIjoiMTg4LjExNC45Ni4zIiwicG9ydCI6Ijg0NDMiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwicGF0aCI6Ii9sTW5zWlVONC8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRlc3RfbmFtZSI6IjEyOSJ9#%20t.me%2Frjsxrd"
     },
     {
@@ -637,7 +637,7 @@
       "tag": "🏴‍☠️",
       "ping_ms": 205,
       "speed_kbps": 1272,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc#%F0%9F%8F%B4%E2%80%8D%E2%98%A0%EF%B8%8F"
     },
     {
@@ -648,7 +648,7 @@
       "tag": "🇨🇭",
       "ping_ms": 145,
       "speed_kbps": 1405,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://96d5b5b4-31c1-40ab-b9c8-ce1a8c7f2c0f@138.124.242.87:10444?security=tls&sni=docs.mediadocs.online&alpn=h2&fp=firefox&type=grpc&serviceName=api.v0e5d#%F0%9F%87%A8%F0%9F%87%AD"
     },
     {
@@ -659,7 +659,7 @@
       "tag": "🇵🇱",
       "ping_ms": 155,
       "speed_kbps": 1166,
-      "ru_ok": null,
+      "ru_ok": true,
       "config": "vless://2e0d54b1-625f-46ec-b235-5fbe7ffa3857@2.27.255.31:443?flow=xtls-rprx-vision&security=tls&sni=dedu2027.site#%F0%9F%87%B5%F0%9F%87%B1"
     },
     {
@@ -4036,7 +4036,7 @@
       "tag": "🇺🇸",
       "ping_ms": 20,
       "speed_kbps": 9387,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.62.39:19999#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -4509,7 +4509,7 @@
       "tag": "🇺🇸",
       "ping_ms": 20,
       "speed_kbps": 8522,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.182.108:19999#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -4685,7 +4685,7 @@
       "tag": "🇺🇸",
       "ping_ms": 21,
       "speed_kbps": 9363,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@76.9.109.9:19999#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -9723,7 +9723,7 @@
       "tag": "🇺🇸",
       "ping_ms": 20,
       "speed_kbps": 11850,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.88.62.7:19999#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
@@ -16840,7 +16840,7 @@
       "tag": "🇺🇸",
       "ping_ms": 20,
       "speed_kbps": 11197,
-      "ru_ok": null,
+      "ru_ok": false,
       "config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@76.9.109.79:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8"
     },
     {
