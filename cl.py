@@ -204,11 +204,9 @@ _CHAIN_TRANSPORTS = {"ss", "kcp", "ws", "grpc", "http", "h2", "tcp"}
 
 
 def _front_ok(config_str: str, meta: dict) -> bool:
-    """A config is a usable front only if it is stealth-transport AND proven
-    reachable from RU (ru_ok True). Unverified (None) or blocked (False)
-    servers are never published as fronts: a dead relay is worse than none."""
-    if meta.get("ru_ok") is not True:
-        return False
+    """A config is a usable front if it is a stealth transport that survived
+    the proxy + speed test. RU verification is off (CHECK_RU=False): a
+    working relay is enough."""
     return config_transport(config_str) in _FRONT_TRANSPORTS
 
 
@@ -249,108 +247,54 @@ def _front_sort_key(config_str, results):
 def build_ru_validated_files(configs, results, chain_results=None):
     """Write front_pool.txt and final_best.txt from this run's survivors.
 
+    No RU verification anymore (CHECK_RU is off): a server qualifies by
+    passing the proxy + ping + speed tests, and "best" is purely quality
+    (lower ping first, then higher speed, then transport rank). Both files
+    are ALWAYS rewritten with the current run's results.
+
     configs: alive-after-proxy config strings (FIN_CONF).
     results: RESULTS dict keyed by result_key -> {"ping_ms","speed_kbps","ru_ok"}.
-    chain_results: optional {config: {"ping_ms","speed_kbps",...}} for targets
-    that failed the direct probe but passed chain_pass() through a working front.
+    chain_results: optional {config: {...}} from chain_pass(); used for
+    quality numbers of configs that only came alive through a front.
     Returns (pool_count, best_count)."""
-    # 1) Front pool: stealth transports PROVEN reachable from RU (ru_ok True), cap.
-    #    Best-quality relay first (lower warm ping / higher speed).
-    fronts = []
-    seen = set()
+
+    def _meta(c):
+        rk = result_key(c)
+        m = results.get(rk, {}) if rk is not None else {}
+        if not m and chain_results:
+            m = chain_results.get(c) or {}
+        return m
+
+    # 1) Front pool: top stealth transports by quality, capped at FRONT_POOL_SIZE.
+    fronts, seen = [], set()
     for c in sorted(configs, key=lambda c: _front_sort_key(c, results)):
         rk = result_key(c)
         if rk is None or rk in seen:
             continue
         seen.add(rk)
-        if not _front_ok(c, results.get(rk, {})):
+        if not _front_ok(c, _meta(c)):
             continue
         fronts.append(c)
         if len(fronts) >= FRONT_POOL_SIZE:
             break
-    direct_front_count = len(fronts)
-    # Fronts that carried at least one successful chain probe this run are
-    # also proven working relays from RU, even if their own direct test was
-    # flaky (the network drops these free relays intermittently). Add them
-    # after the direct survivors while the pool has room.
-    if chain_results:
-        front_keys = {result_key(c) for c in fronts}
-        use_count = {}
-        for _c, res in chain_results.items():
-            f_uri = (res or {}).get("front")
-            if not isinstance(f_uri, str) or "://" not in f_uri:
-                continue
-            fk = result_key(f_uri)
-            if fk is None or fk in front_keys:
-                continue
-            rec = use_count.setdefault(fk, [0, f_uri.strip()])
-            rec[0] += 1
-        for fk, (_n, f_uri) in sorted(
-                use_count.items(),
-                key=lambda kv: (-kv[1][0], transport_rank(kv[1][1]), kv[1][1])):
-            if len(fronts) >= FRONT_POOL_SIZE:
-                break
-            if config_transport(f_uri) not in _FRONT_TRANSPORTS:
-                continue
-            front_keys.add(fk)
-            fronts.append(f_uri)
-    chain_front_count = len(fronts) - direct_front_count
     pool_count = _write_sub_file("front_pool.txt", fronts)
 
-    # 2) final_best: top-N targets. "RU-validated" now means PROVEN usable
-    #    from RU: direct-from-RU = stealth transport that passed the direct
-    #    tunnel test (ru_ok True); chain-only = DPI-blocked transport
-    #    (SS/kcp/ws/grpc/http/h2/tcp) that is dead directly but came alive
-    #    through a front this run (chain_results) - the app chains those
-    #    through front_pool.txt when the bypass toggle is on.
-    #    Recorded order: direct first (best-first quality), then chain-only.
-    direct, chain = [], []
-    seen_direct = set()
-    for c in sort_by_transport(configs):
+    # 2) final_best: exactly the top FINAL_BEST_SIZE best survivors by quality.
+    best, seen_best = [], set()
+    for c in sorted(dedup_configs(configs), key=lambda c: _quality_key(c, _meta(c))):
         rk = result_key(c)
-        if rk is None or rk in seen_direct:
-            continue
-        m = results.get(rk, {})
-        if m.get("ru_ok") is not True:
-            continue  # unverified or blocked: never publish as RU-validated
-        seen_direct.add(rk)
-        if config_transport(c) in _CHAIN_TRANSPORTS:
-            chain.append(c)  # needs bypass front from RU (protocol-blocked)
-        else:
-            direct.append(c)
-    direct = sorted(direct, key=lambda c: _quality_key(c, results.get(result_key(c), {}), False))
-    chain_meta = {}
-    chain_via_front = 0
-    if chain_results:
-        for c, res in chain_results.items():
-            rk = result_key(c)
-            if rk is None or rk in seen_direct:
+        if rk is not None:
+            if rk in seen_best:
                 continue
-            if config_transport(c) not in _CHAIN_TRANSPORTS:
-                continue  # app shows non-chain transports in direct mode, where it is dead
-            seen_direct.add(rk)
-            chain.append(c)
-            chain_meta[c] = {"ping_ms": (res or {}).get("ping_ms"),
-                             "speed_kbps": (res or {}).get("speed_kbps")}
-            chain_via_front += 1
-
-    def _chain_sort_key(c):
-        rk = result_key(c)
-        m = results.get(rk, {}) if rk is not None else {}
-        if m.get("ru_ok") is not True:
-            m = chain_meta.get(c, {})
-        return _quality_key(c, m, True)
-
-    chain = sorted(chain, key=_chain_sort_key)
-    best = (direct + chain)[:FINAL_BEST_SIZE]
+            seen_best.add(rk)
+        best.append(c)
+        if len(best) >= FINAL_BEST_SIZE:
+            break
     best_count = _write_sub_file("final_best.txt", best)
 
-    print(f"front_pool.txt: {pool_count} stealth RU-reachable fronts "
-          f"(direct {direct_front_count}"
-          + (f" + chain-proven {chain_front_count}" if chain_front_count else "") + "); "
-          f"final_best.txt: {best_count} targets "
-          f"(direct {len(direct)} + chain-only {len(chain)}, "
-          f"{chain_via_front} verified via front chain this run).")
+    print(f"front_pool.txt: {pool_count} stealth fronts; "
+          f"final_best.txt: {best_count} best targets "
+          f"(of {len(configs)} survivors).")
     return pool_count, best_count
 
 
@@ -394,7 +338,7 @@ CHECK_HOST_IRANIAN_NODES = [
 # a TCP connect from Russian nodes (Moscow + Saint Petersburg). It only
 # filters configs that already passed the proxy + speed test, and it fails
 # OPEN: on any API problem the config is kept, never dropped.
-CHECK_RU = True
+CHECK_RU = False  # RU verification is off: no check-host.net pass, much faster runs
 CHECK_HOST_RU_NODES = [
     "ru2.node.check-host.net",  # Moscow, Russia
     "ru3.node.check-host.net",  # Saint Petersburg, Russia
@@ -1507,6 +1451,8 @@ _ru_worker_threads = []
 
 def _ru_enqueue_for_config(config_str: str):
     """Put the config's (host, port) on the RU-check queue (deduped)."""
+    if not CHECK_RU:
+        return  # RU verification is off: nothing to enqueue, no workers run
     try:
         host, port = extract_host_port(config_str)
     except Exception:
@@ -1570,6 +1516,8 @@ def _ru_worker_loop():
 
 def _ru_worker_start():
     """Start the RU worker threads (idempotent)."""
+    if not CHECK_RU:
+        return  # RU verification is off: no worker threads
     global _ru_worker_threads, _ru_time_deadline
     # On a Russian local network the verdict is instant (the tunnel test is
     # the proof), so no wall-clock budget applies; elsewhere (CI +
@@ -1588,6 +1536,8 @@ def _ru_worker_drain_and_stop():
     """Enqueue any FIN_CONF server not yet queued (safety sweep), wait
     until the RU queue is empty, stop the worker, then apply all known
     verdicts to RESULTS and save the RU cache."""
+    if not CHECK_RU:
+        return  # RU verification is off: nothing was enqueued, nothing to drain
     _ru_worker_start()
     for _c in list(FIN_CONF):
         _ru_enqueue_for_config(_c)
@@ -3160,26 +3110,11 @@ def main():
             _f.write(_c + "\n")
     print(f"final_all.txt: kept {len(FIN_CONF)} servers alive via proxy (all, regardless of Russia).")
 
-    # RU-validated outputs for the app: front_pool.txt (stealth relays really
-    # reachable from RU, for the "bypass" toggle) and final_best.txt (top-N
-    # targets: direct-from-RU first, then chain-only targets verified through
-    # a front this run; built from the FULL survivor list before the strict
-    # RU trim). Only a checker running ON a Russian network can prove that a
-    # server really tunnels from RU (direct tunnel test / chain probe); on
-    # GitHub Actions (US/EU) check-host TCP is not proof (Cloudflare edges
-    # answer TCP from RU while the tunnel itself is DPI-blocked), so there we
-    # normally NEVER rewrite these files - the last RU-run versions stay in
-    # the repo. FORCE_RU_LOCAL=1 (set in .github/workflows/cl.yml) opts the
-    # CI into rewriting them anyway, using check-host.net's RU nodes as the
-    # RU reachability proxy (weaker than a real RU tunnel, but keeps the
-    # files fresh on the schedule). The publish budget stays bounded because
-    # _local_network_is_ru() still sees the runner's real (non-RU) country.
-    if _local_network_is_ru() or os.environ.get("FORCE_RU_LOCAL") == "1":
-        _ru_check_publish_candidates(FIN_CONF, RESULTS)
-        build_ru_validated_files(FIN_CONF, RESULTS, chain_results)
-    else:
-        print("RU-validated files: local network is not Russian; keeping "
-              "front_pool.txt/final_best.txt from the last RU run unchanged.")
+    # App outputs: front_pool.txt (stealth fronts for the "bypass" toggle)
+    # and final_best.txt (top-150 best survivors by quality). Always
+    # rewritten from the current run - no RU verification (CHECK_RU=False),
+    # so this works identically on GitHub Actions and locally.
+    build_ru_validated_files(FIN_CONF, RESULTS, chain_results)
 
     # final.txt: живые + доступные из России (True) И непроверенные (None).
     # Выкидываются только подтвержденно заблокированные (False).

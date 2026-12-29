@@ -48,15 +48,9 @@ Sub Checker Creator собирает конфиги из подписок, пр�
 
 ### Сайт
 
-```
-https://davlanca.github.io/Sub_Checker_Creator/
-```
-
-Таблица из `final.txt` и замеры из `results.json`. Перед проверкой с телефона выключи VPN. Живые конфиги можно скачать прямо с сайта.
-
 ### Как пользоваться
 
-1. Возьми `final.txt` как подписку в v2box (или скачай конфиги с сайта).
+1. Возьми `final.txt` как подписку в v2box.
 2. Проверь с телефона: тест в v2box - истина, серверный список - только предфильтр.
 3. Один таймаут - не значит мёртвый сервер: серверы мигают между прогонами и тестами на телефоне.
 
@@ -118,17 +112,9 @@ Example funnel from one run: about 310 unique configs - about 52 alive through t
 | `*_b64.txt` | Same lists in base64, for subscription |
 | `ru_check_cache.json` | Russia check cache |
 
-### Website
-
-```
-https://davlanca.github.io/Sub_Checker_Creator/
-```
-
-A table from `final.txt` and measurements from `results.json`. Turn off your VPN before checking from your phone. Live configs can be downloaded right from the site.
-
 ### How to use
 
-1. Use `final.txt` as a subscription in v2box (or download configs from the site).
+1. Use `final.txt` as a subscription in v2box.
 2. Check from your phone: the v2box test is the truth, the server list is only a prefilter.
 3. One timeout does not mean a dead server: servers flap between runs and phone tests.
 
