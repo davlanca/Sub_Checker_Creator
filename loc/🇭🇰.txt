@@ -1,10 +1,12 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206TUFZSTlHREFBWDd3UkE4bTN2QVlyWXNSUTViNWg2V0JlaDJsa0Vnek5GQT06clh6YWlUYzNFNUx4cm0xUi9CQS85empmalkzZ2U1TjhGL3RKYkEwU25SQT0=@185.199.71.118:555#%F0%9F%87%AD%F0%9F%87%B0
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@138.199.62.226:19999#%F0%9F%87%AD%F0%9F%87%B0
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#%F0%9F%87%AD%F0%9F%87%B0
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7AiLCJhZGQiOiIxNTEuMjQ3LjQ0LjE3IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJub25lIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiYWxwbiI6IiIsImZwIjoiIn0
-vless://afad8e36-5e33-4bc3-85c9-ae5d56d38fb7@191.223.39.187:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.17173.com&fp=chrome&security=reality&pbk=pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM&sid=c6b71ca78e0b8edf&packetEncoding=xudp#%F0%9F%87%AD%F0%9F%87%B0
-vless://47e5a966-f2a3-4dd2-a335-77e581bb3bfe@103.41.7.33:2298?type=raw&security=reality&sni=www.apple.com&flow=xtls-rprx-vision&pbk=vg3cqgYLLla-tIFMqeLoGn5p4b5POmS4x5sPSBToHE8&sid=ded48887dd6ed070&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0
 vmess://eyJhZGQiOiIxNTEuMjQ3LjQ0LjE1IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4et8J+HsCIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
-vless://601cb3b6-a056-40cb-a8fe-90832111fca2@187.54.52.254:15670?allowInsecure=0&flow=xtls-rprx-vision&fp=firefox&pbk=V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q&security=reality&sid=d405e0cb146f67f2&sni=www.lovelive-anime.jp&type=tcp#%F0%9F%87%AD%F0%9F%87%B0
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HrfCfh7AiLCJhZGQiOiIxNTEuMjQ3LjQ0LjYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJub25lIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiYWxwbiI6IiIsImZwIjoiIn0
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.18:19999#%F0%9F%87%AD%F0%9F%87%B0
+vless://601cb3b6-a056-40cb-a8fe-90832111fca2@187.54.52.254:15670?security=reality&encryption=none&pbk=V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q&host=www.lovelive-anime.jp&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=www.lovelive-anime.jp&sid=d405e0cb146f67f2#%F0%9F%87%AD%F0%9F%87%B0
+vmess://eyJhZGQiOiI4Ny44My4xNzEuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh63wn4ewIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://47e5a966-f2a3-4dd2-a335-77e581bb3bfe@103.41.7.33:2298?type=tcp&security=reality&sni=www.apple.com&flow=xtls-rprx-vision&pbk=vg3cqgYLLla-tIFMqeLoGn5p4b5POmS4x5sPSBToHE8&sid=ded48887dd6ed070&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0
+vless://afad8e36-5e33-4bc3-85c9-ae5d56d38fb7@191.223.39.187:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM&sid=c6b71ca78e0b8edf&sni=www.17173.com#%F0%9F%87%AD%F0%9F%87%B0
