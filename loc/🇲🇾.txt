@@ -1,8 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://70bd7e36-518b-4ff7-a185-9085d220bdda@104.26.13.31:8443?alpn=http%2F1.1&fp=chrome&host=dry-snow-82af.xncncnxnnsnz.workers.dev&path=%2F%3Fed%3D2560&security=tls&sni=dry-snow-82af.xncncnxnnsnz.workers.dev&type=ws#%F0%9F%87%B2%F0%9F%87%BE
-vmess://eyJhZGQiOiI0Ny4yNTAuMTM1LjI0NCIsImlkIjoiYWVkYzY2YjgtOTlkNy00YTIxLTgzMTAtNjE4NzBlN2Y4NzBkIiwicG9ydCI6IjEwMDAwIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0IjoicmF3IiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiLwn4ey8J+HviJ9
-vless://d342d11e-d424-4583-b36e-524ab1f0afa4@188.114.97.3:2083?&security=tls&sni=newwk1.f1w.de5.net&type=ws&headerType=none&host=newwk1.f1w.de5.net&path=%2F%3Fed%3D2560#%F0%9F%87%B2%F0%9F%87%BE
-vmess://eyJhZGQiOiIxNTEuMjQ0LjE0LjE3IiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh7Lwn4e+Iiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.3.33:19999#%F0%9F%87%B2%F0%9F%87%BE
+vless://d342d11e-d424-4583-b36e-524ab1f0afa4@172.66.44.211:2083?&security=tls&fp=chrome&sni=wk1.f1w.de5.net&type=ws&headerType=none&host=wk1.f1w.de5.net&path=%2F#%F0%9F%87%B2%F0%9F%87%BE
+vmess://eyJhZGQiOiIxNTEuMjQ0LjE0LjgiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HsvCfh74iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ
