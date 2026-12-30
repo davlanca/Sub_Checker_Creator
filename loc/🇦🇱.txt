@@ -2,4 +2,3 @@
 //profile-update-interval: 1
 
 vless://b637c9c7-d14e-44ac-b905-569f2d04fb21@201.34.151.247:454?security=tls&sni=s1.24buratino.ru&alpn=h2&fp=firefox&type=grpc&serviceName=buratino&allowInsecure=0&encryption=none#%F0%9F%87%A6%F0%9F%87%B1
-vless://09d12273-9d6b-4f6a-8083-3523004f7291@91.220.109.3:454?security=tls&encryption=none&sni=s4.24buratino.ru&fp=firefox&alpn=h2&type=grpc&serviceName=buratino#%F0%9F%87%A6%F0%9F%87%B1
