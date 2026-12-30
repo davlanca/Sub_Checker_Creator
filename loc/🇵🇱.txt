@@ -2,7 +2,6 @@
 //profile-update-interval: 1
 
 vless://61c48d35-1afe-44fd-a837-4a70e496f18c@95.129.236.77:443?alpn=%5B%22http%2F1.1%22%5D&encryption=none&fp=edge&host=sprout.sport.sowt2.app&path=%2Fgateway%2Fv1%2Fws%2Fd278a5202ad59252716893c94c3f5a37&security=tls&sni=sprout.sport.sowt2.app&type=ws#%F0%9F%87%B5%F0%9F%87%B1
-vless://61c48d35-1afe-44fd-a837-4a70e496f18c@sprout.sport.sowt2.app:443?security=tls&type=ws&sni=sprout.sport.sowt2.app&path=%2Fgateway%2Fv1%2Fws%2Fd278a5202ad59252716893c94c3f5a37&host=sprout.sport.sowt2.app&fp=ios#%F0%9F%87%B5%F0%9F%87%B1
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#%F0%9F%87%B5%F0%9F%87%B1
 vless://55bd4521-3f45-4749-9855-6f37d0140984@c739cet.pl6.hopnode.icu:443?security=reality&sni=c739cet.pl6.hopnode.icu&fp=chrome&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%B5%F0%9F%87%B1
 vless://55bd4521-3f45-4749-9855-6f37d0140984@82.24.154.10:443?security=reality&encryption=none&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=c739cet.pl6.hopnode.icu&sid=4fe1be6dc5eb3a59#%F0%9F%87%B5%F0%9F%87%B1
