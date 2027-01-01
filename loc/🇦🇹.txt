@@ -1,7 +1,6 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://292077a3-f8a1-4b85-97e2-1bb3fd615523@my.kredo-media.ru:443?encryption=none&type=ws&security=tls&sni=my.kredo-media.ru&alpn=http%2F1.1&path=%2Fw-3d68b025b2fa&fp=android#%F0%9F%87%A6%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@154.47.19.33:19999#%F0%9F%87%A6%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.110.60.9:19999#%F0%9F%87%A6%F0%9F%87%B9
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.110.60.36:19999#%F0%9F%87%A6%F0%9F%87%B9
@@ -15,4 +14,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.106:52014?encryption=none
 vmess://eyJhZGQiOiJsZXZpa28tYXQ5MjE5LnNob3BpbmdnZ2cuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTEzNzEiLCJwcyI6IvCfh6bwn4e5Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.25:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#%F0%9F%87%A6%F0%9F%87%B9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.7:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%A6%F0%9F%87%B9
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@86.106.119.23:2443?sni=gr.freeguard.org#%F0%9F%87%A6%F0%9F%87%B9
