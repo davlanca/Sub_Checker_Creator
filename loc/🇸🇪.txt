@@ -1,8 +1,9 @@
 //profile-title: base64:Q2hlY2tlZCBjb25maWdz
 //profile-update-interval: 1
 
-vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA
+vless://2c7a965b-87a4-448f-af92-170ce3fcbd4c@188.225.62.37:443?authority=xcterm.com&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.se&sni=xcterm.com&type=grpc#%F0%9F%87%B8%F0%9F%87%AA
 vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@app2.mdstm.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=app2.mdstm.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@83.166.235.220:443?flow=xtls-rprx-vision&security=tls&sni=app2.mdstm.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@62.93.166.163:19999#%F0%9F%87%B8%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.27:19999#%F0%9F%87%B8%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.159.13.9:19999#%F0%9F%87%B8%F0%9F%87%AA
