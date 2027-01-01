@@ -2,6 +2,7 @@
 //profile-update-interval: 1
 
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org&path=%2f#%F0%9F%87%AE%F0%9F%87%A9
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@43.229.254.71:443?encryption=none&security=tls&sni=v1n3.11676767.xyz&type=ws&host=v1n3.11676767.xyz&path=%2Fpicture%2Flessons#%F0%9F%87%AE%F0%9F%87%A9
 vless://41a279e7-7547-452e-9d45-fc9ab2756a12@3.168.50.167:443?type=httpupgrade&security=tls&fp=chrome&sni=d1jcauqygny66c.cloudfront.net&path=%2Fupvless&host=d1jcauqygny66c.cloudfront.net&encryption=none#%F0%9F%87%AE%F0%9F%87%A9
 hy2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org#%F0%9F%87%AE%F0%9F%87%A9
 vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?encryption=none&security=tls&type=ws&host=kozel.cc.cd&path=/118.151.222.66=17317&sni=kozel.cc.cd#%F0%9F%87%AE%F0%9F%87%A9
