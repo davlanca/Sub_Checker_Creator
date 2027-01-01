@@ -2,8 +2,6 @@
 //profile-update-interval: 1
 
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org&path=%2f#%F0%9F%87%AE%F0%9F%87%A9
-vless://1246e51a-97cd-4d5c-9842-76dd3420bbe2@188.114.97.6:443?security=tls&type=ws&path=/id-tksi&host=investor.fb.com.r3xxe.eu.cc&packetEncoding=xudp&sni=investor.fb.com.r3xxe.eu.cc&fp=chrome&encryption=none#%F0%9F%87%AE%F0%9F%87%A9
-hy2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org#%F0%9F%87%AE%F0%9F%87%A9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.48.16:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%AE%F0%9F%87%A9
-vless://ca89d559-5459-4bce-8ace-dd46bc72c7e7@103.77.106.197:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE&sid=d89f9c220834f97d#%F0%9F%87%AE%F0%9F%87%A9
 vless://41a279e7-7547-452e-9d45-fc9ab2756a12@3.168.50.167:443?type=httpupgrade&security=tls&fp=chrome&sni=d1jcauqygny66c.cloudfront.net&path=%2Fupvless&host=d1jcauqygny66c.cloudfront.net&encryption=none#%F0%9F%87%AE%F0%9F%87%A9
+hy2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org#%F0%9F%87%AE%F0%9F%87%A9
+vless://3b01a777-55e7-49f6-8637-d94ee69607c6@kozel.cc.cd:443?encryption=none&security=tls&type=ws&host=kozel.cc.cd&path=/118.151.222.66=17317&sni=kozel.cc.cd#%F0%9F%87%AE%F0%9F%87%A9
